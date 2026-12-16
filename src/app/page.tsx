@@ -55,7 +55,7 @@ const PRICING_LINES = [
 const FAQ = [
   {
     q: "Which Dutch exams does AlmiDutch cover?",
-    a: "Both official tracks. NT2 Staatsexamen: Programma I (B1, for work or vocational training) and Programma II (B2, for higher education or professional work) — each tests Reading, Listening, Writing and Speaking, and the Diploma NT2 requires passing all four parts. Inburgering: the four language skills plus KNM (Knowledge of Dutch Society) and ONA (labour-market orientation). You pick your exam in your account, and your practice and full mock run for it.",
+    a: "Both official tracks. NT2 Staatsexamen: Programma I (B1, for work or vocational training) and Programma II (B2, for higher education or professional work) — each tests Reading, Listening, Writing and Speaking, and the Diploma NT2 requires passing all four parts. Inburgering: the four language skills plus KNM (Knowledge of Dutch Society) and ONA (labour-market orientation). You pick your exam in your account, and your practice runs for it. The timed mocks are Staatsexamen NT2-style for Programma I and II, and KNM-style for KNM.",
   },
   {
     q: "Is the inburgering exam what I need for Dutch citizenship?",
@@ -75,7 +75,7 @@ const FAQ = [
   },
   {
     q: "How much does AlmiDutch cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the full timed mock are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style for Programma I and II, KNM-style for KNM) are part of the subscription.",
   },
 ] as const;
 
