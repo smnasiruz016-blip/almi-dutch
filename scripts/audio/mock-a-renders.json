@@ -1,0 +1,495 @@
+{
+  "NL1-MA-LU-01": {
+    "url": "/audio/nl/NL1-MA-LU-01.mp3",
+    "durationSec": 21.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 132140
+  },
+  "NL1-MA-LU-02": {
+    "url": "/audio/nl/NL1-MA-LU-02.mp3",
+    "durationSec": 21.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 132140
+  },
+  "NL1-MA-LU-03": {
+    "url": "/audio/nl/NL1-MA-LU-03.mp3",
+    "durationSec": 11.2,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 67916
+  },
+  "NL1-MA-LU-04": {
+    "url": "/audio/nl/NL1-MA-LU-04.mp3",
+    "durationSec": 13.7,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 82604
+  },
+  "NL1-MA-LU-05": {
+    "url": "/audio/nl/NL1-MA-LU-05.mp3",
+    "durationSec": 13.0,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 78716
+  },
+  "NL1-MA-LU-06": {
+    "url": "/audio/nl/NL1-MA-LU-06.mp3",
+    "durationSec": 21.7,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 5,
+    "bytes": 130700
+  },
+  "NL1-MA-LU-07": {
+    "url": "/audio/nl/NL1-MA-LU-07.mp3",
+    "durationSec": 21.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 127532
+  },
+  "NL1-MA-LU-08": {
+    "url": "/audio/nl/NL1-MA-LU-08.mp3",
+    "durationSec": 15.7,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 94988
+  },
+  "NL1-MA-LU-09": {
+    "url": "/audio/nl/NL1-MA-LU-09.mp3",
+    "durationSec": 17.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 108092
+  },
+  "NL1-MA-LU-10": {
+    "url": "/audio/nl/NL1-MA-LU-10.mp3",
+    "durationSec": 14.4,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 87356
+  },
+  "NL1-MA-LU-11": {
+    "url": "/audio/nl/NL1-MA-LU-11.mp3",
+    "durationSec": 20.6,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 124508
+  },
+  "NL1-MA-LU-12": {
+    "url": "/audio/nl/NL1-MA-LU-12.mp3",
+    "durationSec": 14.6,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 88220
+  },
+  "NL1-MA-LU-13": {
+    "url": "/audio/nl/NL1-MA-LU-13.mp3",
+    "durationSec": 16.0,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 96428
+  },
+  "NL1-MA-LU-14": {
+    "url": "/audio/nl/NL1-MA-LU-14.mp3",
+    "durationSec": 22.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 5,
+    "bytes": 134012
+  },
+  "NL1-MA-LU-15": {
+    "url": "/audio/nl/NL1-MA-LU-15.mp3",
+    "durationSec": 10.7,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 64748
+  },
+  "NL1-MA-LU-16": {
+    "url": "/audio/nl/NL1-MA-LU-16.mp3",
+    "durationSec": 8.8,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 53228
+  },
+  "NL1-MA-LU-17": {
+    "url": "/audio/nl/NL1-MA-LU-17.mp3",
+    "durationSec": 16.6,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 100316
+  },
+  "NL1-MA-LU-18": {
+    "url": "/audio/nl/NL1-MA-LU-18.mp3",
+    "durationSec": 16.6,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 99884
+  },
+  "NL1-MA-LU-19": {
+    "url": "/audio/nl/NL1-MA-LU-19.mp3",
+    "durationSec": 14.3,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 86780
+  },
+  "NL1-MA-LU-20": {
+    "url": "/audio/nl/NL1-MA-LU-20.mp3",
+    "durationSec": 14.6,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 88220
+  },
+  "NL1-MA-LU-21": {
+    "url": "/audio/nl/NL1-MA-LU-21.mp3",
+    "durationSec": 11.0,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 66476
+  },
+  "NL1-MA-LU-22": {
+    "url": "/audio/nl/NL1-MA-LU-22.mp3",
+    "durationSec": 12.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 77996
+  },
+  "NL1-MA-LU-23": {
+    "url": "/audio/nl/NL1-MA-LU-23.mp3",
+    "durationSec": 12.5,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 75692
+  },
+  "NL1-MA-LU-24": {
+    "url": "/audio/nl/NL1-MA-LU-24.mp3",
+    "durationSec": 13.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 83900
+  },
+  "NL1-MA-LU-25": {
+    "url": "/audio/nl/NL1-MA-LU-25.mp3",
+    "durationSec": 8.2,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 49772
+  },
+  "NL1-MA-LU-26": {
+    "url": "/audio/nl/NL1-MA-LU-26.mp3",
+    "durationSec": 14.8,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 89516
+  },
+  "NL1-MA-LU-27": {
+    "url": "/audio/nl/NL1-MA-LU-27.mp3",
+    "durationSec": 9.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 60140
+  },
+  "NL1-MA-LU-28": {
+    "url": "/audio/nl/NL1-MA-LU-28.mp3",
+    "durationSec": 15.0,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 90380
+  },
+  "NL1-MA-LU-29": {
+    "url": "/audio/nl/NL1-MA-LU-29.mp3",
+    "durationSec": 15.9,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 95996
+  },
+  "NL1-MA-LU-30": {
+    "url": "/audio/nl/NL1-MA-LU-30.mp3",
+    "durationSec": 9.5,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 57548
+  },
+  "NL1-MA-LU-31": {
+    "url": "/audio/nl/NL1-MA-LU-31.mp3",
+    "durationSec": 12.7,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 76700
+  },
+  "NL1-MA-LU-32": {
+    "url": "/audio/nl/NL1-MA-LU-32.mp3",
+    "durationSec": 14.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 86060
+  },
+  "NL1-MA-LU-33": {
+    "url": "/audio/nl/NL1-MA-LU-33.mp3",
+    "durationSec": 14.8,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 89228
+  },
+  "NL1-MA-LU-34": {
+    "url": "/audio/nl/NL1-MA-LU-34.mp3",
+    "durationSec": 12.2,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 74108
+  },
+  "NL1-MA-LU-35": {
+    "url": "/audio/nl/NL1-MA-LU-35.mp3",
+    "durationSec": 12.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 73676
+  },
+  "NL1-MA-LU-36": {
+    "url": "/audio/nl/NL1-MA-LU-36.mp3",
+    "durationSec": 13.1,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 3,
+    "bytes": 79436
+  },
+  "NL1-MA-LU-37": {
+    "url": "/audio/nl/NL1-MA-LU-37.mp3",
+    "durationSec": 9.1,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 55532
+  },
+  "NL1-MA-LU-38": {
+    "url": "/audio/nl/NL1-MA-LU-38.mp3",
+    "durationSec": 10.8,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 2,
+    "bytes": 65612
+  },
+  "NL1-MA-LU-39": {
+    "url": "/audio/nl/NL1-MA-LU-39.mp3",
+    "durationSec": 9.2,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 55532
+  },
+  "NL2-MA-LU-01": {
+    "url": "/audio/nl/NL2-MA-LU-01.mp3",
+    "durationSec": 45.5,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 6,
+    "bytes": 273980
+  },
+  "NL2-MA-LU-02": {
+    "url": "/audio/nl/NL2-MA-LU-02.mp3",
+    "durationSec": 37.4,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 6,
+    "bytes": 225164
+  },
+  "NL2-MA-LU-03": {
+    "url": "/audio/nl/NL2-MA-LU-03.mp3",
+    "durationSec": 51.8,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 311564
+  },
+  "NL2-MA-LU-04": {
+    "url": "/audio/nl/NL2-MA-LU-04.mp3",
+    "durationSec": 33.1,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 5,
+    "bytes": 199388
+  },
+  "NL2-MA-LU-05": {
+    "url": "/audio/nl/NL2-MA-LU-05.mp3",
+    "durationSec": 43.2,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 260012
+  },
+  "NL2-MA-LU-06": {
+    "url": "/audio/nl/NL2-MA-LU-06.mp3",
+    "durationSec": 30.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 5,
+    "bytes": 181532
+  },
+  "NL2-MA-LU-07": {
+    "url": "/audio/nl/NL2-MA-LU-07.mp3",
+    "durationSec": 39.2,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 235820
+  },
+  "NL2-MA-LU-08": {
+    "url": "/audio/nl/NL2-MA-LU-08.mp3",
+    "durationSec": 33.7,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 6,
+    "bytes": 202844
+  },
+  "NL2-MA-LU-09": {
+    "url": "/audio/nl/NL2-MA-LU-09.mp3",
+    "durationSec": 39.1,
+    "voices": [
+      "nl-NL-ColetteNeural"
+    ],
+    "turns": 1,
+    "bytes": 235244
+  },
+  "NL2-MA-LU-10": {
+    "url": "/audio/nl/NL2-MA-LU-10.mp3",
+    "durationSec": 40.6,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 4,
+    "bytes": 244028
+  },
+  "NL2-MA-LU-11": {
+    "url": "/audio/nl/NL2-MA-LU-11.mp3",
+    "durationSec": 27.2,
+    "voices": [
+      "nl-NL-ColetteNeural",
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 5,
+    "bytes": 163820
+  },
+  "NL2-MA-LU-12": {
+    "url": "/audio/nl/NL2-MA-LU-12.mp3",
+    "durationSec": 34.4,
+    "voices": [
+      "nl-NL-MaartenNeural"
+    ],
+    "turns": 1,
+    "bytes": 207164
+  }
+}

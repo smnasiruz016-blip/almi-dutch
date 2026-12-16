@@ -68,6 +68,20 @@ export default async function ExamPage({
         </div>
       </section>
 
+      {/* RR-442 · Mock A: NT2 I and II get their own Staatsexamen NT2-style mock; the Inburgering exams get the KNM-style mock. */}
+      <Link
+        href={`/mock/${exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? exam.slug : "knm"}`}
+        className="block rounded-2xl border border-almi-coral bg-almi-paper p-6 shadow-sm transition hover:bg-almi-bg-peach/30"
+      >
+        <h2 className="text-lg font-semibold text-almi-ink">
+          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? "Staatsexamen NT2-style mock · Form A" : "KNM-style mock · Form A"}
+        </h2>
+        <p className="mt-2 max-w-xl text-sm text-almi-text">
+          Timed part by part, listening played once, then raw results with explanations
+          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? ", transcripts and model answers" : ""}.
+        </p>
+      </Link>
+
       <Link
         href={`/practice/${exam.slug}/mock`}
         className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
