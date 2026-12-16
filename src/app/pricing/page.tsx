@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const FEATURES = [
   "Honest AI feedback on writing and speaking",
-  "Full-length timed mock across all skills, in exam order",
+  "Timed Staatsexamen NT2-style mocks for Programma I and II (all four skills, part by part) and a timed KNM-style mock",
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   "Both tracks — NT2 Staatsexamen (Programma I/II) and the Inburgering exam, including KNM and ONA",
   "100% original material — never copied from official exam papers",

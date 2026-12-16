@@ -22,6 +22,7 @@ import { hasPracticeAccess, lockedCopy } from "@/lib/billing/free-access";
 import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/nl/grading";
 import { getItemById } from "@/lib/nl/items";
+import { isMockItemId } from "@/lib/nl/mock-a";
 import { isObjectiveTask, isFreeSkill } from "@/lib/nl/types";
 import type { ObjectiveAnswer } from "@/lib/nl/types";
 
@@ -52,6 +53,8 @@ export async function gradeAttempt(body: AttemptBody, user: PaidUser): Promise<G
   const itemId = typeof body.itemId === "string" ? body.itemId : "";
   if (!itemId) return { ok: false, status: 400, error: "Missing itemId" };
 
+  // RR-442: Mock A items are marked only by /api/nl/mock/submit (paid only, key withheld until the end).
+  if (isMockItemId(itemId)) return { ok: false, status: 400, error: "Mock items are marked when the mock is finished" };
   const item = getItemById(itemId);
   if (!item) return { ok: false, status: 404, error: "Unknown item" };
 

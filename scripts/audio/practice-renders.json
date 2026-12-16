@@ -1,0 +1,542 @@
+{
+  "107l9s0": {
+    "url": "/audio/nl/practice/107l9s0.mp3",
+    "title": "Mededeling bij de kinderopvang",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.2,
+    "bytes": 127676
+  },
+  "134meoc": {
+    "url": "/audio/nl/practice/134meoc.mp3",
+    "title": "Uitleg bij de sportschool",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 23.9,
+    "bytes": 144236
+  },
+  "15kjkdl": {
+    "url": "/audio/nl/practice/15kjkdl.mp3",
+    "title": "Interview over lezen bij kinderen",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 26.6,
+    "bytes": 160076
+  },
+  "15ob1q2": {
+    "url": "/audio/nl/practice/15ob1q2.mp3",
+    "title": "Drie kinderen en hun sport",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.1,
+    "bytes": 126956
+  },
+  "162jgqv": {
+    "url": "/audio/nl/practice/162jgqv.mp3",
+    "title": "Omroepbericht in de trein",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 18.9,
+    "bytes": 113708
+  },
+  "167rkzl": {
+    "url": "/audio/nl/practice/167rkzl.mp3",
+    "title": "Drie mensen en hun afspraak",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 18.8,
+    "bytes": 113276
+  },
+  "17fwf19": {
+    "url": "/audio/nl/practice/17fwf19.mp3",
+    "title": "Gesprek met de leerkracht",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 24.4,
+    "bytes": 146684
+  },
+  "17hehi8": {
+    "url": "/audio/nl/practice/17hehi8.mp3",
+    "title": "Vier sprekers over duurzaam wonen",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 28.0,
+    "bytes": 168428
+  },
+  "17ihmjo": {
+    "url": "/audio/nl/practice/17ihmjo.mp3",
+    "title": "Vier mensen over vrijwilligerswerk",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 30.5,
+    "bytes": 183836
+  },
+  "1bbphrg": {
+    "url": "/audio/nl/practice/1bbphrg.mp3",
+    "title": "Twee collega's over een nieuw beoordelingssysteem",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 30.6,
+    "bytes": 184556
+  },
+  "1cwlw20": {
+    "url": "/audio/nl/practice/1cwlw20.mp3",
+    "title": "Mededeling op het werk",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.3,
+    "bytes": 128540
+  },
+  "1d1ha0a": {
+    "url": "/audio/nl/practice/1d1ha0a.mp3",
+    "title": "Mededeling over een cursus op het werk",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 24.5,
+    "bytes": 147836
+  },
+  "1dt4oe3": {
+    "url": "/audio/nl/practice/1dt4oe3.mp3",
+    "title": "College over gewoontes veranderen",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 32.5,
+    "bytes": 195788
+  },
+  "1g792r9": {
+    "url": "/audio/nl/practice/1g792r9.mp3",
+    "title": "Mededeling in het buurthuis",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 24.0,
+    "bytes": 144380
+  },
+  "1gnw2nd": {
+    "url": "/audio/nl/practice/1gnw2nd.mp3",
+    "title": "Vier mensen over een cursus",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 26.9,
+    "bytes": 161660
+  },
+  "1h44ttx": {
+    "url": "/audio/nl/practice/1h44ttx.mp3",
+    "title": "Bericht van de school",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 18.4,
+    "bytes": 111260
+  },
+  "1hfaghx": {
+    "url": "/audio/nl/practice/1hfaghx.mp3",
+    "title": "Drie mensen over hun stage",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 22.1,
+    "bytes": 133292
+  },
+  "1hipped": {
+    "url": "/audio/nl/practice/1hipped.mp3",
+    "title": "Weerbericht op de radio",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 20.6,
+    "bytes": 124076
+  },
+  "1ipkxse": {
+    "url": "/audio/nl/practice/1ipkxse.mp3",
+    "title": "Voicemail tandartspraktijk",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 22.4,
+    "bytes": 134876
+  },
+  "1k5826f": {
+    "url": "/audio/nl/practice/1k5826f.mp3",
+    "title": "Bericht over de ouderavond",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 25.6,
+    "bytes": 154460
+  },
+  "1ln6flg": {
+    "url": "/audio/nl/practice/1ln6flg.mp3",
+    "title": "Mededeling in de supermarkt",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 18.8,
+    "bytes": 113564
+  },
+  "1lpjh4f": {
+    "url": "/audio/nl/practice/1lpjh4f.mp3",
+    "title": "Lezing over de geschiedenis van de fiets",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 27.1,
+    "bytes": 163100
+  },
+  "1pawjbj": {
+    "url": "/audio/nl/practice/1pawjbj.mp3",
+    "title": "Een collega over het nieuwe systeem",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 24.6,
+    "bytes": 148124
+  },
+  "1pgrim6": {
+    "url": "/audio/nl/practice/1pgrim6.mp3",
+    "title": "Omroep in de bus",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 11.5,
+    "bytes": 69500
+  },
+  "1s2bltv": {
+    "url": "/audio/nl/practice/1s2bltv.mp3",
+    "title": "Voicemail van een vriendin",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 19.4,
+    "bytes": 117308
+  },
+  "1st9ke0": {
+    "url": "/audio/nl/practice/1st9ke0.mp3",
+    "title": "Vier mensen over hun werk",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 20.5,
+    "bytes": 123500
+  },
+  "1ts7hix": {
+    "url": "/audio/nl/practice/1ts7hix.mp3",
+    "title": "Instructie op het werk",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 24.4,
+    "bytes": 146972
+  },
+  "1uh2piu": {
+    "url": "/audio/nl/practice/1uh2piu.mp3",
+    "title": "Voicemail van het uitzendbureau",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 26.1,
+    "bytes": 157340
+  },
+  "1wso4ke": {
+    "url": "/audio/nl/practice/1wso4ke.mp3",
+    "title": "Omroep op het station",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 20.6,
+    "bytes": 123932
+  },
+  "1xbsiu9": {
+    "url": "/audio/nl/practice/1xbsiu9.mp3",
+    "title": "Telefoontje over een sollicitatie",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 22.6,
+    "bytes": 136460
+  },
+  "1xvo8th": {
+    "url": "/audio/nl/practice/1xvo8th.mp3",
+    "title": "Drie mensen en hun vervoer",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 18.1,
+    "bytes": 108956
+  },
+  "1xwvzrz": {
+    "url": "/audio/nl/practice/1xwvzrz.mp3",
+    "title": "Radiofragment over thuiswerken",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 22.4,
+    "bytes": 135308
+  },
+  "400re8": {
+    "url": "/audio/nl/practice/400re8.mp3",
+    "title": "Discussie over nieuwe technologie op het werk",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 29.1,
+    "bytes": 175052
+  },
+  "72aou9": {
+    "url": "/audio/nl/practice/72aou9.mp3",
+    "title": "Voicemail van een buurvrouw",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 19.8,
+    "bytes": 119612
+  },
+  "8sa4io": {
+    "url": "/audio/nl/practice/8sa4io.mp3",
+    "title": "Mededeling over het practicum",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.2,
+    "bytes": 127820
+  },
+  "9wntmm": {
+    "url": "/audio/nl/practice/9wntmm.mp3",
+    "title": "Commentaar over toerisme in de stad",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 30.6,
+    "bytes": 183980
+  },
+  "afue9c": {
+    "url": "/audio/nl/practice/afue9c.mp3",
+    "title": "Mededeling in de bibliotheek",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.4,
+    "bytes": 129116
+  },
+  "ao9o1r": {
+    "url": "/audio/nl/practice/ao9o1r.mp3",
+    "title": "Bericht van de sportclub",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 11.8,
+    "bytes": 71228
+  },
+  "b0tlwm": {
+    "url": "/audio/nl/practice/b0tlwm.mp3",
+    "title": "Uitleg van de teamleider",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 29.6,
+    "bytes": 178220
+  },
+  "b7v3n2": {
+    "url": "/audio/nl/practice/b7v3n2.mp3",
+    "title": "Telefoontje over een bestelling",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 25.2,
+    "bytes": 152012
+  },
+  "c5lhl2": {
+    "url": "/audio/nl/practice/c5lhl2.mp3",
+    "title": "Herinnering van de tandarts",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 22.2,
+    "bytes": 133580
+  },
+  "id8b0t": {
+    "url": "/audio/nl/practice/id8b0t.mp3",
+    "title": "Voicemail huisartsenpraktijk",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 26.7,
+    "bytes": 160652
+  },
+  "iyb9fk": {
+    "url": "/audio/nl/practice/iyb9fk.mp3",
+    "title": "Gesprek met de planner",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 27.1,
+    "bytes": 163388
+  },
+  "l5u805": {
+    "url": "/audio/nl/practice/l5u805.mp3",
+    "title": "Telefoontje van de woningcorporatie",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 26.8,
+    "bytes": 161516
+  },
+  "l6f9u": {
+    "url": "/audio/nl/practice/l6f9u.mp3",
+    "title": "Instructie over het nieuwe systeem",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-i-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 25.0,
+    "bytes": 150860
+  },
+  "n0p55q": {
+    "url": "/audio/nl/practice/n0p55q.mp3",
+    "title": "Werkoverleg over de nieuwe planning",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 34.4,
+    "bytes": 207164
+  },
+  "n9652j": {
+    "url": "/audio/nl/practice/n9652j.mp3",
+    "title": "Podcast over het woningtekort",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 20.5,
+    "bytes": 123356
+  },
+  "nbho1z": {
+    "url": "/audio/nl/practice/nbho1z.mp3",
+    "title": "Interview met een ondernemer",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 21.3,
+    "bytes": 128396
+  },
+  "nwqh7h": {
+    "url": "/audio/nl/practice/nwqh7h.mp3",
+    "title": "Voicemail van het afhaalpunt",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 22.4,
+    "bytes": 135164
+  },
+  "ogtp01": {
+    "url": "/audio/nl/practice/ogtp01.mp3",
+    "title": "Bericht van de taalschool",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 17.7,
+    "bytes": 106652
+  },
+  "ozn6j2": {
+    "url": "/audio/nl/practice/ozn6j2.mp3",
+    "title": "Vier mensen over verhuizen naar een andere stad",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 32.9,
+    "bytes": 198092
+  },
+  "pm9vvk": {
+    "url": "/audio/nl/practice/pm9vvk.mp3",
+    "title": "Omroep in de bus",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 21.3,
+    "bytes": 128396
+  },
+  "se402x": {
+    "url": "/audio/nl/practice/se402x.mp3",
+    "title": "Weer en verkeer op de radio",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening-2.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 21.6,
+    "bytes": 130268
+  },
+  "segrh8": {
+    "url": "/audio/nl/practice/segrh8.mp3",
+    "title": "Presentatie over werkplekken en concentratie",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-ii-listening-2.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 29.3,
+    "bytes": 176636
+  },
+  "sn31k0": {
+    "url": "/audio/nl/practice/sn31k0.mp3",
+    "title": "Telefoongesprek met de gemeente",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 27.4,
+    "bytes": 164684
+  },
+  "t5mdvm": {
+    "url": "/audio/nl/practice/t5mdvm.mp3",
+    "title": "Omroep in de supermarkt",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 19.5,
+    "bytes": 117884
+  },
+  "tajrof": {
+    "url": "/audio/nl/practice/tajrof.mp3",
+    "title": "Drie mensen over hun hobby",
+    "exam": "PROGRAMMA_I",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-MaartenNeural",
+    "durationSec": 17.4,
+    "bytes": 105212
+  },
+  "uil3iw": {
+    "url": "/audio/nl/practice/uil3iw.mp3",
+    "title": "Herinnering van school",
+    "exam": "INBURGERING_A2",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 19.1,
+    "bytes": 115148
+  },
+  "wrngpa": {
+    "url": "/audio/nl/practice/wrngpa.mp3",
+    "title": "Telefonische klantenservice",
+    "exam": "PROGRAMMA_II",
+    "bundle": "nt2-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 26.7,
+    "bytes": 161084
+  },
+  "x3gzk4": {
+    "url": "/audio/nl/practice/x3gzk4.mp3",
+    "title": "Bericht van de apotheek",
+    "exam": "INBURGERING_B1",
+    "bundle": "inburgering-listening.json",
+    "voice": "nl-NL-ColetteNeural",
+    "durationSec": 29.2,
+    "bytes": 175628
+  }
+}

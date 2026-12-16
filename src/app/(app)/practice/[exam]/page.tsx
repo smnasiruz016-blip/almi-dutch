@@ -1,5 +1,5 @@
-// Exam page — lists the skills for one exam (each → a runner) plus a full timed
-// mock link. Reading/Listening are free; productive skills carry a Pro badge.
+// Exam page — lists the skills for one exam (each → a runner) plus the timed
+// mock card (RR-442). Reading/Listening are free; productive skills carry a Pro badge.
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -68,27 +68,21 @@ export default async function ExamPage({
         </div>
       </section>
 
+      {/* RR-442 · Mock A: NT2 I and II get their own Staatsexamen NT2-style mock; the Inburgering exams get the KNM-style mock.
+          It replaces the old untimed fixed mock and its "Full timed mock" card (retired: /practice/<slug>/mock redirects here). */}
       <Link
-        href={`/practice/${exam.slug}/mock`}
-        className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
+        href={`/mock/${exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? exam.slug : "knm"}`}
+        className="block rounded-2xl border border-almi-coral bg-almi-paper p-6 shadow-sm transition hover:bg-almi-bg-peach/30"
       >
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2">
-              <span aria-hidden className="text-xl">🏁</span>
-              <h2 className="text-lg font-semibold text-almi-ink">Full timed mock</h2>
-              <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
-                Pro
-              </span>
-            </div>
-            <p className="mt-2 max-w-xl text-sm text-almi-text">
-              All parts in exam order (~{exam.mockMinutes} min), then an honest overall estimate —
-              never the official CvTE/DUO result.
-            </p>
-          </div>
-          <span className="text-sm font-semibold text-almi-coral">Start full mock →</span>
-        </div>
+        <h2 className="text-lg font-semibold text-almi-ink">
+          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? "Staatsexamen NT2-style mock · Form A" : "KNM-style mock · Form A"}
+        </h2>
+        <p className="mt-2 max-w-xl text-sm text-almi-text">
+          Timed part by part, listening played once, then raw results with explanations
+          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? ", transcripts and model answers" : ""}.
+        </p>
       </Link>
+
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiDutch — never copied from official test material. Every readout is a

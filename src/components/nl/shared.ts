@@ -52,11 +52,6 @@ export interface SubmitResult {
   answer?: ObjectiveAnswer | null;
 }
 
-/** The BCP-47 voice tag for listening audio — Dutch (both tracks). */
-export function ttsLang(): string {
-  return "nl-NL";
-}
-
 /** POST an attempt to the submit API. DB-optional, never throws.
  *
  *  The body is TYPED rather than `unknown`, deliberately. Under the old shape this

@@ -1,7 +1,7 @@
 "use server";
 
 // Comp Pro grants — admin-only. A comp gives an existing user full Pro access
-// (AI feedback on Write/Speak About the Photo + the full-length mock) without
+// (AI feedback on Write/Speak About the Photo + the timed mocks) without
 // Stripe, with an expiry. Single grant per user: grant refuses if one is
 // already active (use Extend), revoke nulls all fields. Every action re-gates
 // on ADMIN_EMAILS (defense in depth — the /admin layout also gates).

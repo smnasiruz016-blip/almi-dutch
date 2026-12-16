@@ -8,6 +8,8 @@
 
 import fs from "fs";
 import path from "path";
+import { hashSeed, stableItemId } from "./item-id";
+import { MOCK_SEEDS } from "./mock-a";
 import type {
   DutchTrack,
   DutchExam,
@@ -115,17 +117,16 @@ export function getItems(filter: {
 // learner against a different task's key, silently.
 
 /** Stable, content-derived id for a bundle item — the handle the client posts back. */
-export function stableItemId(
-  it: Pick<DutchItemSeed, "track" | "exam" | "skill" | "title">,
-): string {
-  return hashSeed(`${it.track}|${it.exam}|${it.skill}|${it.title}`).toString(36);
-}
+// RR-442: the function now lives in ./item-id (unchanged), so mock-a.ts can use it without a circular import.
+export { stableItemId };
 
 /** Re-load the full item, INCLUDING its answer key, by its stable id — server-side only.
  *  This is the function that makes grading authoritative: the route calls it instead of
  *  believing the request. */
 export function getItemById(id: string): DutchItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id);
+  // RR-442: the Mock A items are found here too, so the existing AI grader (/api/nl/grade) can mark a mock
+  // writing/speaking answer by id. The practice pages never list them: pickPractice() reads the bundles only.
+  return allItems().find((it) => stableItemId(it) === id) ?? MOCK_SEEDS.find((it) => stableItemId(it) === id);
 }
 
 /**
@@ -137,7 +138,7 @@ export function getItemById(id: string): DutchItemSeed | undefined {
  */
 export function assertNoIdCollisions(): void {
   const seen = new Map<string, string>();
-  for (const it of allItems()) {
+  for (const it of [...allItems(), ...MOCK_SEEDS]) {
     const id = stableItemId(it);
     const key = `${it.track}|${it.exam}|${it.skill}|${it.title}`;
     const prior = seen.get(id);
@@ -150,18 +151,7 @@ export function assertNoIdCollisions(): void {
   }
 }
 
-/**
- * Deterministic stable string hash → 32-bit int. Used as a fallback seed so the
- * pick is varied but reproducible without Math.random at module/build scope.
- */
-function hashSeed(s: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
-}
+// hashSeed (the deterministic string hash behind both the id and the practice shuffle) is imported from ./item-id.
 
 /** Deterministic PRNG (mulberry32) for a stable shuffle from a numeric seed. */
 function mulberry32(seed: number): () => number {
@@ -203,3 +193,30 @@ export function pickPractice(
       : stableShuffle(pool, seed ^ hashSeed(`${exam}:${skill}`));
   return ordered.slice(0, Math.max(0, n));
 }
+
+/**
+ * RR-442 (owner, 17 Dec) · the practice set a LEARNER sees. The pages used to call pickPractice() with no seed, so
+ * everyone always got the same first 8 (or 4) items of each 15-item pool: 120 of the 300 items could never appear.
+ *
+ * Now each learner has their own order of the pool (seeded by their id), and the set is a window that moves along it:
+ * round r shows positions r·n … r·n+n−1 (wrapping). The pages pass round = the day number + the learner's "Next set"
+ * count, so the set changes every day and on request, and EVERY item of the pool appears within ⌈pool ÷ n⌉ rounds.
+ * Deterministic (no Math.random), so a reload shows the same set and the server can re-load any item by id.
+ */
+export function pickPracticeFor(
+  exam: DutchExam,
+  skill: DutchSkill,
+  n: number,
+  learnerId: string,
+  round: number,
+): DutchItemSeed[] {
+  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
+  const size = Math.min(Math.max(0, n), pool.length);
+  if (!size) return [];
+  const r = Math.max(0, Math.floor(round));
+  const start = ((r % pool.length) * size) % pool.length;
+  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+/** The day number used as the base practice round: it changes once a day (UTC). */
+export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);
