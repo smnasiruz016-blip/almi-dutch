@@ -16,9 +16,9 @@
         "Includes a thank-you",
         "Uses a friendly informal tone that stays understandable at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -41,9 +41,9 @@
         "Asks what to do at home to keep up",
         "Uses short correct sentences at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -66,9 +66,9 @@
         "Says when the child will be back",
         "Keeps a polite tone in short sentences at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -91,9 +91,9 @@
         "Offers to bring something",
         "Uses friendly everyday language at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -116,9 +116,9 @@
         "Uses simple words and short phrases",
         "Is easy to read and follow"
       ],
-      "charBand": {
-        "min": 30,
-        "max": 100
+      "wordBand": {
+        "min": 5,
+        "max": 17
       }
     },
     "answer": null,
@@ -141,9 +141,9 @@
         "Signs off with a name",
         "Uses simple set phrases correctly"
       ],
-      "charBand": {
-        "min": 25,
-        "max": 90
+      "wordBand": {
+        "min": 4,
+        "max": 15
       }
     },
     "answer": null,
@@ -166,9 +166,9 @@
         "Uses correct word order in short sentences",
         "Information is complete and readable at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 130
+      "wordBand": {
+        "min": 7,
+        "max": 22
       }
     },
     "answer": null,
@@ -191,9 +191,9 @@
         "Asks them to check",
         "Uses a polite greeting and closing at A2 level"
       ],
-      "charBand": {
-        "min": 50,
-        "max": 140
+      "wordBand": {
+        "min": 9,
+        "max": 24
       }
     },
     "answer": null,
@@ -216,9 +216,9 @@
         "Says what should happen with the first appointment",
         "Keeps a polite tone appropriate to a manager"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -241,9 +241,9 @@
         "Proposes a moment to come and look",
         "Uses clear simple questions at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 130
+      "wordBand": {
+        "min": 7,
+        "max": 22
       }
     },
     "answer": null,
@@ -266,9 +266,9 @@
         "Says which part you like best",
         "Links sentences with simple connectors at A2 level"
       ],
-      "charBand": {
-        "min": 60,
-        "max": 150
+      "wordBand": {
+        "min": 10,
+        "max": 26
       }
     },
     "answer": null,
@@ -291,9 +291,9 @@
         "Proposes a workable arrangement for the work itself",
         "Keeps a formal register (u-vorm) with correct opening and closing"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,
@@ -316,9 +316,9 @@
         "Explains briefly why it matters",
         "Uses a professional tone and connected sentences at B1 level"
       ],
-      "charBand": {
-        "min": 90,
-        "max": 200
+      "wordBand": {
+        "min": 15,
+        "max": 34
       }
     },
     "answer": null,
@@ -341,9 +341,9 @@
         "Explains the motivation convincingly",
         "Structured in paragraphs with a formal opening and closing"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,
@@ -366,9 +366,9 @@
         "Says what is expected at home",
         "Keeps the summary ordered and readable at B1 level"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,
@@ -391,9 +391,9 @@
         "Raises a counter-argument and answers it",
         "Uses paragraphs and connectors, holding a consistent tone at B1 level"
       ],
-      "charBand": {
-        "min": 120,
-        "max": 240
+      "wordBand": {
+        "min": 21,
+        "max": 41
       }
     },
     "answer": null,
@@ -416,9 +416,9 @@
         "Asks concretely about the money already paid",
         "Formal register with correct opening and closing"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,
@@ -441,9 +441,9 @@
         "Includes a phone number",
         "Instructions are short, ordered and easy to follow"
       ],
-      "charBand": {
-        "min": 60,
-        "max": 150
+      "wordBand": {
+        "min": 10,
+        "max": 26
       }
     },
     "answer": null,
@@ -466,9 +466,9 @@
         "Keeps the email short and clear",
         "Uses a correct greeting and closing"
       ],
-      "charBand": {
-        "min": 50,
-        "max": 140
+      "wordBand": {
+        "min": 9,
+        "max": 24
       }
     },
     "answer": null,
@@ -491,9 +491,9 @@
         "States what was done to resolve it",
         "Stays factual and neutral rather than blaming, at B1 level"
       ],
-      "charBand": {
-        "min": 110,
-        "max": 240
+      "wordBand": {
+        "min": 19,
+        "max": 41
       }
     },
     "answer": null,
@@ -516,9 +516,9 @@
         "Offers one concrete adjustment",
         "Stays collegial in tone while holding the position, at B1 level"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,
@@ -541,9 +541,9 @@
         "Asks a clear question to get people to respond",
         "Tone is inviting rather than demanding, connected at B1 level"
       ],
-      "charBand": {
-        "min": 100,
-        "max": 220
+      "wordBand": {
+        "min": 17,
+        "max": 38
       }
     },
     "answer": null,

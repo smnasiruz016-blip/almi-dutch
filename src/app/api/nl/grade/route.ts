@@ -16,6 +16,7 @@ import { prisma } from "@/lib/prisma";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { getItemById } from "@/lib/nl/items";
+import { MIN_GRADE_CHARS, gradableLength } from "@/lib/nl/word-count";
 // ONE prompt assembly, shared with anything that needs to reason about this grader.
 // Rebuilding it elsewhere would prove a grader that does not ship.
 import { buildGradePrompt, parseFeedback } from "@/lib/nl/productive-prompt";
@@ -69,7 +70,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const response = (body.response ?? "").trim();
-  if (response.length < 20) {
+  // RR-458b D2: the floor counts real words only, so "— — — — — — — — — — —" is not a gradable answer
+  if (gradableLength(response) < MIN_GRADE_CHARS) {
     return NextResponse.json(
       { ok: false, error: "Write a fuller answer before requesting feedback." },
       { status: 400 },

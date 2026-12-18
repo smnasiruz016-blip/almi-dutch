@@ -16,9 +16,9 @@
         "Uses correct simple word order in short sentences",
         "Text is understandable at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -41,9 +41,9 @@
         "Uses a greeting and a closing",
         "Sentences are short and correct at A2 level"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -66,9 +66,9 @@
         "Asks for a new day or time",
         "Uses a polite tone with greeting and closing"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -91,9 +91,9 @@
         "Uses simple present or past tense correctly",
         "Uses a friendly opening and closing"
       ],
-      "charBand": {
-        "min": 40,
-        "max": 120
+      "wordBand": {
+        "min": 7,
+        "max": 21
       }
     },
     "answer": null,
@@ -116,9 +116,9 @@
         "Asks a concrete question",
         "Uses a polite formal register (u-vorm) with correct greeting and closing"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,
@@ -141,9 +141,9 @@
         "Uses a friendly but polite tone",
         "Links ideas with connectors such as omdat, maar or daarom"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,
@@ -166,9 +166,9 @@
         "States what you want the shop to do (repair, refund or replacement)",
         "Keeps a polite but firm tone with correct greeting and closing"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,
@@ -191,9 +191,9 @@
         "Asks a concrete question about missed work",
         "Uses a polite register with a correct greeting and closing"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,

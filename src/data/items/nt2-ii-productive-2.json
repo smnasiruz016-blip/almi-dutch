@@ -16,9 +16,9 @@
         "U beschrijft de vervolgstap concreet",
         "De tekst is zakelijk en overzichtelijk opgebouwd"
       ],
-      "charBand": {
-        "min": 700,
-        "max": 1300
+      "wordBand": {
+        "min": 120,
+        "max": 223
       }
     },
     "answer": null,
@@ -41,9 +41,9 @@
         "U benoemt de kosten of inspanning van elk voorstel",
         "De opbouw is logisch en de toon is adviserend, niet belerend"
       ],
-      "charBand": {
-        "min": 700,
-        "max": 1300
+      "wordBand": {
+        "min": 120,
+        "max": 223
       }
     },
     "answer": null,
@@ -66,9 +66,9 @@
         "U formuleert uw eigen standpunt duidelijk",
         "U blijft inhoudelijk in plaats van op de persoon te spelen"
       ],
-      "charBand": {
-        "min": 700,
-        "max": 1300
+      "wordBand": {
+        "min": 120,
+        "max": 223
       }
     },
     "answer": null,
@@ -91,9 +91,9 @@
         "U benoemt een vervolgstap zonder te dreigen",
         "De toon blijft formeel en beheerst"
       ],
-      "charBand": {
-        "min": 450,
-        "max": 900
+      "wordBand": {
+        "min": 77,
+        "max": 155
       }
     },
     "answer": null,
@@ -116,9 +116,9 @@
         "U benoemt zelf het sterkste bezwaar",
         "U geeft een antwoord op dat bezwaar in plaats van het te omzeilen"
       ],
-      "charBand": {
-        "min": 450,
-        "max": 900
+      "wordBand": {
+        "min": 77,
+        "max": 155
       }
     },
     "answer": null,
@@ -141,9 +141,9 @@
         "U komt tot een duidelijk oordeel voor een bepaalde lezer of kijker",
         "De tekst heeft een eigen toon en een heldere opbouw"
       ],
-      "charBand": {
-        "min": 450,
-        "max": 900
+      "wordBand": {
+        "min": 77,
+        "max": 155
       }
     },
     "answer": null,
@@ -166,9 +166,9 @@
         "U doet een concreet en redelijk tegenvoorstel",
         "De toon blijft samenwerkend in plaats van eisend"
       ],
-      "charBand": {
-        "min": 450,
-        "max": 900
+      "wordBand": {
+        "min": 77,
+        "max": 155
       }
     },
     "answer": null,
@@ -191,9 +191,9 @@
         "U behandelt het sterkste tegenargument serieus",
         "De conclusie volgt uit het betoog en herhaalt niet alleen het begin"
       ],
-      "charBand": {
-        "min": 700,
-        "max": 1300
+      "wordBand": {
+        "min": 120,
+        "max": 223
       }
     },
     "answer": null,
@@ -216,9 +216,9 @@
         "U erkent het verlies voor de groep",
         "U biedt een concreet alternatief of vervolg"
       ],
-      "charBand": {
-        "min": 450,
-        "max": 900
+      "wordBand": {
+        "min": 77,
+        "max": 155
       }
     },
     "answer": null,
@@ -241,9 +241,9 @@
         "U stelt zelf een concrete nieuwe datum voor",
         "De e-mail is beleefd en kort"
       ],
-      "charBand": {
-        "min": 250,
-        "max": 600
+      "wordBand": {
+        "min": 43,
+        "max": 103
       }
     },
     "answer": null,
@@ -266,9 +266,9 @@
         "U stelt een bezichtiging voor",
         "De toon is vriendelijk en de tekst is kort"
       ],
-      "charBand": {
-        "min": 250,
-        "max": 600
+      "wordBand": {
+        "min": 43,
+        "max": 103
       }
     },
     "answer": null,

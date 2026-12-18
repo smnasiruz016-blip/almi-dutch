@@ -98,7 +98,7 @@ export type ObjectiveAnswer =
 export interface ProductivePayload {
   stimulus?: string; // context / situation (NL)
   criteria: string[]; // what the answer must show (feeds AI feedback)
-  charBand?: { min: number; max: number }; // writing length guidance
+  wordBand?: { min: number; max: number }; // writing length guidance, in WORDS (RR-458b; was charBand, characters)
   minSeconds?: number; // speaking guidance
 }
 
