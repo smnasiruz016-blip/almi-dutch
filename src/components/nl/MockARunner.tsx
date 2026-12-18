@@ -20,12 +20,13 @@ import type { MockClientItem, MockFormMeta, MockMark, MockReveal } from "@/lib/n
 import type { PlayState } from "@/lib/nl/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { countWords } from "@/lib/nl/word-count";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-const words = (t: string) => (t.trim() ? t.trim().split(/\s+/).length : 0);
+const words = countWords; // RR-456: a word must contain a letter or a digit
 
 export function MockARunner({ form, items, readSeconds }: { form: MockFormMeta; items: MockClientItem[]; readSeconds: number }) {
   const sections = form.sections;

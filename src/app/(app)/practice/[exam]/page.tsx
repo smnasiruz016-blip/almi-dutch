@@ -83,6 +83,20 @@ export default async function ExamPage({
         </p>
       </Link>
 
+      {/* RR-456 · the Inburgering B1 route tests the same B1 skills as NT2 Programma I, so its track also links to that mock. */}
+      {exam.exam === "INBURGERING_B1" && (
+        <Link
+          href="/mock/programma-i"
+          data-testid="b1-nt2-mock"
+          className="block rounded-2xl border border-almi-coral bg-almi-paper p-6 shadow-sm transition hover:bg-almi-bg-peach/30"
+        >
+          <h2 className="text-lg font-semibold text-almi-ink">Staatsexamen NT2-style mock · Programma I (B1)</h2>
+          <p className="mt-2 max-w-xl text-sm text-almi-text">
+            Reading, listening, writing and speaking at B1, timed part by part, then raw results with explanations, transcripts and model answers.
+          </p>
+        </Link>
+      )}
+
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiDutch — never copied from official test material. Every readout is a
