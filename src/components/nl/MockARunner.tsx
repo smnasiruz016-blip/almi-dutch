@@ -20,12 +20,13 @@ import type { MockClientItem, MockFormMeta, MockMark, MockReveal } from "@/lib/n
 import type { PlayState } from "@/lib/nl/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/nl/word-count";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-const words = (t: string) => (t.trim() ? t.trim().split(/\s+/).length : 0);
+const words = countWords; // RR-456: a word must contain a letter or a digit
 
 export function MockARunner({ form, items, readSeconds }: { form: MockFormMeta; items: MockClientItem[]; readSeconds: number }) {
   const sections = form.sections;
@@ -77,7 +78,7 @@ export function MockARunner({ form, items, readSeconds }: { form: MockFormMeta; 
         for (let it = queue.shift(); it; it = queue.shift()) {
           const text = (textsRef.current[it.id] ?? "").trim();
           if (!text) { setAi((a) => ({ ...a, [it!.id]: { status: "empty" } })); continue; }
-          if (text.length < 20) { setAi((a) => ({ ...a, [it!.id]: { status: "short" } })); continue; }
+          if (gradableLength(text) < MIN_GRADE_CHARS) { setAi((a) => ({ ...a, [it!.id]: { status: "short" } })); continue; }
           const r = await gradeProductive({ itemId: it.id, response: text });
           setAi((a) => ({ ...a, [it!.id]: r }));
         }
@@ -393,7 +394,7 @@ function Review({
 function AiLine({ r }: { r?: AiResult }) {
   if (!r) return <p className="text-almi-text-muted">AI feedback: on its way…</p>;
   if (r.status === "empty") return <p className="text-almi-text-muted">AI feedback: no answer was written.</p>;
-  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under 20 characters).</p>;
+  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under {MIN_GRADE_CHARS} characters of real words).</p>;
   if (r.status === "unavailable") return <p className="text-almi-text-muted">AI feedback is not available right now. Compare your answer with the model answer below.</p>;
   if (r.status === "error") return <p className="text-almi-coral-deep">AI feedback: {r.message}</p>;
   const f = r.feedback;

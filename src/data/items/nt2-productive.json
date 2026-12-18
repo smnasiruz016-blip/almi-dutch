@@ -16,9 +16,9 @@
         "U gebruikt een gepaste aanhef en afsluiting",
         "De tekst is begrijpelijk en ongeveer 60 tot 90 woorden"
       ],
-      "charBand": {
-        "min": 250,
-        "max": 600
+      "wordBand": {
+        "min": 60,
+        "max": 90
       }
     },
     "answer": null,
@@ -41,9 +41,9 @@
         "U reageert op een mogelijk tegenargument",
         "De tekst heeft een heldere opbouw en is ongeveer 150 tot 200 woorden"
       ],
-      "charBand": {
-        "min": 700,
-        "max": 1300
+      "wordBand": {
+        "min": 150,
+        "max": 200
       }
     },
     "answer": null,
@@ -108,11 +108,11 @@
         "States clearly whether you can help or not",
         "Asks or mentions one practical detail (key, how often to water)",
         "Uses an informal but polite tone with an opening and closing",
-        "Message is understandable and roughly 80 to 130 characters"
+        "Message is understandable and roughly 14 to 22 words"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 22
       }
     },
     "answer": null,
@@ -135,9 +135,9 @@
         "Uses an appropriate greeting and sign-off for a teacher",
         "Links ideas with connectors like omdat or daarom"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,
@@ -160,9 +160,9 @@
         "Mentions a relevant detail such as the order number",
         "Keeps a polite but firm tone throughout"
       ],
-      "charBand": {
-        "min": 80,
-        "max": 180
+      "wordBand": {
+        "min": 14,
+        "max": 31
       }
     },
     "answer": null,
@@ -185,9 +185,9 @@
         "Makes a concrete request with a reasonable timeframe",
         "Uses a consistent formal register (u-vorm) with correct greeting and closing"
       ],
-      "charBand": {
-        "min": 150,
-        "max": 300
+      "wordBand": {
+        "min": 26,
+        "max": 52
       }
     },
     "answer": null,
@@ -210,9 +210,9 @@
         "Acknowledges and responds to a counterargument",
         "Shows a clear structure and varied connectors (bovendien, hoewel, daarentegen)"
       ],
-      "charBand": {
-        "min": 150,
-        "max": 300
+      "wordBand": {
+        "min": 26,
+        "max": 52
       }
     },
     "answer": null,
@@ -235,9 +235,9 @@
         "Connects your qualities to what the role requires",
         "Uses a professional, confident register without exaggeration"
       ],
-      "charBand": {
-        "min": 150,
-        "max": 300
+      "wordBand": {
+        "min": 26,
+        "max": 52
       }
     },
     "answer": null,

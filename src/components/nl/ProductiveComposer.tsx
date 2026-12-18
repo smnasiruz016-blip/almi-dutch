@@ -21,6 +21,8 @@ import {
   type ProductiveItem,
   type AiFeedback,
 } from "./shared";
+import { BAND_UNIT, MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/nl/word-count";
+import { A2_SOURCE, a2SentenceGuide } from "@/lib/nl/a2-sentences";
 
 const RATINGS = ["CLEAR", "BORDERLINE", "BELOW"] as const;
 const RATING_LABEL: Record<string, string> = {
@@ -36,14 +38,16 @@ function isWritingType(t: string): boolean {
 function readDisplay(item: ProductiveItem): {
   stimulus: string | null;
   criteria: string[];
-  charBand: { min: number; max: number } | null;
+  wordBand: { min: number; max: number } | null;
+  sentenceGuide: string | null;
   minSeconds: number | null;
   prompts: string[];
 } {
   const base = {
     stimulus: null as string | null,
     criteria: [] as string[],
-    charBand: null as { min: number; max: number } | null,
+    wordBand: null as { min: number; max: number } | null,
+    sentenceGuide: null as string | null,
     minSeconds: null as number | null,
     prompts: [] as string[],
   };
@@ -51,7 +55,7 @@ function readDisplay(item: ProductiveItem): {
     case "WRITING_PROMPT":
     case "SPEAKING_PROMPT": {
       const p = item.payload as ProductivePayload;
-      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], charBand: p.charBand ?? null, minSeconds: p.minSeconds ?? null };
+      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], wordBand: p.wordBand ?? null, sentenceGuide: a2SentenceGuide(p.a2Task), minSeconds: p.minSeconds ?? null };
     }
     case "ONA_TASK": {
       const p = item.payload as OnaTaskPayload;
@@ -88,7 +92,8 @@ export function ProductiveComposer({
   const d = useMemo(() => readDisplay(item), [item]);
   const writing = isWritingType(item.taskType);
   const isLast = step === items.length - 1;
-  const canGrade = text.trim().length >= 20;
+  // RR-458b D2: the AI floor counts real words only, the same check as the server route
+  const canGrade = gradableLength(text) >= MIN_GRADE_CHARS;
 
   async function getFeedback() {
     if (aiBusy || saved || !canGrade) return;
@@ -149,8 +154,9 @@ export function ProductiveComposer({
     );
   }
 
-  const charCount = text.trim().length;
-  const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
+  // RR-458b D1: the band is a WORD target (the Staatsexamen NT2 counts words), so the counter counts words
+  const wordCount = countWords(text);
+  const inBand = d.wordBand ? wordCount >= d.wordBand.min && wordCount <= d.wordBand.max : true;
 
   return (
     <div className="space-y-5">
@@ -187,6 +193,18 @@ export function ProductiveComposer({
           </div>
         )}
 
+        {writing && d.sentenceGuide && (
+          // RR-463: the official A2 Schrijven guidance is in sentences, not words
+          <div data-testid="a2-sentence-guide" className="rounded-xl border border-almi-bg-peach bg-almi-paper p-4 text-sm">
+            <p className="font-semibold text-almi-ink">How much to write (official A2 guidance)</p>
+            <p className="mt-1 text-almi-text">{d.sentenceGuide}</p>
+            <p className="mt-1 text-xs text-almi-text-muted">
+              From DUO&apos;s official A2 Writing practice exams,{" "}
+              <a href={A2_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">inburgeren.nl</a>.
+            </p>
+          </div>
+        )}
+
         <div>
           <label className="text-sm font-semibold text-almi-ink">
             {writing ? "Your written answer" : "Your speaking notes"}
@@ -200,12 +218,13 @@ export function ProductiveComposer({
             className="mt-2 w-full rounded-xl border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-text"
           />
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
-            {writing && d.charBand ? (
+            {/* RR-463: A2 counts sentences, so an A2 task has no word target; the counter is a plain count */}
+            {writing && d.wordBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
-                {charCount} characters · target {d.charBand.min}–{d.charBand.max}
+                {wordCount} {BAND_UNIT} · target {d.wordBand.min}–{d.wordBand.max} {BAND_UNIT}
               </span>
             ) : writing ? (
-              <span className="text-almi-text-muted">{charCount} characters</span>
+              <span className="text-almi-text-muted">{wordCount} {BAND_UNIT}</span>
             ) : (
               <span className="text-almi-text-muted">
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}

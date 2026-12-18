@@ -98,7 +98,8 @@ export type ObjectiveAnswer =
 export interface ProductivePayload {
   stimulus?: string; // context / situation (NL)
   criteria: string[]; // what the answer must show (feeds AI feedback)
-  charBand?: { min: number; max: number }; // writing length guidance
+  wordBand?: { min: number; max: number }; // writing length guidance, in WORDS (RR-458b; was charBand, characters). Never on A2 (RR-463)
+  a2Task?: "MESSAGE" | "FREE_TEXT" | "FORM"; // A2 Schrijven counts sentences: the official task kind, see src/lib/nl/a2-sentences.ts
   minSeconds?: number; // speaking guidance
 }
 
