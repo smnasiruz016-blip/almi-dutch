@@ -16,10 +16,7 @@
         "Uses correct simple word order in short sentences",
         "Text is understandable at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "FORM"
     },
     "answer": null,
     "maxPoints": 0
@@ -41,10 +38,7 @@
         "Uses a greeting and a closing",
         "Sentences are short and correct at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -66,10 +60,7 @@
         "Asks for a new day or time",
         "Uses a polite tone with greeting and closing"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -91,10 +82,7 @@
         "Uses simple present or past tense correctly",
         "Uses a friendly opening and closing"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0

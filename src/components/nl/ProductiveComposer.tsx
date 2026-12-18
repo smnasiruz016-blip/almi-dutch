@@ -22,6 +22,7 @@ import {
   type AiFeedback,
 } from "./shared";
 import { BAND_UNIT, MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/nl/word-count";
+import { A2_SOURCE, a2SentenceGuide } from "@/lib/nl/a2-sentences";
 
 const RATINGS = ["CLEAR", "BORDERLINE", "BELOW"] as const;
 const RATING_LABEL: Record<string, string> = {
@@ -38,6 +39,7 @@ function readDisplay(item: ProductiveItem): {
   stimulus: string | null;
   criteria: string[];
   wordBand: { min: number; max: number } | null;
+  sentenceGuide: string | null;
   minSeconds: number | null;
   prompts: string[];
 } {
@@ -45,6 +47,7 @@ function readDisplay(item: ProductiveItem): {
     stimulus: null as string | null,
     criteria: [] as string[],
     wordBand: null as { min: number; max: number } | null,
+    sentenceGuide: null as string | null,
     minSeconds: null as number | null,
     prompts: [] as string[],
   };
@@ -52,7 +55,7 @@ function readDisplay(item: ProductiveItem): {
     case "WRITING_PROMPT":
     case "SPEAKING_PROMPT": {
       const p = item.payload as ProductivePayload;
-      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], wordBand: p.wordBand ?? null, minSeconds: p.minSeconds ?? null };
+      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], wordBand: p.wordBand ?? null, sentenceGuide: a2SentenceGuide(p.a2Task), minSeconds: p.minSeconds ?? null };
     }
     case "ONA_TASK": {
       const p = item.payload as OnaTaskPayload;
@@ -190,6 +193,18 @@ export function ProductiveComposer({
           </div>
         )}
 
+        {writing && d.sentenceGuide && (
+          // RR-463: the official A2 Schrijven guidance is in sentences, not words
+          <div data-testid="a2-sentence-guide" className="rounded-xl border border-almi-bg-peach bg-almi-paper p-4 text-sm">
+            <p className="font-semibold text-almi-ink">How much to write (official A2 guidance)</p>
+            <p className="mt-1 text-almi-text">{d.sentenceGuide}</p>
+            <p className="mt-1 text-xs text-almi-text-muted">
+              From DUO&apos;s official A2 Writing practice exams,{" "}
+              <a href={A2_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">inburgeren.nl</a>.
+            </p>
+          </div>
+        )}
+
         <div>
           <label className="text-sm font-semibold text-almi-ink">
             {writing ? "Your written answer" : "Your speaking notes"}
@@ -203,6 +218,7 @@ export function ProductiveComposer({
             className="mt-2 w-full rounded-xl border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-text"
           />
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
+            {/* RR-463: A2 counts sentences, so an A2 task has no word target; the counter is a plain count */}
             {writing && d.wordBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
                 {wordCount} {BAND_UNIT} · target {d.wordBand.min}–{d.wordBand.max} {BAND_UNIT}

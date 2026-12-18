@@ -16,10 +16,7 @@
         "Includes a thank-you",
         "Uses a friendly informal tone that stays understandable at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -41,10 +38,7 @@
         "Asks what to do at home to keep up",
         "Uses short correct sentences at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -66,10 +60,7 @@
         "Says when the child will be back",
         "Keeps a polite tone in short sentences at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -91,10 +82,7 @@
         "Offers to bring something",
         "Uses friendly everyday language at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -116,10 +104,7 @@
         "Uses simple words and short phrases",
         "Is easy to read and follow"
       ],
-      "wordBand": {
-        "min": 5,
-        "max": 17
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -141,10 +126,7 @@
         "Signs off with a name",
         "Uses simple set phrases correctly"
       ],
-      "wordBand": {
-        "min": 4,
-        "max": 15
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -166,10 +148,7 @@
         "Uses correct word order in short sentences",
         "Information is complete and readable at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 22
-      }
+      "a2Task": "FORM"
     },
     "answer": null,
     "maxPoints": 0
@@ -191,10 +170,7 @@
         "Asks them to check",
         "Uses a polite greeting and closing at A2 level"
       ],
-      "wordBand": {
-        "min": 9,
-        "max": 24
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -216,10 +192,7 @@
         "Says what should happen with the first appointment",
         "Keeps a polite tone appropriate to a manager"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 21
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -241,10 +214,7 @@
         "Proposes a moment to come and look",
         "Uses clear simple questions at A2 level"
       ],
-      "wordBand": {
-        "min": 7,
-        "max": 22
-      }
+      "a2Task": "MESSAGE"
     },
     "answer": null,
     "maxPoints": 0
@@ -266,10 +236,7 @@
         "Says which part you like best",
         "Links sentences with simple connectors at A2 level"
       ],
-      "wordBand": {
-        "min": 10,
-        "max": 26
-      }
+      "a2Task": "FREE_TEXT"
     },
     "answer": null,
     "maxPoints": 0
