@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
+import { ScoringExplainer } from "@/components/nl/ScoringExplainer";
 import { NT2_EXAMS, INBURGERING_EXAMS, type ExamMeta } from "@/lib/nl/registry";
 
 export const metadata: Metadata = {
   title: { absolute: "Dutch exams — Staatsexamen NT2 & Inburgering guides & practice | AlmiDutch" },
   description:
-    "The Dutch language exams for work, study and integration — Staatsexamen NT2 (Programma I=B1, II=B2) and Inburgering (A2 / B1, with KNM and ONA). Honest per-skill readiness practice for all four skills.",
+    "The Dutch language exams for work, study and integration — Staatsexamen NT2 (Programma I=B1, II=B2) and the inburgering exams (A2 and KNM). Which law and route apply to you, how the exams are marked, and honest practice.",
   alternates: { canonical: "/exams" },
 };
 
@@ -39,7 +41,7 @@ export default function DutchExamsHub() {
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           The two routes to Dutch for work, study and integration: the Staatsexamen NT2 (set and marked by
           the CvTE, run through DUO) and the Inburgering exam (DUO). Each tests Reading, Listening, Writing
-          and Speaking; Inburgering adds KNM and ONA. Pick a level for an honest readiness estimate — never a
+          and Speaking; inburgering adds KNM. Pick a level for an honest readiness estimate — never a
           fabricated official result.
         </p>
 
@@ -55,12 +57,12 @@ export default function DutchExamsHub() {
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">Inburgeren</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
-            Civic integration at A2 or B1 (set by when your obligation started), with Knowledge of Dutch
-            Society (KNM) and Labour-market orientation (ONA). Commonly used as language proof for
-            naturalisatie — confirm the current rule with DUO / IND.
+            The A2 exams and Knowledge of Dutch Society (KNM). Under the 2021 law the B1 language exam is the Staatsexamen NT2.
           </p>
           <ExamList exams={INBURGERING_EXAMS} />
+          <div className="mt-8"><InburgeringRoutes a2 /></div>
         </section>
+        <ScoringExplainer />
       </div>
     </main>
   );

@@ -1,0 +1,1219 @@
+{
+ "meta": {
+  "pack": "AlmiDutch content pack 2026 - KNM (Kennis van de Nederlandse Maatschappij)",
+  "version": "2026-12-18",
+  "official_facts": {
+   "format": "on computer; questions grouped in themes; 45 min (https://inburgeren.nl/en/taking-the-integration-exam/content-knowledge-exams.jsp)",
+   "end_terms": "New end terms in use from 1 July 2025 (Staatscourant 2024, nr. 15802); 8 themes: Werk en inkomen; Omgangsvormen, waarden en normen; Wonen; Gezondheid en gezondheidszorg; Geschiedenis en geografie; Instanties; Staatsinrichting en rechtsstaat; Onderwijs en opvoeding",
+   "added_1_july_2025": "Women's right to self-determination (end term 7.2.8); the Holocaust and that many Dutch Jews died; antisemitism and discrimination are forbidden by law (under 5.1.2); questions test knowledge, not behaviour (https://www.rijksoverheid.nl/actueel/nieuws/2025/06/30/inburgeringsexamen-vernieuwd-extra-aandacht-voor-zelfbeschikking-vrouwen-en-kennis-holocaust)"
+  },
+  "unconfirmed_do_not_publish_as_fact": [
+   "Number of questions in the real KNM exam (40 is only stated by non-official sources; say 'typical' if used)"
+  ],
+  "mock_use": "80 questions = two 40-question practice sets of 45 minutes (AlmiDutch design): build each set by taking 5 questions per theme (8 themes x 5 = 40). Label 40 as 'typical', not official.",
+  "fact_policy": "Every question has a check_url on rijksoverheid.nl. Amounts that change yearly (minimum wage, benefits, premiums, eigen risico) are deliberately not asked.",
+  "end_term_ref": "Reference numbers follow the Staatscourant 2024-15802 numbering (theme.end-term[.sub])"
+ },
+ "questions": [
+  {
+   "id": "KNM01",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Samira krijgt een tijdelijk contract van één jaar. Hoe lang mag haar proeftijd maximaal zijn?",
+   "options": {
+    "A": "Eén maand.",
+    "B": "Twee maanden.",
+    "C": "Zes maanden."
+   },
+   "key": "A",
+   "explanation_en": "For a temporary contract longer than 6 months but shorter than 2 years, the maximum probation is 1 month (a cao can set other rules).",
+   "check_url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/hoelang-duurt-een-proeftijd"
+  },
+  {
+   "id": "KNM02",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Joost krijgt een tijdelijk contract van vijf maanden. Wat geldt voor de proeftijd?",
+   "options": {
+    "A": "Hij heeft een proeftijd van één maand.",
+    "B": "Hij heeft automatisch een proeftijd van twee maanden.",
+    "C": "Er mag geen proeftijd in zijn contract staan."
+   },
+   "key": "C",
+   "explanation_en": "A temporary contract of 6 months or shorter may not contain a probation period.",
+   "check_url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/hoelang-duurt-een-proeftijd"
+  },
+  {
+   "id": "KNM03",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat moet de werkgever doen met de proeftijd?",
+   "options": {
+    "A": "Hij moet de proeftijd melden bij het UWV.",
+    "B": "Hij moet de lengte van de proeftijd op papier zetten.",
+    "C": "Hij moet de werknemer tijdens de proeftijd minder betalen."
+   },
+   "key": "B",
+   "explanation_en": "The employer must record the length of the probation period in writing, for example in the contract.",
+   "check_url": "https://www.rijksoverheid.nl/vraag-en-antwoord/arbeidsovereenkomst-en-cao/hoelang-duurt-een-proeftijd"
+  },
+  {
+   "id": "KNM04",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Ahmed heeft een WW-uitkering. Wat moet hij doen?",
+   "options": {
+    "A": "Elke week vrijwilligerswerk doen.",
+    "B": "Een cursus Nederlands volgen.",
+    "C": "Solliciteren naar passend werk."
+   },
+   "key": "C",
+   "explanation_en": "Anyone receiving WW must apply for suitable work; after six months all work counts as suitable.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/ww-uitkering/moet-ik-solliciteren-als-ik-een-ww-uitkering-heb"
+  },
+  {
+   "id": "KNM05",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Ahmed heeft een WW-uitkering en wil een opleiding volgen. Wie beslist of hij dan minder hoeft te solliciteren?",
+   "options": {
+    "A": "De gemeente.",
+    "B": "De Belastingdienst.",
+    "C": "Het UWV."
+   },
+   "key": "C",
+   "explanation_en": "UWV (via the 'adviseur werk') decides on exemptions from the duty to apply for jobs.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/ww-uitkering/moet-ik-solliciteren-als-ik-een-ww-uitkering-heb"
+  },
+  {
+   "id": "KNM06",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.4",
+   "added_1_july_2025_topic": null,
+   "stem": "Lina wil voor zichzelf beginnen als kapper. Waar moet zij haar bedrijf inschrijven?",
+   "options": {
+    "A": "Bij het UWV.",
+    "B": "Bij de Kamer van Koophandel (KVK).",
+    "C": "Bij de huisarts."
+   },
+   "key": "B",
+   "explanation_en": "A starting business must register with the Kamer van Koophandel (and with the Belastingdienst).",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/zelfstandigen-zonder-personeel-zzp/vraag-en-antwoord/waar-moet-ik-aan-denken-als-ik-een-eigen-bedrijf-wil-starten"
+  },
+  {
+   "id": "KNM07",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.3",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Een werkgever wil een vrouw niet aannemen omdat ze een hoofddoek draagt. Is dat toegestaan?",
+   "options": {
+    "A": "Ja, een werkgever mag altijd zelf kiezen wie hij aanneemt.",
+    "B": "Ja, als de werkgever een klein bedrijf heeft.",
+    "C": "Nee, onderscheid maken op grond van geloof is verboden."
+   },
+   "key": "C",
+   "explanation_en": "Employers may not distinguish on religion (or sex, age, race, sexual orientation, nationality) – not in hiring, at work, in pay or in dismissal.",
+   "check_url": "https://www.rijksoverheid.nl/themas/werk/gelijke-behandeling-op-het-werk"
+  },
+  {
+   "id": "KNM08",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Mag een werkgever een vrouw minder loon betalen dan een man die hetzelfde werk doet?",
+   "options": {
+    "A": "Ja, als de vrouw minder ervaring heeft dan ze zegt.",
+    "B": "Ja, als dat zo in het arbeidscontract van de vrouw is afgesproken.",
+    "C": "Nee, onderscheid in loon op grond van geslacht is verboden."
+   },
+   "key": "C",
+   "explanation_en": "Equal treatment applies to pay: employers may not distinguish on sex in wages.",
+   "check_url": "https://www.rijksoverheid.nl/themas/werk/gelijke-behandeling-op-het-werk"
+  },
+  {
+   "id": "KNM09",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Sinds 1 januari 2024 is het minimumloon in Nederland vastgesteld per …",
+   "options": {
+    "A": "uur.",
+    "B": "week.",
+    "C": "jaar."
+   },
+   "key": "A",
+   "explanation_en": "Since 1 January 2024 the Netherlands has a statutory minimum hourly wage (minimumuurloon); the amounts change regularly, so check the current figure.",
+   "check_url": "https://www.rijksoverheid.nl/themas/werk/minimumloon/minimumuurloon-2024"
+  },
+  {
+   "id": "KNM10",
+   "theme": "Werk en inkomen",
+   "end_term_ref": "1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat is de AOW-leeftijd in 2027?",
+   "options": {
+    "A": "65 jaar.",
+    "B": "67 jaar.",
+    "C": "70 jaar."
+   },
+   "key": "B",
+   "explanation_en": "The AOW (state pension) age is 67 in 2026 and 2027; it rises to 67 years and 3 months from 2028.",
+   "check_url": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/algemene-ouderdomswet-aow/aow-leeftijd"
+  },
+  {
+   "id": "KNM11",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.8",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Fatima is 22 jaar. Haar ouders willen dat ze met haar neef trouwt. Fatima wil dat niet. Wat geldt in Nederland?",
+   "options": {
+    "A": "Fatima moet doen wat haar ouders willen.",
+    "B": "Fatima mag alleen weigeren als haar vader dat goedvindt.",
+    "C": "Fatima mag zelf kiezen of en met wie ze trouwt."
+   },
+   "key": "C",
+   "explanation_en": "Women have the right to self-determination, including whom (and whether) to marry. Forcing someone into marriage is a crime (up to 2 years in prison); cousin marriages need a sworn statement that both partners freely consent.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/huwelijksdwang/huwelijksdwang-voorkomen"
+  },
+  {
+   "id": "KNM12",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.8",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Mira wil een opleiding gaan doen. Haar man zegt dat ze thuis moet blijven. Wat betekent het zelfbeschikkingsrecht van vrouwen hier?",
+   "options": {
+    "A": "Mira mag zelf beslissen of ze gaat studeren.",
+    "B": "Mira moet eerst toestemming van haar man krijgen.",
+    "C": "Mira mag alleen studeren als ze geen kinderen heeft."
+   },
+   "key": "A",
+   "explanation_en": "Self-determination means a woman decides about her own life choices, such as education and marriage; the government actively works against coercion in these choices.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2022/11/04/plan-bevordert-recht-op-zelfbeschikking"
+  },
+  {
+   "id": "KNM13",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.6",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Een familie bedreigt een dochter, omdat ze een vriend heeft die de familie niet goedkeurt. Hoe heet dit?",
+   "options": {
+    "A": "Een familieruzie die niet strafbaar is.",
+    "B": "Een kwestie van opvoeding.",
+    "C": "Eergerelateerd geweld."
+   },
+   "key": "C",
+   "explanation_en": "Threats or violence to protect a family's 'honour' are honour-related violence, which is a crime; forms include forced marriage, abandonment abroad and honour killing.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/eergerelateerd-geweld/vraag-en-antwoord/vormen-van-eergerelateerd-geweld"
+  },
+  {
+   "id": "KNM14",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat betekent vrijheid van godsdienst in Nederland?",
+   "options": {
+    "A": "Iedereen moet lid zijn van een kerk of een moskee.",
+    "B": "Alleen christelijke feestdagen mogen worden gevierd.",
+    "C": "Iedereen mag zelf kiezen welk geloof hij heeft, of geen geloof."
+   },
+   "key": "C",
+   "explanation_en": "Freedom of religion is a constitutional right: everyone may choose a religion or belief, or none. The law of the state stands above religious rules.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/grondwet-en-statuut/grondwet"
+  },
+  {
+   "id": "KNM15",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Mag u in Nederland alles zeggen wat u wilt?",
+   "options": {
+    "A": "Bijna alles, maar bijvoorbeeld discriminerende uitspraken zijn verboden.",
+    "B": "Ja, de vrijheid van meningsuiting heeft geen enkele grens.",
+    "C": "Nee, kritiek op de regering is in Nederland verboden."
+   },
+   "key": "A",
+   "explanation_en": "Freedom of expression is protected by the Constitution, but speech the law forbids (such as discrimination or threats) is not allowed. Criticising the government is allowed.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/grondwet-en-statuut/grondwet"
+  },
+  {
+   "id": "KNM16",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Twee mannen willen met elkaar trouwen. Mag dat in Nederland?",
+   "options": {
+    "A": "Nee, dat mag niet.",
+    "B": "Alleen als ze een geregistreerd partnerschap hebben.",
+    "C": "Ja, dat mag sinds 2001."
+   },
+   "key": "C",
+   "explanation_en": "Since 2001 same-sex couples in the Netherlands can marry and adopt children.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/lhbti-emancipatie/gelijke-rechten-lhbtis"
+  },
+  {
+   "id": "KNM17",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Iemand scheldt u op straat uit vanwege uw afkomst. Waar kunt u dit melden?",
+   "options": {
+    "A": "Bij de Belastingdienst.",
+    "B": "Bij de woningcorporatie.",
+    "C": "Bij een antidiscriminatiebureau, bijvoorbeeld via Discriminatie.nl."
+   },
+   "key": "C",
+   "explanation_en": "Discrimination can be reported to the antidiscriminatiebureaus (Discriminatie.nl, 0800-0880); you can also file a police report.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/discriminatie-en-racisme/vraag-en-antwoord/wat-kan-ik-doen-als-ik-gediscrimineerd-word"
+  },
+  {
+   "id": "KNM18",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "1.3",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Mag een werkgever iemand niet aannemen omdat hij homo is?",
+   "options": {
+    "A": "Ja, als de collega’s daar bezwaar tegen hebben.",
+    "B": "Nee, onderscheid op grond van seksuele gerichtheid is verboden.",
+    "C": "Ja, als het om een tijdelijk contract gaat."
+   },
+   "key": "B",
+   "explanation_en": "Employers may not make a distinction based on sexual orientation, in hiring or at work.",
+   "check_url": "https://www.rijksoverheid.nl/themas/werk/gelijke-behandeling-op-het-werk"
+  },
+  {
+   "id": "KNM19",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "7.2.6",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat is in Nederland strafbaar?",
+   "options": {
+    "A": "Iemand dwingen om te trouwen.",
+    "B": "Trouwen met iemand uit een ander land.",
+    "C": "Trouwen zonder feest."
+   },
+   "key": "A",
+   "explanation_en": "Forced marriage is a crime in the Netherlands, even if it happens abroad and is not punishable there.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/huwelijksdwang/huwelijksdwang-voorkomen"
+  },
+  {
+   "id": "KNM20",
+   "theme": "Omgangsvormen, waarden en normen",
+   "end_term_ref": "2.1",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Wat betekent ‘zelfbeschikkingsrecht van vrouwen’?",
+   "options": {
+    "A": "Vrouwen beslissen samen met hun familie over hun leven.",
+    "B": "Vrouwen beslissen zelf over hun eigen leven en lichaam.",
+    "C": "Vrouwen mogen alleen zelf beslissen als ze getrouwd zijn."
+   },
+   "key": "B",
+   "explanation_en": "The KNM end terms from 1 July 2025 require knowing that women in the Netherlands have the right to self-determination and what it means: women decide for themselves about their own life and body.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/30/inburgeringsexamen-vernieuwd-extra-aandacht-voor-zelfbeschikking-vrouwen-en-kennis-holocaust"
+  },
+  {
+   "id": "KNM21",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "U komt in Nederland wonen voor langer dan vier maanden. Binnen hoeveel dagen moet u zich bij de gemeente inschrijven?",
+   "options": {
+    "A": "Binnen 4 weken.",
+    "B": "Binnen 5 dagen.",
+    "C": "Binnen 3 maanden."
+   },
+   "key": "B",
+   "explanation_en": "Anyone coming to live in the Netherlands for more than 4 months must register in the BRP within 5 days of arrival.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/wanneer-in-brp-inschrijven"
+  },
+  {
+   "id": "KNM22",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "U verhuist binnen Nederland naar een andere stad. Aan wie geeft u uw nieuwe adres door?",
+   "options": {
+    "A": "Aan de gemeente waar u nu nog woont.",
+    "B": "Aan de gemeente waar u gaat wonen.",
+    "C": "Aan de politie."
+   },
+   "key": "B",
+   "explanation_en": "Report a move to the municipality where you will live, no later than 5 days after moving (up to 4 weeks in advance is possible).",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/gemeenten/hoe-kan-ik-mijn-verhuizing-doorgeven-aan-de-gemeente"
+  },
+  {
+   "id": "KNM23",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Uw verhuurder verhoogt de huur. U hebt bezwaar gemaakt, maar de verhuurder wil de verhoging toch doorvoeren. Wie doet dan een uitspraak?",
+   "options": {
+    "A": "De Belastingdienst.",
+    "B": "Het UWV.",
+    "C": "De Huurcommissie."
+   },
+   "key": "C",
+   "explanation_en": "The Huurcommissie gives rulings in rent disputes, for example on a rent increase the tenant objects to; you can first object to the landlord yourself.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/kan-ik-bezwaar-maken-tegen-mijn-huurverhoging"
+  },
+  {
+   "id": "KNM24",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "U hebt een laag inkomen en een huurwoning. Welke toeslag kunt u misschien krijgen?",
+   "options": {
+    "A": "Huurtoeslag.",
+    "B": "Kinderbijslag.",
+    "C": "Studiefinanciering."
+   },
+   "key": "A",
+   "explanation_en": "Tenants whose rent, income and assets meet the conditions may get huurtoeslag; you apply online via Mijn toeslagen with DigiD.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/kan-ik-huurtoeslag-krijgen"
+  },
+  {
+   "id": "KNM25",
+   "theme": "Wonen",
+   "end_term_ref": "3.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Het dak van uw huurwoning lekt. Wie moet dit laten repareren?",
+   "options": {
+    "A": "De verhuurder.",
+    "B": "De huurder zelf.",
+    "C": "De gemeente."
+   },
+   "key": "A",
+   "explanation_en": "The landlord must maintain the home (so a leaking roof is the landlord's job); tenants only do small repairs themselves.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/welke-rechten-en-plichten-heb-ik-als-huurder"
+  },
+  {
+   "id": "KNM26",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Uw verhuurder verhoogt de huur. U vindt de verhoging te hoog. Wat kunt u doen?",
+   "options": {
+    "A": "De huur een paar maanden niet betalen.",
+    "B": "Bezwaar maken tegen de huurverhoging.",
+    "C": "Meteen uw huis verlaten."
+   },
+   "key": "B",
+   "explanation_en": "Tenants can object to a rent increase; if the landlord does not agree, the dispute can go to the Huurcommissie. Stopping payment is not the way.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/kan-ik-bezwaar-maken-tegen-mijn-huurverhoging"
+  },
+  {
+   "id": "KNM27",
+   "theme": "Wonen",
+   "end_term_ref": "3.2",
+   "added_1_july_2025_topic": null,
+   "stem": "U huurt een sociale huurwoning met ernstige gebreken. U hebt de verhuurder schriftelijk gevraagd ze te repareren, maar hij doet niets. Wat is mogelijk?",
+   "options": {
+    "A": "Via de Huurcommissie tijdelijk minder huur betalen.",
+    "B": "Zelf alles laten maken en de rekening naar de gemeente sturen.",
+    "C": "Bij de huisarts een klacht indienen."
+   },
+   "key": "A",
+   "explanation_en": "After reporting defects to the landlord in writing, a social-housing tenant can ask the Huurcommissie for a temporary rent reduction (20-40%) if the landlord does not fix serious defects.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/hoe-krijg-ik-tijdelijke-huurverlaging-bij-ernstige-onderhoudsgebreken"
+  },
+  {
+   "id": "KNM28",
+   "theme": "Wonen",
+   "end_term_ref": "3.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Uw buren draaien elke avond harde muziek. Wat is de eerste stap?",
+   "options": {
+    "A": "Met de buren praten en samen afspraken maken.",
+    "B": "Meteen de politie bellen via 112.",
+    "C": "Meteen naar de rechter stappen."
+   },
+   "key": "A",
+   "explanation_en": "The government advises first talking to the neighbours and making agreements together; 112 is only for emergencies.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leefbaarheid/vraag-en-antwoord/wat-moet-ik-doen-bij-burenoverlast"
+  },
+  {
+   "id": "KNM29",
+   "theme": "Wonen",
+   "end_term_ref": "3.3",
+   "added_1_july_2025_topic": null,
+   "stem": "U hebt met uw buren gepraat, maar de overlast gaat door. Wie kan helpen?",
+   "options": {
+    "A": "De huisarts.",
+    "B": "Een buurtbemiddelaar.",
+    "C": "De Kamer van Koophandel."
+   },
+   "key": "B",
+   "explanation_en": "If talking does not help, you can involve the landlord or municipality, and if the nuisance continues the municipality, police or a neighbourhood mediator (buurtbemiddelaar).",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leefbaarheid/vraag-en-antwoord/wat-moet-ik-doen-bij-burenoverlast"
+  },
+  {
+   "id": "KNM30",
+   "theme": "Wonen",
+   "end_term_ref": "3.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat is de laatste mogelijkheid bij burenoverlast die niet stopt?",
+   "options": {
+    "A": "Naar de rechter gaan.",
+    "B": "Bij de buren inbreken.",
+    "C": "Zelf de stroom van de buren uitzetten."
+   },
+   "key": "A",
+   "explanation_en": "As a last resort you can go to the civil court, which can order neighbours to stop the nuisance.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leefbaarheid/vraag-en-antwoord/wat-moet-ik-doen-bij-burenoverlast"
+  },
+  {
+   "id": "KNM31",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wie moet in Nederland een basiszorgverzekering hebben?",
+   "options": {
+    "A": "Iedereen die in Nederland woont of werkt.",
+    "B": "Alleen mensen met een vaste baan.",
+    "C": "Alleen mensen die ouder zijn dan 65 jaar en gepensioneerd."
+   },
+   "key": "A",
+   "explanation_en": "Anyone who lives or works in the Netherlands must take out basic health insurance.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten"
+  },
+  {
+   "id": "KNM32",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Hoeveel premie betaalt u voor de basisverzekering van uw kind van 10?",
+   "options": {
+    "A": "De helft van de premie voor volwassenen.",
+    "B": "Hetzelfde als voor volwassenen.",
+    "C": "Niets."
+   },
+   "key": "C",
+   "explanation_en": "Children under 18 must be insured, but there is no premium and no deductible (eigen risico) for them.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten"
+  },
+  {
+   "id": "KNM33",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.5",
+   "added_1_july_2025_topic": null,
+   "stem": "Het is zaterdagavond. Uw kind heeft hoge koorts, maar is niet in levensgevaar. Wie belt u?",
+   "options": {
+    "A": "Het alarmnummer 112.",
+    "B": "De huisartsenpost.",
+    "C": "De apotheek."
+   },
+   "key": "B",
+   "explanation_en": "Outside GP opening hours you call the huisartsenpost; 112 is for life-threatening situations.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/eerstelijnszorg/huisartsenpost-spoedeisende-hulp"
+  },
+  {
+   "id": "KNM34",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.5",
+   "added_1_july_2025_topic": null,
+   "stem": "U wilt naar de spoedeisende hulp van het ziekenhuis, maar het is niet levensbedreigend. Wat doet u eerst?",
+   "options": {
+    "A": "Direct naar het ziekenhuis rijden.",
+    "B": "Contact opnemen met de huisartsenpost.",
+    "C": "Een afspraak maken bij de specialist in het ziekenhuis."
+   },
+   "key": "B",
+   "explanation_en": "Always contact the huisartsenpost before going to the emergency department, unless the situation is life-threatening.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/eerstelijnszorg/huisartsenpost-spoedeisende-hulp"
+  },
+  {
+   "id": "KNM35",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.5",
+   "added_1_july_2025_topic": null,
+   "stem": "Wanneer belt u 112?",
+   "options": {
+    "A": "Als u een afspraak bij de huisarts wilt maken.",
+    "B": "Als iemands leven in direct gevaar is.",
+    "C": "Als u een vraag hebt over uw zorgverzekering."
+   },
+   "key": "B",
+   "explanation_en": "112 is the emergency number for situations where life is in direct danger.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/eerstelijnszorg/huisartsenpost-spoedeisende-hulp"
+  },
+  {
+   "id": "KNM36",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "7.2.7",
+   "added_1_july_2025_topic": null,
+   "stem": "U bent 18 jaar en u vult niets in bij het Donorregister. Wat komt er dan bij uw naam te staan?",
+   "options": {
+    "A": "Geen bezwaar tegen orgaandonatie.",
+    "B": "Nee, ik wil na mijn dood geen donor worden.",
+    "C": "Mijn familie beslist."
+   },
+   "key": "A",
+   "explanation_en": "Everyone 18+ registered with a municipality is asked to record a choice; if you make no choice you are recorded as 'geen bezwaar' (no objection) to organ donation.",
+   "check_url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/orgaandonatie-en-weefseldonatie/actieve-donorregistratie"
+  },
+  {
+   "id": "KNM37",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "7.2.7",
+   "added_1_july_2025_topic": null,
+   "stem": "Kunt u laten vastleggen dat u na uw dood géén organen wilt geven?",
+   "options": {
+    "A": "Nee, iedereen is verplicht donor.",
+    "B": "Ja, maar alleen als uw huisarts het formulier ondertekent.",
+    "C": "Ja, door ‘nee’ in te vullen in het Donorregister."
+   },
+   "key": "C",
+   "explanation_en": "You can record your own choice in the Donorregister, including refusing donation.",
+   "check_url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/orgaandonatie-en-weefseldonatie/actieve-donorregistratie"
+  },
+  {
+   "id": "KNM38",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "7.2.8",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Tot hoeveel weken zwangerschap is een abortus in Nederland in principe toegestaan?",
+   "options": {
+    "A": "Tot 24 weken.",
+    "B": "Tot 12 weken.",
+    "C": "Abortus is verboden."
+   },
+   "key": "A",
+   "explanation_en": "Abortion is allowed until the foetus could survive outside the body, i.e. up to 24 weeks; after that only for very serious health problems.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/abortus/vraag-en-antwoord/abortus-hoeveel-weken"
+  },
+  {
+   "id": "KNM39",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "7.2.8",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Waar kan een vrouw in Nederland een abortus laten doen?",
+   "options": {
+    "A": "In een abortuskliniek, een ziekenhuis of soms bij de huisarts.",
+    "B": "Alleen in het buitenland.",
+    "C": "Alleen met toestemming van haar man."
+   },
+   "key": "A",
+   "explanation_en": "Abortion is available at an abortion clinic, a hospital, or via some GPs (abortion pill up to 9 weeks).",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/abortus/vraag-en-antwoord/abortus-hoeveel-weken"
+  },
+  {
+   "id": "KNM40",
+   "theme": "Gezondheid en gezondheidszorg",
+   "end_term_ref": "4.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wie kan een arts om euthanasie vragen?",
+   "options": {
+    "A": "De familie van de patiënt.",
+    "B": "De buren van de patiënt.",
+    "C": "Alleen de patiënt zelf."
+   },
+   "key": "C",
+   "explanation_en": "Only the patient (able to decide for him/herself) can request euthanasia; family cannot. Doctors are never obliged to perform it.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/levenseinde-en-euthanasie/vraag-en-antwoord/wie-kan-om-euthanasie-vragen"
+  },
+  {
+   "id": "KNM41",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Uit hoeveel provincies bestaat Nederland?",
+   "options": {
+    "A": "12.",
+    "B": "10.",
+    "C": "15."
+   },
+   "key": "A",
+   "explanation_en": "The Netherlands has 12 provinces in total.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/verkiezingen/provinciale-statenverkiezingen"
+  },
+  {
+   "id": "KNM42",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Welke organisatie zorgt onder andere voor dijken en de waterstand in een gebied?",
+   "options": {
+    "A": "De provincie.",
+    "B": "Het waterschap.",
+    "C": "De woningcorporatie."
+   },
+   "key": "B",
+   "explanation_en": "Water boards (waterschappen) manage water levels, dikes, wastewater treatment and water quality in their area.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/waterschappen/taken-waterschap"
+  },
+  {
+   "id": "KNM43",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": "holocaust",
+   "stem": "Wat was de Holocaust?",
+   "options": {
+    "A": "De vervolging en moord op miljoenen Joden en andere groepen door nazi-Duitsland.",
+    "B": "Een grote overstroming in Nederland in de twintigste eeuw.",
+    "C": "Een oorlog tussen Nederland en zijn koloniën."
+   },
+   "key": "A",
+   "explanation_en": "The Holocaust was the persecution and murder of European Jews (and others, such as Sinti and Roma) by Nazi Germany during the Second World War, including in the occupied Netherlands.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/30/inburgeringsexamen-vernieuwd-extra-aandacht-voor-zelfbeschikking-vrouwen-en-kennis-holocaust"
+  },
+  {
+   "id": "KNM44",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": "holocaust",
+   "stem": "Hoeveel Nederlandse Joden, Sinti en Roma kwamen volgens het Holocaust Namenmonument om in de Tweede Wereldoorlog?",
+   "options": {
+    "A": "Ongeveer 10.000.",
+    "B": "Ruim 102.000.",
+    "C": "Ongeveer 1.000."
+   },
+   "key": "B",
+   "explanation_en": "The National Holocaust Names Memorial in Amsterdam lists the names of more than 102,000 Dutch Jews, Sinti and Roma who died during the Second World War.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2021/08/25/koning-onthult-holocaust-namenmonument-in-amsterdam"
+  },
+  {
+   "id": "KNM45",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": "holocaust",
+   "stem": "Wat gebeurde er in de Tweede Wereldoorlog in Kamp Westerbork?",
+   "options": {
+    "A": "In dit kamp werden Duitse soldaten na de oorlog gevangengezet.",
+    "B": "Vanuit dit kamp werden veel Joden, Sinti en Roma naar vernietigingskampen gedeporteerd.",
+    "C": "In dit kamp woonden mensen die hun huis door een overstroming waren kwijtgeraakt."
+   },
+   "key": "B",
+   "explanation_en": "Westerbork was the place from which many Jews, Sinti, Roma and others were deported to the extermination camps; it is now a memorial centre.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/toespraken/2023/05/04/toespraak-eddo-verdoner-ncab-bij-het-herinneringscentrum-kamp-westerbork"
+  },
+  {
+   "id": "KNM46",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Wat zegt de Nederlandse wet over antisemitisme?",
+   "options": {
+    "A": "Antisemitisme is verboden, net als andere vormen van discriminatie.",
+    "B": "Antisemitisme is alleen verboden op scholen.",
+    "C": "De wet zegt er niets over."
+   },
+   "key": "A",
+   "explanation_en": "The KNM end terms (from 1 July 2025) require knowing that antisemitism and discrimination are prohibited by law in the Netherlands.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/30/inburgeringsexamen-vernieuwd-extra-aandacht-voor-zelfbeschikking-vrouwen-en-kennis-holocaust"
+  },
+  {
+   "id": "KNM47",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat gebeurt er op 4 mei om 20.00 uur in Nederland?",
+   "options": {
+    "A": "Het hele land viert met muziek en feesten de bevrijding.",
+    "B": "De koning houdt een toespraak over de begroting.",
+    "C": "Het hele land is twee minuten stil om de oorlogsslachtoffers te herdenken."
+   },
+   "key": "C",
+   "explanation_en": "On 4 May (Nationale Dodenherdenking) the country keeps two minutes of silence from 20:00 to 20:02; 5 May is Liberation Day.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/nationale-herdenkingen"
+  },
+  {
+   "id": "KNM48",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Wie worden op 4 mei herdacht?",
+   "options": {
+    "A": "Burgers en militairen die zijn omgekomen in oorlogen en vredesmissies sinds de Tweede Wereldoorlog.",
+    "B": "Alleen de koningen en koninginnen van Nederland.",
+    "C": "Alleen de mensen die zijn omgekomen bij de watersnoodramp."
+   },
+   "key": "A",
+   "explanation_en": "The national commemoration honours civilians and military personnel of the Kingdom who died or were killed in war situations and peace operations since the outbreak of the Second World War.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/nationale-herdenkingen"
+  },
+  {
+   "id": "KNM49",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.1",
+   "added_1_july_2025_topic": null,
+   "stem": "In welk jaar werd de slavernij in Suriname en op de Nederlandse Antillen officieel afgeschaft?",
+   "options": {
+    "A": "In 1863.",
+    "B": "In 1945.",
+    "C": "In 1795."
+   },
+   "key": "A",
+   "explanation_en": "Slavery was formally abolished in 1863; in Suriname many enslaved people were forced to keep working on plantations until 1873.",
+   "check_url": "https://rijksoverheid.nl/documenten/toespraken/2022/12/19/toespraak-minister-president-rutte-over-het-slavernijverleden"
+  },
+  {
+   "id": "KNM50",
+   "theme": "Geschiedenis en geografie",
+   "end_term_ref": "5.1.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat deed de Nederlandse regering op 19 december 2022 over het slavernijverleden?",
+   "options": {
+    "A": "Ze bood excuses aan.",
+    "B": "Ze schafte de slavernij af.",
+    "C": "Ze stelde een verbod op herdenkingen in."
+   },
+   "key": "A",
+   "explanation_en": "On 19 December 2022 the prime minister offered apologies on behalf of the Dutch government for slavery and its consequences.",
+   "check_url": "https://rijksoverheid.nl/documenten/toespraken/2022/12/19/toespraak-minister-president-rutte-over-het-slavernijverleden"
+  },
+  {
+   "id": "KNM51",
+   "theme": "Instanties",
+   "end_term_ref": "6.1",
+   "added_1_july_2025_topic": null,
+   "stem": "U schrijft zich in bij de gemeente. Welk nummer krijgt u dan?",
+   "options": {
+    "A": "Een btw-nummer.",
+    "B": "Een KVK-nummer.",
+    "C": "Een burgerservicenummer (BSN)."
+   },
+   "key": "C",
+   "explanation_en": "When you register with the municipality you receive a BSN (citizen service number) and are entered in the BRP.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/immigratie-naar-nederland/vraag-en-antwoord/wat-moet-ik-regelen-als-ik-in-nederland-kom-wonen"
+  },
+  {
+   "id": "KNM52",
+   "theme": "Instanties",
+   "end_term_ref": "6.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Waarmee kunt u online inloggen bij de overheid, bijvoorbeeld bij de Belastingdienst?",
+   "options": {
+    "A": "Met uw bankpas.",
+    "B": "Met DigiD.",
+    "C": "Met uw zorgpas."
+   },
+   "key": "B",
+   "explanation_en": "DigiD is the digital identity for dealing with government organisations online; you apply for it at digid.nl.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/immigratie-naar-nederland/vraag-en-antwoord/wat-moet-ik-regelen-als-ik-in-nederland-kom-wonen"
+  },
+  {
+   "id": "KNM53",
+   "theme": "Instanties",
+   "end_term_ref": "6.6",
+   "added_1_july_2025_topic": null,
+   "stem": "Waar vraagt u zorgtoeslag aan?",
+   "options": {
+    "A": "Bij uw zorgverzekeraar.",
+    "B": "Bij de Belastingdienst, via Mijn toeslagen.",
+    "C": "Bij uw huisarts."
+   },
+   "key": "B",
+   "explanation_en": "Zorgtoeslag is requested from the Belastingdienst via Mijn toeslagen on toeslagen.nl; you must be 18 or older.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/kan-ik-zorgtoeslag-krijgen"
+  },
+  {
+   "id": "KNM54",
+   "theme": "Instanties",
+   "end_term_ref": "6.6",
+   "added_1_july_2025_topic": null,
+   "stem": "U krijgt zorgtoeslag en uw inkomen verandert. Binnen welke termijn geeft u dat door aan Dienst Toeslagen?",
+   "options": {
+    "A": "Binnen 1 jaar.",
+    "B": "Dat hoeft niet.",
+    "C": "Binnen 4 weken."
+   },
+   "key": "C",
+   "explanation_en": "Changes in your situation must be reported to Dienst Toeslagen within 4 weeks.",
+   "check_url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/zorgverzekering/kan-ik-zorgtoeslag-krijgen"
+  },
+  {
+   "id": "KNM55",
+   "theme": "Instanties",
+   "end_term_ref": "7.2.6",
+   "added_1_july_2025_topic": null,
+   "stem": "U maakt zich zorgen over huiselijk geweld bij uw buren. Welk nummer kunt u gratis en anoniem bellen?",
+   "options": {
+    "A": "Veilig Thuis: 0800-2000.",
+    "B": "De Belastingdienst.",
+    "C": "De huisartsenpost."
+   },
+   "key": "A",
+   "explanation_en": "Veilig Thuis (0800-2000) is free, available day and night, and you may stay anonymous. In direct danger call 112.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/huiselijk-geweld/vraag-en-antwoord/wat-moet-ik-doen-bij-huiselijk-geweld"
+  },
+  {
+   "id": "KNM56",
+   "theme": "Instanties",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "U wilt aangifte doen van discriminatie, maar het is geen spoed. Welk nummer belt u?",
+   "options": {
+    "A": "0900-8844, het nummer van de politie.",
+    "B": "112, het alarmnummer.",
+    "C": "0800-2000, Veilig Thuis."
+   },
+   "key": "A",
+   "explanation_en": "For a non-urgent police report (aangifte), including for discrimination, call the police on 0900-8844 or go to a police station.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/discriminatie-en-racisme/vraag-en-antwoord/wat-kan-ik-doen-als-ik-gediscrimineerd-word"
+  },
+  {
+   "id": "KNM57",
+   "theme": "Instanties",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Bij welke organisatie kunt u een klacht indienen over ongelijke behandeling, bijvoorbeeld door een werkgever?",
+   "options": {
+    "A": "Bij de Kamer van Koophandel.",
+    "B": "Bij het College voor de Rechten van de Mens.",
+    "C": "Bij het waterschap."
+   },
+   "key": "B",
+   "explanation_en": "The College voor de Rechten van de Mens handles complaints about unequal treatment (online form).",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/discriminatie-en-racisme/vraag-en-antwoord/wat-kan-ik-doen-als-ik-gediscrimineerd-word"
+  },
+  {
+   "id": "KNM58",
+   "theme": "Instanties",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": null,
+   "stem": "U voelt zich gediscrimineerd door een overheidsinstantie. Waar kunt u een klacht indienen?",
+   "options": {
+    "A": "Bij de Huurcommissie.",
+    "B": "Bij de Nationale ombudsman.",
+    "C": "Bij het consultatiebureau van de GGD."
+   },
+   "key": "B",
+   "explanation_en": "Complaints about discrimination by the government can be filed with the Nationale ombudsman.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/discriminatie-en-racisme/vraag-en-antwoord/wat-kan-ik-doen-als-ik-gediscrimineerd-word"
+  },
+  {
+   "id": "KNM59",
+   "theme": "Instanties",
+   "end_term_ref": "6.6",
+   "added_1_july_2025_topic": null,
+   "stem": "Tot welke leeftijd van het kind kunnen ouders kinderbijslag krijgen?",
+   "options": {
+    "A": "Tot 18 jaar.",
+    "B": "Tot 12 jaar.",
+    "C": "Tot 25 jaar."
+   },
+   "key": "A",
+   "explanation_en": "Kinderbijslag is a contribution toward raising children up to age 18; it is paid by the SVB.",
+   "check_url": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderbijslag"
+  },
+  {
+   "id": "KNM60",
+   "theme": "Instanties",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Welke organisatie regelt de lening voor studenten in het hoger onderwijs?",
+   "options": {
+    "A": "Het UWV.",
+    "B": "DUO.",
+    "C": "De SVB."
+   },
+   "key": "B",
+   "explanation_en": "DUO (Dienst Uitvoering Onderwijs) handles student finance and charges interest on the student loan.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/studiefinanciering/studiefinanciering-hbo-universiteit"
+  },
+  {
+   "id": "KNM61",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Hoeveel leden heeft de Tweede Kamer?",
+   "options": {
+    "A": "150.",
+    "B": "75.",
+    "C": "225."
+   },
+   "key": "A",
+   "explanation_en": "The Tweede Kamer has 150 members, elected directly by the population, in principle every 4 years.",
+   "check_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/parlement/zetelverdeling-parlement"
+  },
+  {
+   "id": "KNM62",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wie kiezen de leden van de Eerste Kamer?",
+   "options": {
+    "A": "Alle Nederlanders vanaf 18 jaar, rechtstreeks.",
+    "B": "De koning.",
+    "C": "De leden van de Provinciale Staten."
+   },
+   "key": "C",
+   "explanation_en": "The 75 senators are elected indirectly: by the members of the Provinciale Staten (and electoral colleges).",
+   "check_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/parlement/zetelverdeling-parlement"
+  },
+  {
+   "id": "KNM63",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat voor staatsvorm heeft Nederland?",
+   "options": {
+    "A": "Een republiek met een president.",
+    "B": "Een dictatuur.",
+    "C": "Een constitutionele monarchie."
+   },
+   "key": "C",
+   "explanation_en": "The Netherlands is a constitutional monarchy; King Willem-Alexander has been head of state since 30 April 2013.",
+   "check_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/staatsvorm-nederland"
+  },
+  {
+   "id": "KNM64",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wie is in Nederland politiek verantwoordelijk voor wat de koning zegt en doet?",
+   "options": {
+    "A": "De koning zelf.",
+    "B": "De ministers.",
+    "C": "De burgemeesters."
+   },
+   "key": "B",
+   "explanation_en": "The King is inviolable (since 1848); the ministers are politically responsible to parliament for his statements and actions.",
+   "check_url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/grondwet-en-statuut/staatsvorm-nederland"
+  },
+  {
+   "id": "KNM65",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Wat staat er in artikel 1 van de Grondwet?",
+   "options": {
+    "A": "De koning is het hoofd van de staat en maakt alle wetten.",
+    "B": "Iedereen moet Nederlands spreken in het openbaar.",
+    "C": "Iedereen moet in gelijke gevallen gelijk worden behandeld; discriminatie is verboden."
+   },
+   "key": "C",
+   "explanation_en": "Article 1 of the Constitution guarantees equal treatment in equal cases and prohibits discrimination on grounds such as religion, belief, race, sex, disability and sexual orientation.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2023/01/17/non-discriminatiegronden-grondwet-uitgebreid-met-handicap-en-seksuele-gerichtheid"
+  },
+  {
+   "id": "KNM66",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.2.4",
+   "added_1_july_2025_topic": "antisemitisme en discriminatie",
+   "stem": "Welke gronden zijn in 2023 toegevoegd aan artikel 1 van de Grondwet?",
+   "options": {
+    "A": "Leeftijd en inkomen.",
+    "B": "Taal en woonplaats.",
+    "C": "Handicap en seksuele gerichtheid."
+   },
+   "key": "C",
+   "explanation_en": "In 2023 disability and sexual orientation were added explicitly to the non-discrimination grounds of Article 1.",
+   "check_url": "https://www.rijksoverheid.nl/actueel/nieuws/2023/01/17/non-discriminatiegronden-grondwet-uitgebreid-met-handicap-en-seksuele-gerichtheid"
+  },
+  {
+   "id": "KNM67",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.2.8",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Vanaf welke leeftijd mag u in Nederland trouwen?",
+   "options": {
+    "A": "Vanaf 16 jaar, met toestemming van de ouders.",
+    "B": "Vanaf 18 jaar, voor beide partners.",
+    "C": "Vanaf 21 jaar voor vrouwen en 18 jaar voor mannen."
+   },
+   "key": "B",
+   "explanation_en": "Both partners must be at least 18 to marry in the Netherlands; a marriage abroad involving a minor is recognised only once both are 18.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/huwelijksdwang/huwelijksdwang-voorkomen"
+  },
+  {
+   "id": "KNM68",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Vanaf welke leeftijd mag u stemmen bij de Tweede Kamerverkiezingen?",
+   "options": {
+    "A": "Vanaf 16 jaar.",
+    "B": "Vanaf 18 jaar.",
+    "C": "Vanaf 21 jaar."
+   },
+   "key": "B",
+   "explanation_en": "From age 18 you may vote in elections such as the Tweede Kamer and municipal council elections.",
+   "check_url": "https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/achttien-jaar-worden/18-jaar-regelzaken-op-een-rij"
+  },
+  {
+   "id": "KNM69",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.2.6",
+   "added_1_july_2025_topic": "zelfbeschikking vrouwen",
+   "stem": "Wat geldt in Nederland voor vrouwelijke genitale verminking (meisjesbesnijdenis)?",
+   "options": {
+    "A": "Het is strafbaar, ook als het in het buitenland gebeurt.",
+    "B": "Het is toegestaan als de ouders daar toestemming voor geven.",
+    "C": "Het is alleen verboden in ziekenhuizen."
+   },
+   "key": "A",
+   "explanation_en": "All forms of female genital mutilation are forbidden and punishable in the Netherlands (prison or fine). Someone who has it done abroad can also be prosecuted in the Netherlands if they are Dutch or live in the Netherlands.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/kindermishandeling/meisjesbesnijdenis-tegengaan"
+  },
+  {
+   "id": "KNM70",
+   "theme": "Staatsinrichting en rechtsstaat",
+   "end_term_ref": "7.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat verklaart u met de ‘Verklaring van verbondenheid’ als u Nederlander wordt?",
+   "options": {
+    "A": "Dat u uw oude nationaliteit altijd zult behouden.",
+    "B": "Dat u de grondwettelijke orde, de vrijheden en de rechten in Nederland respecteert.",
+    "C": "Dat u lid wordt van een politieke partij."
+   },
+   "key": "B",
+   "explanation_en": "When naturalising you declare that you respect the constitutional order of the Kingdom, its freedoms and rights, and will fulfil your duties as a citizen.",
+   "check_url": "https://rijksoverheid.nl/onderwerpen/nederlandse-nationaliteit/vraag-en-antwoord/verklaring-van-verbondenheid"
+  },
+  {
+   "id": "KNM71",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wanneer begint de leerplicht?",
+   "options": {
+    "A": "Op de dag dat het kind 4 jaar wordt.",
+    "B": "Op de eerste schooldag na de zesde verjaardag.",
+    "C": "Op de eerste dag van de maand nadat het kind 5 jaar is geworden."
+   },
+   "key": "C",
+   "explanation_en": "Compulsory education starts on the first day of the month after the child's fifth birthday.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leerplicht/leerplicht-en-kwalificatieplicht"
+  },
+  {
+   "id": "KNM72",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat is de kwalificatieplicht?",
+   "options": {
+    "A": "Jongeren van 16 en 17 zonder startkwalificatie moeten naar school.",
+    "B": "Alle jongeren moeten tot hun 21e een diploma halen.",
+    "C": "Ouders moeten een cursus over opvoeding volgen."
+   },
+   "key": "A",
+   "explanation_en": "Young people aged 16 to 18 who do not yet have a startkwalificatie must continue in education (kwalificatieplicht).",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leerplicht/leerplicht-en-kwalificatieplicht"
+  },
+  {
+   "id": "KNM73",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Welk diploma geldt als startkwalificatie?",
+   "options": {
+    "A": "Een diploma van de basisschool.",
+    "B": "Een diploma havo, vwo of mbo niveau 2 of hoger.",
+    "C": "Een diploma vmbo."
+   },
+   "key": "B",
+   "explanation_en": "A startkwalificatie is a havo or vwo diploma, or an mbo diploma at level 2 or higher.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leerplicht/leerplicht-en-kwalificatieplicht"
+  },
+  {
+   "id": "KNM74",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.2",
+   "added_1_july_2025_topic": null,
+   "stem": "Ouders houden hun leerplichtige kind zonder goede reden thuis van school. Wat is waar?",
+   "options": {
+    "A": "De ouders kunnen hiervoor gestraft worden.",
+    "B": "Dat mag, als het kind thuis Nederlands leert.",
+    "C": "Dat mag, als de ouders de school een brief sturen."
+   },
+   "key": "A",
+   "explanation_en": "Once compulsory education applies, parents or carers are punishable if they keep their child home.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leerplicht/leerplicht-en-kwalificatieplicht"
+  },
+  {
+   "id": "KNM75",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "De school vraagt een vrijwillige ouderbijdrage voor een schoolreisje. U betaalt niet. Mag uw kind mee?",
+   "options": {
+    "A": "Nee, het kind krijgt een andere activiteit op school.",
+    "B": "Alleen als u later alsnog betaalt.",
+    "C": "Ja, het kind mag altijd meedoen."
+   },
+   "key": "C",
+   "explanation_en": "The parental contribution is voluntary; children whose parents do not pay may always take part, and schools may not offer a replacement activity instead.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/financiering-onderwijs/vraag-en-antwoord/is-de-vrijwillige-ouderbijdrage-op-de-basisschool-en-middelbare-school-verplicht"
+  },
+  {
+   "id": "KNM76",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Tot welke leeftijd kun je studiefinanciering voor het hoger onderwijs krijgen?",
+   "options": {
+    "A": "Je moet jonger dan 18 zijn als je studiefinanciering begint.",
+    "B": "Er is geen leeftijdsgrens.",
+    "C": "Je moet jonger dan 30 zijn als je studiefinanciering begint."
+   },
+   "key": "C",
+   "explanation_en": "Students must be under 30 when their student finance starts.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/studiefinanciering/studiefinanciering-hbo-universiteit"
+  },
+  {
+   "id": "KNM77",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Waarvan hangt de aanvullende beurs voor studenten af?",
+   "options": {
+    "A": "Van de cijfers op de middelbare school.",
+    "B": "Van het inkomen van de ouders.",
+    "C": "Van de afstand tussen huis en school."
+   },
+   "key": "B",
+   "explanation_en": "The aanvullende beurs is based on parental income; students whose parents can contribute little may qualify.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/studiefinanciering/studiefinanciering-hbo-universiteit"
+  },
+  {
+   "id": "KNM78",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Wat krijgen studenten in het hoger onderwijs naast hun beurs of lening?",
+   "options": {
+    "A": "Een gratis laptop van de overheid.",
+    "B": "Een gratis kamer in een studentenhuis bij de onderwijsinstelling.",
+    "C": "Een reisproduct voor het openbaar vervoer."
+   },
+   "key": "C",
+   "explanation_en": "Student finance includes a public-transport travel product (weekday or weekend), for the official study duration plus one year.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/studiefinanciering/studiefinanciering-hbo-universiteit"
+  },
+  {
+   "id": "KNM79",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.1",
+   "added_1_july_2025_topic": null,
+   "stem": "Wanneer stopt de leerplicht?",
+   "options": {
+    "A": "Op de dag dat het kind 12 jaar wordt.",
+    "B": "Aan het einde van het schooljaar waarin het kind 16 wordt, of na 12 volle schooljaren.",
+    "C": "Als het kind van de basisschool af gaat."
+   },
+   "key": "B",
+   "explanation_en": "Leerplicht lasts until the end of the school year in which the child turns 16, or ends earlier once 12 full school years have been completed; the kwalificatieplicht can then apply.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/leerplicht/leerplicht-en-kwalificatieplicht"
+  },
+  {
+   "id": "KNM80",
+   "theme": "Onderwijs en opvoeding",
+   "end_term_ref": "8.3",
+   "added_1_july_2025_topic": null,
+   "stem": "Mag een student met studiefinanciering ook geld bijverdienen?",
+   "options": {
+    "A": "Nee, studenten met studiefinanciering mogen niet werken.",
+    "B": "Ja, maar maximaal tien uur per maand.",
+    "C": "Ja, er is sinds 2020 geen grens aan bijverdienen."
+   },
+   "key": "C",
+   "explanation_en": "Since 2020 there is no earnings limit for students receiving student finance.",
+   "check_url": "https://www.rijksoverheid.nl/onderwerpen/studiefinanciering/studiefinanciering-hbo-universiteit"
+  }
+ ]
+}

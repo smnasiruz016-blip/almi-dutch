@@ -1,11 +1,13 @@
 // Practice hub — "Choose a Test". Two tracks: NT2 Staatsexamen (Programma I=B1,
-// II=B2) and Inburgering (A2 / B1, language + KNM + ONA). Each card routes to
+// II=B2) and Inburgering (A2 / B1, language + KNM; ONA for the 2013 law only). Each card routes to
 // /practice/<slug>. Reading + Listening (+ KNM) are free to taste; Writing,
 // Speaking, ONA and the timed mock are Pro. Every readout is a practice
 // estimate — never an official CvTE/DUO result.
 
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
+import { MOCK_FORMS } from "@/lib/nl/mock-a";
+import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { NT2_EXAMS, INBURGERING_EXAMS, type ExamMeta } from "@/lib/nl/registry";
 
 function ExamCard({ exam }: { exam: ExamMeta }) {
@@ -47,6 +49,10 @@ export default async function PracticePage() {
           Inburgering reflection tasks are graded with honest AI-style feedback against the level&apos;s
           criteria. Every readout is a practice estimate — never an official CvTE or DUO result.
         </p>
+        <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+          <Link href="/mock" className="inline-flex min-h-[44px] items-center rounded-full border border-almi-coral px-5 text-almi-ink hover:bg-almi-bg-peach/30">{MOCK_FORMS.length} timed mocks →</Link>
+          <Link href="/practice/woorden" className="inline-flex min-h-[44px] items-center rounded-full border border-almi-coral px-5 text-almi-ink hover:bg-almi-bg-peach/30">Word trainer (free) →</Link>
+        </div>
       </header>
 
       <section>
@@ -65,15 +71,18 @@ export default async function PracticePage() {
       <section>
         <h2 className="text-lg font-semibold text-almi-ink">Inburgeren</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          Civic integration at A2 or B1 (set by when your obligation started), plus Knowledge of Dutch
-          Society (KNM) and Labour-market orientation (ONA). Passing is commonly used as language proof
-          for naturalisatie — confirm the current rule with DUO / IND.
+          The A2 exams and Knowledge of Dutch Society (KNM). Under the 2021 law the B1 language exam is the Staatsexamen
+          NT2 above. ONA is only for people under the 2013 law.
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {INBURGERING_EXAMS.map((exam) => (
             <ExamCard key={exam.slug} exam={exam} />
           ))}
         </div>
+        <details className="mt-4 rounded-2xl border border-almi-bg-peach bg-almi-paper p-5">
+          <summary className="cursor-pointer text-sm font-semibold text-almi-ink">Which law and which route apply to me?</summary>
+          <div className="mt-4"><InburgeringRoutes /></div>
+        </details>
       </section>
 
       <p className="text-xs text-almi-text-muted">

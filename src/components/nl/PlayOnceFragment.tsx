@@ -70,7 +70,7 @@ export function PlayOnceFragment({
 
   const label =
     state === "ready"
-      ? `▶ Start (${readSeconds} s reading time, then it plays once)`
+      ? readSeconds ? `▶ Start (${readSeconds} s reading time, then it plays once)` : "▶ Play the question (it plays once)"
       : state === "reading"
         ? `Read the questions · the fragment starts in ${left} s`
         : state === "starting"

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
 // Family GlobalHeader + GlobalFooter come from the root layout.
+import { siteCounts } from "@/lib/nl/counts";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
@@ -11,11 +12,15 @@ export const metadata: Metadata = {
     "AlmiDutch Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates for the NT2 Staatsexamen and the Inburgering exam.",
 };
 
+const N = siteCounts();
+
 const FEATURES = [
   "Honest AI feedback on writing and speaking",
-  "Timed Staatsexamen NT2-style mocks for Programma I and II (all four skills, part by part) and a timed KNM-style mock",
+  `${N.mocks} timed mocks: ${N.nt2Mocks} Staatsexamen NT2-style (Programma I and II, all four skills), ${N.a2Mocks} inburgering A2-style and ${N.knmMocks} KNM-style`,
+  `${N.practice} practice tasks and a word trainer with ${N.words} words`,
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
-  "Both tracks — NT2 Staatsexamen (Programma I/II) and the Inburgering exam, including KNM and ONA",
+  "Both tracks — NT2 Staatsexamen (Programma I/II) and the inburgering exams at A2 plus KNM",
+  "ONA practice (for people under the Civic Integration Act 2013 only)",
   "100% original material — never copied from official exam papers",
   "Cancel anytime from your account",
 ];

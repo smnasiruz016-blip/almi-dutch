@@ -111,7 +111,7 @@ export default async function AccountPage({
         {!proActive && (
           <>
             <p className="mt-3 text-sm text-almi-text-muted">
-              Reading, Listening and KNM practice is free. Your free 48 hours (no card) open Writing, Speaking and ONA, with one
+              Reading, Listening and KNM practice is free. Your free 48 hours (no card) open Writing, Speaking and ONA (2013 law), with one
               AI-scored Writing and one AI-scored Speaking; the timed mocks and everything after the 48 hours unlock for
               $12/month, cancel anytime.
             </p>

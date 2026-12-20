@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { examBySlug, SKILL_LABELS } from "@/lib/nl/registry";
 import { isFreeSkill } from "@/lib/nl/types";
+import { mockFormsOfExam } from "@/lib/nl/mock-a";
+import { LAW } from "@/lib/nl/law";
 import type { DutchSkill } from "@/lib/nl/types";
 
 export default async function ExamPage({
@@ -61,6 +63,11 @@ export default async function ExamPage({
                   )}
                 </div>
                 <p className="mt-1 text-sm text-almi-text-muted">{label.nl}</p>
+                {skill === "ONA" ? (
+                  <p className="mt-1 text-xs text-almi-text-muted">
+                    {exam.exam === "INBURGERING_B1" ? "Not part of the 2021 law: you do the MAP, a free module without an exam. " : ""}For people under the Civic Integration Act 2013 only.
+                  </p>
+                ) : null}
                 <p className="mt-3 text-sm font-semibold text-almi-coral">Practise →</p>
               </Link>
             );
@@ -68,22 +75,23 @@ export default async function ExamPage({
         </div>
       </section>
 
-      {/* RR-442 · Mock A: NT2 I and II get their own Staatsexamen NT2-style mock; the Inburgering exams get the KNM-style mock.
-          It replaces the old untimed fixed mock and its "Full timed mock" card (retired: /practice/<slug>/mock redirects here). */}
-      <Link
-        href={`/mock/${exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? exam.slug : "knm"}`}
-        className="block rounded-2xl border border-almi-coral bg-almi-paper p-6 shadow-sm transition hover:bg-almi-bg-peach/30"
-      >
-        <h2 className="text-lg font-semibold text-almi-ink">
-          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? "Staatsexamen NT2-style mock · Form A" : "KNM-style mock · Form A"}
-        </h2>
-        <p className="mt-2 max-w-xl text-sm text-almi-text">
-          Timed part by part, listening played once, then raw results with explanations
-          {exam.exam === "PROGRAMMA_I" || exam.exam === "PROGRAMMA_II" ? ", transcripts and model answers" : ""}.
-        </p>
-      </Link>
+      {/* RR-442 / RR-484 · the timed mocks of this exam (the old untimed mock is retired: /practice/<slug>/mock redirects). */}
+      <section>
+        <h2 className="text-lg font-semibold text-almi-ink">Timed mocks</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {[
+            ...(exam.track === "NT2" || exam.exam === "INBURGERING_A2" ? mockFormsOfExam(exam.exam as "PROGRAMMA_I" | "PROGRAMMA_II" | "INBURGERING_A2") : []),
+            ...(exam.track === "INBURGERING" ? mockFormsOfExam("KNM") : []),
+          ].map((f) => (
+            <Link key={f.slug} href={`/mock/${f.slug}`} className="block rounded-2xl border border-almi-coral bg-almi-paper p-5 shadow-sm transition hover:bg-almi-bg-peach/30">
+              <h3 className="font-semibold text-almi-ink">{f.kind} · Form {f.letter}</h3>
+              <p className="mt-1 text-sm text-almi-text">{f.sections.map((s) => `${s.labelNl} ${s.minutes} min`).join(" · ")}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
 
-      {/* RR-456 · the Inburgering B1 route tests the same B1 skills as NT2 Programma I, so its track also links to that mock. */}
+      {/* RR-456 · under the 2021 law the B1 language exam IS the Staatsexamen NT2 (RR-484), so this track links to that mock. */}
       {exam.exam === "INBURGERING_B1" && (
         <Link
           href="/mock/programma-i"
@@ -92,7 +100,7 @@ export default async function ExamPage({
         >
           <h2 className="text-lg font-semibold text-almi-ink">Staatsexamen NT2-style mock · Programma I (B1)</h2>
           <p className="mt-2 max-w-xl text-sm text-almi-text">
-            Reading, listening, writing and speaking at B1, timed part by part, then raw results with explanations, transcripts and model answers.
+            {LAW.b1IsNt2.text}
           </p>
         </Link>
       )}

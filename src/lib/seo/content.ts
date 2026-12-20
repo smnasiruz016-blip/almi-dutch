@@ -5,6 +5,7 @@
 // never an official CvTE/DUO result; citizenship/naturalisatie NEVER a fixed
 // year count or fixed level — always "confirm with DUO / IND".
 
+import { A2_COUNT_NOTE, A2_FACTS, LAW, NATURALISATION, ROUTES } from "@/lib/nl/law";
 import { NT2_EXAMS, INBURGERING_EXAMS, ALL_EXAMS, type ExamMeta } from "@/lib/nl/registry";
 import {
   hash, pick, studyPath, jobsPath,
@@ -58,8 +59,8 @@ const INB_A2 = INBURGERING_EXAMS.find((e) => e.exam === "INBURGERING_A2")!;
 // Shared honest fragments -----------------------------------------------------
 const READINESS_LINE =
   "AlmiDutch gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official CvTE or DUO result.";
-const CITIZENSHIP_HEDGE =
-  "Passing the Inburgering exam or NT2 is commonly used as the Dutch-language proof for naturalisatie and a stronger residence permit — often at A2, or B1 for people whose integration obligation started on or after 1 January 2022 (Wet inburgering 2021). Naturalisation rules change, so we don't state fixed years or a fixed level — always confirm the current requirement with the relevant Dutch authority (DUO / IND).";
+// RR-484: the checked sentences live in lib/nl/law.ts; no level is stated for naturalisation beyond the IND's own A2 line
+const CITIZENSHIP_HEDGE = NATURALISATION;
 const MISSION_LINE =
   "25% of AlmiDutch proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
@@ -248,22 +249,22 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
   const path = `/exams/${exam.slug}`;
   const isInburgering = exam.track === "INBURGERING";
   const nt2Line = ` It is part of the NT2 Staatsexamen, produced by the CvTE and administered by DUO (delivered by Cito and Bureau ICE), and taken in Dutch.`;
-  const inbLine = ` It is the civic-integration (inburgering) exam, administered by DUO, covering the four language skills plus KNM (Knowledge of Dutch Society) and ONA (labour-market orientation).`;
+  const inbLine = exam.slug === "inburgering-b1" ? ` ${LAW.b1IsNt2.text} ${LAW.noSeparateB1.text}` : ` ${LAW.law2013.text} ${ROUTES[3].fact.text}`;
   return {
     h1: isInburgering ? `${exam.name} — the Dutch civic-integration exam` : `${exam.name} (${exam.cefr}) — Dutch NT2 exam`,
     subtitle: exam.blurb,
     metaTitle: isInburgering
-      ? `${exam.name}: the Dutch inburgering exam — format, KNM, ONA & practice | AlmiDutch`
+      ? `${exam.name}: the Dutch inburgering exam — format, KNM & practice | AlmiDutch`
       : `${exam.name} (${exam.cefr}) — NT2 Staatsexamen format & honest practice | AlmiDutch`,
     metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isInburgering ? "Commonly relevant to residency and naturalisatie — confirm the current rule with DUO / IND." : "Practice estimate, not an official CvTE/DUO result."}`,
     canonicalPath: path,
     indexable: true,
     intro: [
-      `${exam.name} sits at CEFR ${exam.cefr}.${isInburgering ? inbLine : nt2Line} It assesses ${isInburgering ? "Reading, Listening, Writing and Speaking, plus KNM and ONA" : "four skills — Reading (Lezen), Listening (Luisteren), Writing (Schrijven) and Speaking (Spreken); the Diploma NT2 requires passing all four parts"}.`,
+      `${exam.name} sits at CEFR ${exam.cefr}.${isInburgering ? inbLine : nt2Line} It assesses ${isInburgering ? "Reading, Listening, Writing and Speaking, plus KNM" : "four skills — Reading (Lezen), Listening (Luisteren), Writing (Schrijven) and Speaking (Spreken); the Diploma NT2 requires passing all four parts"}.`,
     ],
     sections: [
       isInburgering
-        ? { heading: "Inburgering, residency and citizenship", body: [CITIZENSHIP_HEDGE] }
+        ? { heading: "Which law, which route", body: [LAW.which.text, LAW.law2021.text, ...ROUTES.map((r) => r.fact.text), `${LAW.map.text} ${LAW.mapFree.text}`, CITIZENSHIP_HEDGE, ...(exam.slug === "inburgering-a2" ? [...A2_FACTS.map((f) => f.text), A2_COUNT_NOTE] : [])] }
         : { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} It suits learners who can already handle Dutch at roughly ${exam.cefr} and want an honest read on whether they're ready for all four parts.`] },
       {
         heading: "Honest readiness, not a fake score",
@@ -280,7 +281,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     faq: [
       { q: `What level is ${exam.name}?`, a: `${exam.name} maps to CEFR ${exam.cefr}.` },
       isInburgering
-        ? { q: `Is the inburgering exam what I need for Dutch citizenship?`, a: `Passing inburgering (or NT2) is commonly used as the language proof for naturalisatie — often A2, or B1 for obligations from 1 January 2022. Rules change; confirm the current requirement with DUO / IND.` }
+        ? { q: `Is the inburgering exam what I need for Dutch citizenship?`, a: NATURALISATION }
         : { q: `Is my AlmiDutch result official?`, a: `No — it's an honest practice estimate. Only the official NT2 Staatsexamen (CvTE / DUO) issues real results.` },
     ],
     related: [

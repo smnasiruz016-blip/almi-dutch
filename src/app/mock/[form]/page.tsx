@@ -1,4 +1,4 @@
-// RR-442 · one Mock A form. Signed out: what the mock is, and sign in. Signed in without the paid plan: the unlock card
+// RR-442 / RR-484 · one timed mock. Signed out: what the mock is, and sign in. Signed in without the paid plan: the unlock card
 // (mocks are never part of the free 48 hours, as lib/billing/free-access.ts says). Paid: the runner, which receives the
 // items WITHOUT keys, explanations, transcripts or model answers (toClientItem).
 import Link from "next/link";
@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess } from "@/lib/billing/plans";
 import { LISTEN_READ_SECONDS, MOCK_FORMS, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/nl/mock-a";
+import { A2_COUNT_NOTE, KNM_COUNT_NOTE } from "@/lib/nl/law";
 import { MockARunner } from "@/components/nl/MockARunner";
 
 export const dynamic = "force-dynamic";
@@ -17,23 +18,23 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ form: string }> }): Promise<Metadata> {
   const f = mockFormBySlug((await params).form);
-  return f ? { title: `${f.name} · ${f.kind}` } : {};
+  return f ? { title: `${f.name} · ${f.kind} · Form ${f.letter}` } : {};
 }
 
 export default async function MockFormPage({ params }: { params: Promise<{ form: string }> }) {
   const form = mockFormBySlug((await params).form);
   if (!form) notFound();
   const user = await getCurrentUser();
-  const items = mockItemsOf(form.exam);
+  const items = mockItemsOf(form);
   const total = form.sections.reduce((n, s) => n + s.minutes, 0);
 
   return (
     <div className="flex flex-1 flex-col bg-almi-bg">
       <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-12">
         <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
-          <Link href="/mock" className="hover:underline">Mock tests</Link> · {form.name} · Form A
+          <Link href="/mock" className="hover:underline">Mock tests</Link> · {form.name} · Form {form.letter}
         </p>
-        <h1 className="mt-2 text-3xl font-semibold text-almi-ink">{form.kind}</h1>
+        <h1 className="mt-2 text-3xl font-semibold text-almi-ink">{form.kind} · Form {form.letter}</h1>
         <p className="mt-3 text-sm text-almi-text">
           {form.sections.length > 1 ? `${form.sections.length} timed parts` : "One timed part"}, {total} minutes in all. Raw results
           per part at the end, with explanations{form.exam !== "KNM" ? ", transcripts and model answers" : ""}. A practice mock,
@@ -52,9 +53,12 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
         </ul>
         {form.exam !== "KNM" ? (
           <p className="mt-3 text-xs text-almi-text-muted">
-            Listening is audio only. Speaking answers are typed: you write what you would say.
+            Listening is audio with a drawing where the exam shows a film. You speak against the clock, can record yourself on
+            your own device, and type what you said for AI feedback.{form.exam === "INBURGERING_A2" ? ` In the real exam, Schrijven is done on paper. ${A2_COUNT_NOTE}` : ""}
           </p>
-        ) : null}
+        ) : (
+          <p className="mt-3 text-xs text-almi-text-muted">{KNM_COUNT_NOTE}</p>
+        )}
 
         <div className="mt-8">
           {!user ? (

@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NT2_EXAMS } from "@/lib/nl/registry";
+import { HeroAccountLink } from "@/components/HeroAccountLink";
+import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
+import { siteCounts } from "@/lib/nl/counts";
+import { KNM_COUNT_NOTE, LAW, NATURALISATION } from "@/lib/nl/law";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
@@ -13,7 +17,7 @@ export const metadata: Metadata = {
     absolute: "Dutch Exam Practice (NT2 & Inburgering) — Honest | AlmiDutch",
   },
   description:
-    "Stop guessing your Dutch level for DUO or IND — practise real NT2 Staatsexamen (B1/B2) and Inburgering (A2/B1) with honest AI readiness bands, KNM and ONA.",
+    "Stop guessing your Dutch level for DUO or IND — practise for the NT2 Staatsexamen (B1/B2), inburgering A2 and KNM with timed mocks and honest AI readiness bands.",
   openGraph: {
     title: "AlmiDutch — honest NT2 & Inburgering practice",
     description:
@@ -21,11 +25,13 @@ export const metadata: Metadata = {
   },
 };
 
+const N = siteCounts();
+
 const PROMISES = [
   {
     title: "Both Dutch tracks",
     detail:
-      "The NT2 Staatsexamen — Programma I (B1) and Programma II (B2) — and the Inburgering exam, including KNM (Knowledge of Dutch Society) and ONA (labour-market orientation).",
+      "The NT2 Staatsexamen, Programma I (B1) and Programma II (B2), which is also the B1/B2 language exam of the 2021 inburgering law; and the inburgering exams at A2 plus KNM (Knowledge of Dutch Society).",
   },
   {
     title: "Honest readiness, not a fake score",
@@ -42,32 +48,37 @@ const PROMISES = [
     detail:
       "AI feedback on productive tasks points to what to fix next — against each exam's real criteria, level-aware, constructive and never inflated.",
   },
-] as const;
+];
 
 const PRICING_LINES = [
+  `${N.mocks} timed mocks: ${N.nt2Mocks} Staatsexamen NT2-style, ${N.a2Mocks} inburgering A2-style and ${N.knmMocks} KNM-style, with ${N.mockQuestions} questions and ${N.mockTasks} writing and speaking tasks`,
   "Full access to Writing & Speaking AI-evaluation modules for NT2 and Inburgering",
-  "Free, unlimited auto-marked Reading, Listening and KNM practice",
+  "Free auto-marked Reading, Listening and KNM practice, and a free word trainer",
   "AI analysis modelled on the published NT2 / inburgering task formats and criteria — always an estimate, never an official CvTE/DUO score",
-  "ONA practice covering the labour-market-orientation topics (CV, job search, work culture) with progress tracking",
+  "ONA practice (for people under the Civic Integration Act 2013 only)",
   "Flat $12/month with one-click cancellation inside your account",
-] as const;
+];
 
 const FAQ = [
   {
     q: "Which Dutch exams does AlmiDutch cover?",
-    a: "Both official tracks. NT2 Staatsexamen: Programma I (B1, for work or vocational training) and Programma II (B2, for higher education or professional work) — each tests Reading, Listening, Writing and Speaking, and the Diploma NT2 requires passing all four parts. Inburgering: the four language skills plus KNM (Knowledge of Dutch Society) and ONA (labour-market orientation). You pick your exam in your account, and your practice runs for it. The timed mocks are Staatsexamen NT2-style for Programma I and II, and KNM-style for KNM.",
+    a: "Both official tracks. NT2 Staatsexamen: Programma I (B1, for work or vocational training) and Programma II (B2, for higher education or professional work) — each tests Reading, Listening, Writing and Speaking, and the Diploma NT2 requires passing all four parts. Inburgering: the A2 language exams and KNM (Knowledge of Dutch Society), plus ONA practice for people under the 2013 law. You pick your exam in your account, and your practice runs for it. There are timed mocks in the style of the Staatsexamen NT2 (Programma I and II), the A2 exams and the KNM exam.",
   },
   {
     q: "Is the inburgering exam what I need for Dutch citizenship?",
-    a: "Passing inburgering (or NT2) is commonly used as the Dutch-language proof for naturalisatie and a stronger residence permit — often at A2, or B1 for people whose integration obligation started on or after 1 January 2022 (Wet inburgering 2021). Rules change, so always confirm the current requirement with the relevant Dutch authority (DUO / IND) before you rely on it.",
+    a: NATURALISATION,
   },
   {
     q: "Is my AlmiDutch estimate my real NT2 or Inburgering result?",
-    a: "No. It's a practice readiness estimate to guide your prep — a per-skill band (Clear or Borderline) against the real criteria. KNM and ONA practice is clearly labelled practice. Only the official exams (NT2 Staatsexamen from CvTE, administered by DUO; and DUO for inburgering) issue real results.",
+    a: "No. It's a practice readiness estimate to guide your prep — a per-skill band (Clear or Borderline) against the real criteria. KNM practice is clearly labelled practice. Only the official exams (NT2 Staatsexamen from CvTE, administered by DUO; and DUO for inburgering) issue real results.",
   },
   {
-    q: "What are KNM and ONA?",
-    a: "They're the two non-language components of the Inburgering exam. KNM (Kennis van de Nederlandse Maatschappij) is knowledge of how Dutch society works; ONA (Oriëntatie op de Nederlandse Arbeidsmarkt) is orientation on the Dutch labour market. AlmiDutch gives honest practice for both — labelled practice, not the official exam result.",
+    q: "What are KNM, ONA and MAP?",
+    a: `KNM (Kennis van de Nederlandse Maatschappij) is an exam about how Dutch society works. ${KNM_COUNT_NOTE} ${LAW.law2013.text} ${LAW.map.text} ${LAW.mapFree.text}`,
+  },
+  {
+    q: "Do I need a separate inburgering B1 exam?",
+    a: `${LAW.b1IsNt2.text} ${LAW.noSeparateB1.text}`,
   },
   {
     q: "Is the practice copied from a real exam?",
@@ -75,9 +86,9 @@ const FAQ = [
   },
   {
     q: "How much does AlmiDutch cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style for Programma I and II, KNM-style for KNM) are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.",
   },
-] as const;
+];
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -146,7 +157,7 @@ export default function Home() {
             </h1>
             <p className="mt-5 text-lg text-almi-text">
               Original practice for both Dutch tracks — the NT2 Staatsexamen (Programma I B1 · Programma II B2)
-              and the Inburgering exam (language, KNM, ONA) — with an honest readiness estimate against each
+              and the inburgering exams (A2 and KNM) — with an honest readiness estimate against each
               exam's real criteria, so you know exactly what to work on next.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -156,11 +167,12 @@ export default function Home() {
               >
                 Try free for 48 hours
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroAccountLink />
             </div>
-            <p className="mt-4 text-sm text-almi-text-muted">
+            <p className="mt-4 text-sm font-medium text-almi-ink" data-testid="volumes">
+              {N.practice} practice tasks · {N.mocks} timed mocks · {N.words} words in the trainer
+            </p>
+            <p className="mt-2 text-sm text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · cancel anytime · Reading, Listening &amp; KNM free · Original material, never copied
             </p>
           </div>
@@ -194,11 +206,9 @@ export default function Home() {
           </span>
           <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Inburgering, residency and naturalisatie — start here.</h2>
           <p className="mt-4 text-base text-almi-text">
-            Passing inburgering (or NT2) is commonly used as the Dutch-language proof for a stronger residence
-            permit and, later, naturalisatie — often at A2, or B1 for obligations from 1 January 2022. Practise
-            the four skills plus KNM and ONA, and get an honest read on whether you're ready — then confirm the
-            current requirement with DUO / IND.
+            {NATURALISATION}
           </p>
+          <div className="mt-8 text-left"><InburgeringRoutes /></div>
           <div className="mt-8">
             <Link
               href="/signup"
@@ -240,14 +250,14 @@ export default function Home() {
             {/* Inburgering */}
             <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
               <p className="text-xs font-bold uppercase tracking-widest text-almi-teal">Inburgering</p>
-              <h3 className="mt-2 text-xl font-semibold text-almi-ink">Language + KNM + ONA</h3>
+              <h3 className="mt-2 text-xl font-semibold text-almi-ink">A2 language exams + KNM</h3>
               <ul className="mt-4 space-y-2 text-sm text-almi-text">
                 <li className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex h-6 min-w-[2.5rem] items-center justify-center rounded-md bg-almi-bg-peach px-1.5 text-xs font-bold text-almi-ink">A2 / B1</span>
-                  <span><strong className="text-almi-ink">Inburgering language</strong> — level set by your integration-obligation date (B1 for obligations from 1 Jan 2022; A2 otherwise), the residency/integration route.</span>
+                  <span className="inline-flex h-6 min-w-[2.5rem] items-center justify-center rounded-md bg-almi-bg-peach px-1.5 text-xs font-bold text-almi-ink">A2</span>
+                  <span><strong className="text-almi-ink">Inburgering A2</strong> — for people who came before 1 January 2022, or who switch from B1 to A2. At B1 the language exam is the Staatsexamen NT2.</span>
                 </li>
                 <li>• <strong className="text-almi-ink">KNM</strong> — Knowledge of Dutch Society (Kennis van de Nederlandse Maatschappij).</li>
-                <li>• <strong className="text-almi-ink">ONA</strong> — Orientation on the Dutch labour market (Oriëntatie op de Nederlandse Arbeidsmarkt).</li>
+                <li>• <strong className="text-almi-ink">ONA</strong> — practice for people under the Civic Integration Act 2013 only. Under the 2021 law you do the MAP, a free module without an exam.</li>
               </ul>
             </div>
           </div>

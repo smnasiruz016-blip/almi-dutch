@@ -1,0 +1,3614 @@
+{
+ "meta": {
+  "pack": "AlmiDutch content pack 2026 - Inburgeringsexamen A2 track",
+  "version": "2026-12-18",
+  "who_needs_A2": "Wet inburgering 2013 group (arrived before 1 Jan 2022) and Wet inburgering 2021 learners who switched to A2 via 'B1 lukt niet' (after at least 600 lesson hours at a Blik op Werk school; the municipality decides). Permanent residence: IND requires the inburgeringsexamen at A2.",
+  "originality": "All content original; no official practice items used. Names and organisations are fictional.",
+  "official_format_source": "https://inburgeren.nl/en/taking-the-integration-exam/content-exams-a2-b1-b2.jsp (checked 2026-12-18)",
+  "official_facts": {
+   "lezen": "on computer; read texts and answer questions; 65 min",
+   "luisteren": "on computer; questions on short films and listening texts; 45 min",
+   "spreken": "on computer; watch short films and answer; 35 min",
+   "schrijven": "pen and paper; 4 assignments (e.g. short letter, form); 40 min",
+   "fee": "EUR 50 per exam (inburgeren.nl/en/pay-for-integration.jsp); year of validity not stated"
+  },
+  "unconfirmed_do_not_publish_as_fact": [
+   "Item counts for A2 Lezen, Luisteren and Spreken (counts in this pack are AlmiDutch design)",
+   "Answer times for A2 Spreken tasks (answer_seconds are AlmiDutch practice settings)",
+   "Whether A2 Luisteren fragments play once (play-once is an AlmiDutch exam-mode setting)",
+   "Schrijven word counts (AlmiDutch guidance)"
+  ],
+  "video_and_picture_prompts": "Each 'film' item and each Spreken task carries a text description of the video/picture so CC can build a still image or simple animation; audio uses the Edge voices listed.",
+  "audio": {
+   "engine": "Microsoft Edge neural TTS (free), pre-rendered by CC at build time - no runtime/paid TTS",
+   "voices_used": [
+    "nl-NL-ColetteNeural (female)",
+    "nl-NL-FennaNeural (female)",
+    "nl-NL-MaartenNeural (male)"
+   ],
+   "pitch_rate_note": "Only three nl-NL voices exist; extra speakers are distinguished with the per-speaker pitch/rate values given (Edge SSML prosody). Standard Netherlands Dutch only.",
+   "render_hint": "Render each transcript line with its speaker's voice, ~400 ms pause between turns; join lines into one file per fragment. Play once in exam mode."
+  }
+ },
+ "mocks": [
+  {
+   "id": "A2-M1",
+   "lezen": {
+    "minutes": 65,
+    "on_computer": true,
+    "options_per_question": 3,
+    "item_count_status": "AlmiDutch design; official item count UNCONFIRMED",
+    "texts": [
+     {
+      "id": "A2-M1-LEZ-T1",
+      "title": "Bericht op de deur van de huisarts",
+      "genre": "mededeling",
+      "intended_reader": "patiënten",
+      "body": "Huisartsenpraktijk Het Plein\n\nBeste patiënten,\n\nVan maandag 22 juli tot en met vrijdag 2 augustus is de praktijk gesloten. De dokter is dan op vakantie.\n\nIn deze weken kunt u bellen met de praktijk van dokter Bos, Kerkstraat 8. Telefoon: 0318 – 52 44 10.\n\nVoor herhaalrecepten kunt u gewoon de app gebruiken. De apotheek is wel open.\n\nIs het ’s avonds of in het weekend? Bel dan de huisartsenpost: 0900 – 15 15.\n\nBij levensgevaar belt u altijd 112.\n\nVanaf maandag 5 augustus zijn wij weer open.",
+      "word_count": 86,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q01",
+        "stem": "Waarom is de praktijk gesloten?",
+        "options": {
+         "A": "De dokter is op vakantie.",
+         "B": "De praktijk gaat verhuizen.",
+         "C": "De dokter is ziek."
+        },
+        "key": "A",
+        "reason_en": "The notice says the doctor is on holiday.",
+        "evidence": "De dokter is dan op vakantie."
+       },
+       {
+        "id": "A2-M1-LEZ-Q02",
+        "stem": "U bent op woensdag 24 juli overdag ziek. Wie belt u?",
+        "options": {
+         "A": "De huisartsenpost.",
+         "B": "De apotheek.",
+         "C": "De praktijk van dokter Bos."
+        },
+        "key": "C",
+        "reason_en": "During the closure, daytime calls go to Dr Bos's practice.",
+        "evidence": "In deze weken kunt u bellen met de praktijk van dokter Bos"
+       },
+       {
+        "id": "A2-M1-LEZ-Q03",
+        "stem": "Wanneer is de praktijk weer open?",
+        "options": {
+         "A": "Op vrijdag 2 augustus.",
+         "B": "Op maandag 5 augustus.",
+         "C": "Op maandag 22 juli."
+        },
+        "key": "B",
+        "reason_en": "It reopens on Monday 5 August.",
+        "evidence": "Vanaf maandag 5 augustus zijn wij weer open."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T2",
+      "title": "Advertentie: fiets te koop",
+      "genre": "advertentie",
+      "intended_reader": "mensen die een fiets zoeken",
+      "body": "TE KOOP: damesfiets\n\nMooie zwarte damesfiets, 3 jaar oud.\n7 versnellingen, nieuwe banden.\nMet slot en fietstas.\nLampen werken goed. De fiets heeft altijd binnen gestaan.\nPrijs: € 180. Niet onderhandelen.\n\nOphalen in Leiden, alleen in het weekend.\nEerst bellen of een berichtje sturen: 06 – 41 22 87 90 (Sanne).\nGeen bezorging.",
+      "word_count": 52,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q04",
+        "stem": "Wat krijg je bij de fiets?",
+        "options": {
+         "A": "Nieuwe lampen.",
+         "B": "Een tweede fiets.",
+         "C": "Een slot en een tas."
+        },
+        "key": "C",
+        "reason_en": "The bike comes with a lock and a bike bag.",
+        "evidence": "Met slot en fietstas."
+       },
+       {
+        "id": "A2-M1-LEZ-Q05",
+        "stem": "Kun je de prijs lager maken?",
+        "options": {
+         "A": "Ja, als je snel komt.",
+         "B": "Nee, de prijs is vast.",
+         "C": "Ja, als je de fiets zelf ophaalt."
+        },
+        "key": "B",
+        "reason_en": "The ad says no negotiating.",
+        "evidence": "Niet onderhandelen."
+       },
+       {
+        "id": "A2-M1-LEZ-Q06",
+        "stem": "Hoe krijg je de fiets?",
+        "options": {
+         "A": "Sanne brengt hem naar je huis.",
+         "B": "Je haalt hem op in het weekend.",
+         "C": "Je haalt hem op een werkdag op."
+        },
+        "key": "B",
+        "reason_en": "Collection in Leiden only at weekends; no delivery.",
+        "evidence": "Ophalen in Leiden, alleen in het weekend."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T3",
+      "title": "Brief van de basisschool",
+      "genre": "brief",
+      "intended_reader": "ouders van leerlingen van groep 5",
+      "body": "Basisschool De Zonnebloem\n\nBeste ouders van groep 5,\n\nOp dinsdag 8 oktober is er een ouderavond. De avond begint om 19.30 uur en duurt tot 21.00 uur.\n\nJuf Fatima vertelt over de lessen in groep 5. Daarna kunt u de schriften van uw kind bekijken.\n\nKinderen mogen niet mee naar de ouderavond.\n\nWilt u laten weten of u komt? Vul het strookje in en geef het vóór 1 oktober aan uw kind mee.\n\nEr is koffie en thee.\n\nMet vriendelijke groet,\nJuf Fatima",
+      "word_count": 85,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q07",
+        "stem": "Wat gebeurt er op de ouderavond?",
+        "options": {
+         "A": "De juf vertelt over de lessen.",
+         "B": "De kinderen laten een toneelstuk zien.",
+         "C": "De ouders praten met de directeur."
+        },
+        "key": "A",
+        "reason_en": "Teacher Fatima explains the lessons in group 5.",
+        "evidence": "Juf Fatima vertelt over de lessen in groep 5."
+       },
+       {
+        "id": "A2-M1-LEZ-Q08",
+        "stem": "Wat moeten de ouders doen?",
+        "options": {
+         "A": "Op een papier zeggen of ze komen.",
+         "B": "De juf bellen voor een afspraak.",
+         "C": "Koffie en thee meenemen."
+        },
+        "key": "A",
+        "reason_en": "Parents fill in the slip to say whether they come.",
+        "evidence": "Vul het strookje in"
+       },
+       {
+        "id": "A2-M1-LEZ-Q09",
+        "stem": "Wie mag niet naar de ouderavond?",
+        "options": {
+         "A": "Ouders van groep 4.",
+         "B": "De kinderen.",
+         "C": "Opa’s en oma’s."
+        },
+        "key": "B",
+        "reason_en": "Children may not come.",
+        "evidence": "Kinderen mogen niet mee naar de ouderavond."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T4",
+      "title": "Openingstijden zwembad De Golf",
+      "genre": "rooster",
+      "intended_reader": "bezoekers van het zwembad",
+      "body": "Zwembad De Golf – openingstijden\n\nMaandag: 7.00 – 9.00 baantjes zwemmen | 14.00 – 17.00 vrij zwemmen\nDinsdag: 7.00 – 9.00 baantjes zwemmen | gesloten in de middag (zwemles)\nWoensdag: 13.00 – 17.00 vrij zwemmen\nDonderdag: 7.00 – 9.00 baantjes zwemmen | 19.00 – 21.00 zwemmen voor vrouwen\nVrijdag: 14.00 – 21.00 vrij zwemmen\nZaterdag en zondag: 10.00 – 16.00 vrij zwemmen\n\nKinderen onder 8 jaar zwemmen altijd met een volwassene.\nVrij zwemmen: € 5,50. Kinderen tot 12 jaar: € 4,00.",
+      "word_count": 87,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q10",
+        "stem": "Wanneer kunnen vrouwen apart zwemmen?",
+        "options": {
+         "A": "Op dinsdagmiddag.",
+         "B": "Op donderdagavond.",
+         "C": "Op zaterdagochtend."
+        },
+        "key": "B",
+        "reason_en": "Thursday 19.00-21.00 is women-only swimming.",
+        "evidence": "19.00 – 21.00 zwemmen voor vrouwen"
+       },
+       {
+        "id": "A2-M1-LEZ-Q11",
+        "stem": "Waarom is het zwembad op dinsdagmiddag gesloten?",
+        "options": {
+         "A": "Dan wordt het bad schoongemaakt.",
+         "B": "Dan zijn er wedstrijden.",
+         "C": "Dan zijn er zwemlessen."
+        },
+        "key": "C",
+        "reason_en": "Closed in the afternoon because of swimming lessons.",
+        "evidence": "gesloten in de middag (zwemles)"
+       },
+       {
+        "id": "A2-M1-LEZ-Q12",
+        "stem": "Een moeder gaat met haar zoon van 10 vrij zwemmen. Hoeveel betalen ze samen?",
+        "options": {
+         "A": "€ 9,50.",
+         "B": "€ 11,00.",
+         "C": "€ 8,00."
+        },
+        "key": "A",
+        "reason_en": "Adult €5.50 + child under 12 €4.00 = €9.50.",
+        "evidence": "Kinderen tot 12 jaar: € 4,00."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T5",
+      "title": "E-mail van een collega",
+      "genre": "e-mail",
+      "intended_reader": "collega",
+      "body": "Van: Kevin\nAan: Ali\nOnderwerp: dienst ruilen?\n\nHoi Ali,\n\nIk heb een vraag. Volgende week zaterdag moet ik werken, maar mijn zus gaat trouwen. Kun jij mijn dienst doen? Ik werk dan van 8.00 tot 16.00 uur.\n\nIk kan jouw dienst op zondag 14 april doen. Dan heb jij een vrije zondag.\n\nAls je ja zegt, vertel ik het aan Marja. Zij maakt het rooster.\n\nLaat je het vandaag nog weten?\n\nGroetjes,\nKevin",
+      "word_count": 75,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q13",
+        "stem": "Waarom wil Kevin ruilen?",
+        "options": {
+         "A": "Hij is zaterdag ziek.",
+         "B": "Zijn zus gaat trouwen.",
+         "C": "Hij gaat op vakantie."
+        },
+        "key": "B",
+        "reason_en": "His sister is getting married.",
+        "evidence": "mijn zus gaat trouwen"
+       },
+       {
+        "id": "A2-M1-LEZ-Q14",
+        "stem": "Wat biedt Kevin aan Ali aan?",
+        "options": {
+         "A": "Hij geeft Ali geld voor de dienst.",
+         "B": "Hij werkt een zaterdag voor Ali.",
+         "C": "Hij werkt een zondag voor Ali."
+        },
+        "key": "C",
+        "reason_en": "Kevin offers to work Ali's Sunday shift on 14 April.",
+        "evidence": "Ik kan jouw dienst op zondag 14 april doen."
+       },
+       {
+        "id": "A2-M1-LEZ-Q15",
+        "stem": "Wat doet Kevin als Ali ja zegt?",
+        "options": {
+         "A": "Hij stuurt Ali een nieuw rooster.",
+         "B": "Hij vraagt het ook aan Marja.",
+         "C": "Hij vertelt het aan de collega die het rooster maakt."
+        },
+        "key": "C",
+        "reason_en": "He will tell Marja, who makes the schedule.",
+        "evidence": "Als je ja zegt, vertel ik het aan Marja."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T6",
+      "title": "Grof afval: hoe werkt het?",
+      "genre": "folder van de gemeente",
+      "intended_reader": "inwoners",
+      "body": "Grof afval: hoe werkt het?\n\nHebt u een oude bank, een kast of een matras? Dat is grof afval. Dat mag niet bij het gewone afval.\n\nU kunt grof afval op twee manieren kwijt:\n\n1. U brengt het zelf naar het afvalbrengpunt aan de Havenweg. Dat is gratis. Neem uw ID-kaart of rijbewijs mee.\n\n2. U laat het ophalen. Maak een afspraak via de website of bel 14 0570. De gemeente haalt maximaal 2 kubieke meter op. Dat kost € 25. Zet het afval op de dag van de afspraak vóór 7.30 uur buiten.\n\nLet op: zet grof afval nooit zonder afspraak op straat. Dan krijgt u een boete.",
+      "word_count": 110,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q16",
+        "stem": "Wat moet u meenemen naar het afvalbrengpunt?",
+        "options": {
+         "A": "Een ID-kaart of rijbewijs.",
+         "B": "Een afspraak van de website.",
+         "C": "€ 25 voor de kosten."
+        },
+        "key": "A",
+        "reason_en": "You must bring ID or a driving licence.",
+        "evidence": "Neem uw ID-kaart of rijbewijs mee."
+       },
+       {
+        "id": "A2-M1-LEZ-Q17",
+        "stem": "Wat kost het als de gemeente uw grof afval ophaalt?",
+        "options": {
+         "A": "Niets.",
+         "B": "€ 25.",
+         "C": "€ 2."
+        },
+        "key": "B",
+        "reason_en": "Collection costs €25.",
+        "evidence": "Dat kost € 25."
+       },
+       {
+        "id": "A2-M1-LEZ-Q18",
+        "stem": "Wat gebeurt er als u zonder afspraak een kast op straat zet?",
+        "options": {
+         "A": "De gemeente haalt hem gratis op.",
+         "B": "U moet hem naar de Havenweg brengen.",
+         "C": "U moet een boete betalen."
+        },
+        "key": "C",
+        "reason_en": "Putting it out without an appointment means a fine.",
+        "evidence": "Dan krijgt u een boete."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T7",
+      "title": "Buurtfeest op het Lindeplein",
+      "genre": "bericht in de wijkkrant",
+      "intended_reader": "bewoners van de wijk",
+      "body": "Buurtfeest op het Lindeplein!\n\nOp zaterdag 15 juni is het weer buurtfeest. Iedereen uit de wijk is welkom.\n\nVan 14.00 tot 17.00 uur zijn er spelletjes voor kinderen en een springkussen. Om 17.30 uur eten we samen. Neemt u iets lekkers mee om te delen? Bijvoorbeeld een salade, soep of iets uit uw eigen land.\n\nOm 19.00 uur begint de muziek. Om 22.00 uur is het feest afgelopen.\n\nWilt u helpen met opbouwen of opruimen? Meld u dan bij Ingrid van de bewonersgroep: buurtfeest@lindeplein.nl.\n\nHet feest is gratis. Bij regen gaan we naar het buurthuis.",
+      "word_count": 102,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q19",
+        "stem": "Wat vraagt de bewonersgroep aan de bewoners?",
+        "options": {
+         "A": "Eten meenemen om met anderen te delen.",
+         "B": "Geld geven voor de muziek.",
+         "C": "Spelletjes voor de kinderen maken."
+        },
+        "key": "A",
+        "reason_en": "People are asked to bring something tasty to share.",
+        "evidence": "Neemt u iets lekkers mee om te delen?"
+       },
+       {
+        "id": "A2-M1-LEZ-Q20",
+        "stem": "Hoe laat beginnen de mensen samen te eten?",
+        "options": {
+         "A": "Om half zes.",
+         "B": "Om twee uur.",
+         "C": "Om zeven uur."
+        },
+        "key": "A",
+        "reason_en": "Eating together starts at 17.30.",
+        "evidence": "Om 17.30 uur eten we samen."
+       },
+       {
+        "id": "A2-M1-LEZ-Q21",
+        "stem": "Wat gebeurt er als het regent?",
+        "options": {
+         "A": "Het feest is dan in het buurthuis.",
+         "B": "Het feest gaat dan niet door.",
+         "C": "Het feest is dan op zondag."
+        },
+        "key": "A",
+        "reason_en": "In rain the party moves to the community centre.",
+        "evidence": "Bij regen gaan we naar het buurthuis."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LEZ-T8",
+      "title": "Lid worden van de bibliotheek",
+      "genre": "informatie op een website",
+      "intended_reader": "mensen die lid willen worden",
+      "body": "Lid worden van de bibliotheek\n\nBent u jonger dan 18 jaar? Dan is lid worden gratis. U mag 10 boeken tegelijk lenen.\n\nBent u 18 jaar of ouder? Dan kunt u kiezen:\n– Basis: € 3,50 per maand. U leent 5 boeken tegelijk.\n– Plus: € 5,50 per maand. U leent 15 boeken tegelijk. E-books zijn ook gratis.\n\nU leent een boek voor 3 weken. Wilt u het langer houden? Dan kunt u het online verlengen. Dat kan twee keer.\n\nBrengt u een boek te laat terug? Dan betaalt u € 0,25 per dag.\n\nLid worden doet u aan de balie. Neem een legitimatiebewijs en een bankpas mee.",
+      "word_count": 109,
+      "questions": [
+       {
+        "id": "A2-M1-LEZ-Q22",
+        "stem": "Hoeveel boeken mag een meisje van 15 tegelijk lenen?",
+        "options": {
+         "A": "5 boeken.",
+         "B": "10 boeken.",
+         "C": "15 boeken."
+        },
+        "key": "B",
+        "reason_en": "Under-18s may borrow 10 books at a time.",
+        "evidence": "U mag 10 boeken tegelijk lenen."
+       },
+       {
+        "id": "A2-M1-LEZ-Q23",
+        "stem": "Wat is een voordeel van het Plus-abonnement?",
+        "options": {
+         "A": "Je mag boeken langer houden.",
+         "B": "Je betaalt geen boete als je te laat bent.",
+         "C": "Je kunt ook gratis e-books lezen."
+        },
+        "key": "C",
+        "reason_en": "With Plus, e-books are also free.",
+        "evidence": "E-books zijn ook gratis."
+       },
+       {
+        "id": "A2-M1-LEZ-Q24",
+        "stem": "Hoe vaak kunt u een boek verlengen?",
+        "options": {
+         "A": "Eén keer.",
+         "B": "Drie keer.",
+         "C": "Twee keer."
+        },
+        "key": "C",
+        "reason_en": "You can extend online twice.",
+        "evidence": "Dat kan twee keer."
+       },
+       {
+        "id": "A2-M1-LEZ-Q25",
+        "stem": "Wat moet u meenemen als u lid wilt worden?",
+        "options": {
+         "A": "Een legitimatiebewijs en een bankpas.",
+         "B": "Een pasfoto en een bankpas.",
+         "C": "Een brief van de gemeente."
+        },
+        "key": "A",
+        "reason_en": "Bring ID and a bank card.",
+        "evidence": "Neem een legitimatiebewijs en een bankpas mee."
+       }
+      ]
+     }
+    ]
+   },
+   "luisteren": {
+    "minutes": 45,
+    "on_computer": true,
+    "plays_per_fragment": 1,
+    "options_per_question": 3,
+    "item_count_status": "AlmiDutch design; official item count UNCONFIRMED; play-once is AlmiDutch exam-mode setting",
+    "fragments": [
+     {
+      "id": "A2-M1-LUI-F01",
+      "type": "film",
+      "setting": "Bij de bakker",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Verkoopster",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Klant",
+        "text": "Goedemorgen. Mag ik een bruin brood?"
+       },
+       {
+        "speaker": "Verkoopster",
+        "text": "Heel of half?"
+       },
+       {
+        "speaker": "Klant",
+        "text": "Een half, alstublieft. En vier krentenbollen."
+       },
+       {
+        "speaker": "Verkoopster",
+        "text": "Dat is samen vijf euro twintig. Wilt u een tasje?"
+       },
+       {
+        "speaker": "Klant",
+        "text": "Nee, dank u. Ik heb zelf een tas bij me."
+       }
+      ],
+      "word_count": 35,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q01",
+        "stem": "Wat koopt de man?",
+        "options": {
+         "A": "Een heel bruin brood en vier krentenbollen.",
+         "B": "Een half wit brood en vier krentenbollen.",
+         "C": "Een half bruin brood en vier krentenbollen."
+        },
+        "key": "C",
+        "reason_en": "He asks for half a brown loaf and four currant buns.",
+        "evidence": "Een half, alstublieft. En vier krentenbollen."
+       }
+      ],
+      "film_description": "Een bakkerij. Achter de toonbank staat een vrouw met een schort. Een man wijst naar de broden op de plank."
+     },
+     {
+      "id": "A2-M1-LUI-F02",
+      "type": "film",
+      "setting": "Op het werk",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Leidinggevende",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Medewerker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-3Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Leidinggevende",
+        "text": "Hoi Mo. Je pauze is van tien tot kwart over tien. De lunch is om half één."
+       },
+       {
+        "speaker": "Medewerker",
+        "text": "Oké. Waar kan ik mijn eten bewaren?"
+       },
+       {
+        "speaker": "Leidinggevende",
+        "text": "In de koelkast hier in de kantine. Schrijf wel je naam erop."
+       }
+      ],
+      "word_count": 36,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q02",
+        "stem": "Waar moet Mo zijn eten bewaren?",
+        "options": {
+         "A": "In zijn eigen kluisje bij de deur.",
+         "B": "Op zijn eigen werkplek.",
+         "C": "In de koelkast in de kantine."
+        },
+        "key": "C",
+        "reason_en": "He is told to use the fridge in the canteen.",
+        "evidence": "In de koelkast hier in de kantine."
+       }
+      ],
+      "film_description": "Een kantine in een fabriek. Een vrouw met een map praat met een jonge man in werkkleding. Op de muur hangt een klok: het is tien uur."
+     },
+     {
+      "id": "A2-M1-LUI-F03",
+      "type": "luistertekst",
+      "setting": "Bericht op het antwoordapparaat",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Assistente",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+2Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Assistente",
+        "text": "Goedemiddag, dit is de tandartspraktijk. U hebt morgen om tien uur een afspraak. Helaas is de tandarts ziek. Wilt u ons terugbellen voor een nieuwe afspraak? Ons nummer is 020 – 61 41 22. Dank u wel."
+       }
+      ],
+      "word_count": 36,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q03",
+        "stem": "Wat moet de luisteraar doen?",
+        "options": {
+         "A": "Morgen om tien uur komen.",
+         "B": "Naar een andere tandarts gaan.",
+         "C": "De praktijk terugbellen."
+        },
+        "key": "C",
+        "reason_en": "The dentist is ill; call back for a new appointment.",
+        "evidence": "Wilt u ons terugbellen voor een nieuwe afspraak?"
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F04",
+      "type": "film",
+      "setting": "Op straat",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Vrouw",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Man",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Vrouw",
+        "text": "Pardon, waar is het station?"
+       },
+       {
+        "speaker": "Man",
+        "text": "Loop hier rechtdoor. Bij de kerk gaat u links. Dan ziet u het station al."
+       },
+       {
+        "speaker": "Vrouw",
+        "text": "Is het ver?"
+       },
+       {
+        "speaker": "Man",
+        "text": "Nee hoor, vijf minuten lopen."
+       }
+      ],
+      "word_count": 28,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q04",
+        "stem": "Wat moet de vrouw bij de kerk doen?",
+        "options": {
+         "A": "Rechtsaf gaan.",
+         "B": "Linksaf gaan.",
+         "C": "De bus nemen."
+        },
+        "key": "B",
+        "reason_en": "At the church she must turn left.",
+        "evidence": "Bij de kerk gaat u links."
+       }
+      ],
+      "film_description": "Een drukke straat. Een vrouw met een kaart in haar hand spreekt een man aan bij een bushalte."
+     },
+     {
+      "id": "A2-M1-LUI-F05",
+      "type": "luistertekst",
+      "setting": "Omroepbericht in de supermarkt",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Omroeper",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-2Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Omroeper",
+        "text": "Beste klanten, vandaag zijn de appels in de aanbieding. Twee kilo voor maar twee euro. De aanbieding geldt alleen vandaag. Ook nieuw: vers brood uit onze eigen bakkerij, elke dag vanaf acht uur."
+       }
+      ],
+      "word_count": 33,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q05",
+        "stem": "Wat is vandaag goedkoper?",
+        "options": {
+         "A": "Appels.",
+         "B": "Brood.",
+         "C": "Peren."
+        },
+        "key": "A",
+        "reason_en": "Apples are on offer today.",
+        "evidence": "vandaag zijn de appels in de aanbieding"
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F06",
+      "type": "film",
+      "setting": "Bij de huisarts",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Huisarts",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Patiënte",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Huisarts",
+        "text": "Uw keel is rood. Het is een virus. Neem paracetamol en drink veel water."
+       },
+       {
+        "speaker": "Patiënte",
+        "text": "Moet ik terugkomen?"
+       },
+       {
+        "speaker": "Huisarts",
+        "text": "Alleen als u na een week nog koorts hebt."
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q06",
+        "stem": "Wanneer moet de vrouw terugkomen?",
+        "options": {
+         "A": "Als ze na een week nog koorts heeft.",
+         "B": "Morgen, voor een nieuwe controle bij de dokter.",
+         "C": "Als ze geen paracetamol meer heeft."
+        },
+        "key": "A",
+        "reason_en": "Only if she still has a fever after a week.",
+        "evidence": "Alleen als u na een week nog koorts hebt."
+       }
+      ],
+      "film_description": "Een spreekkamer. Een vrouw zit op een stoel en houdt haar hand tegen haar keel. De dokter kijkt in haar mond met een lampje."
+     },
+     {
+      "id": "A2-M1-LUI-F07",
+      "type": "film",
+      "setting": "Bij de gemeente",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Medewerkster",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Man",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-5Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Medewerkster",
+        "text": "U bent uw handtekening vergeten. Hier, onderaan."
+       },
+       {
+        "speaker": "Man",
+        "text": "O, sorry. Moet ik nog iets doen?"
+       },
+       {
+        "speaker": "Medewerkster",
+        "text": "Nee, verder is alles goed. U krijgt binnen twee weken een brief."
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q07",
+        "stem": "Wat is de man vergeten?",
+        "options": {
+         "A": "Zijn handtekening.",
+         "B": "Zijn paspoort.",
+         "C": "Een pasfoto."
+        },
+        "key": "A",
+        "reason_en": "He forgot to sign the form.",
+        "evidence": "U bent uw handtekening vergeten."
+       },
+       {
+        "id": "A2-M1-LUI-Q08",
+        "stem": "Wat gebeurt er nu?",
+        "options": {
+         "A": "De man moet terugkomen.",
+         "B": "De man moet een nieuw formulier halen.",
+         "C": "De man krijgt een brief."
+        },
+        "key": "C",
+        "reason_en": "He will receive a letter within two weeks.",
+        "evidence": "U krijgt binnen twee weken een brief."
+       }
+      ],
+      "film_description": "Een balie in het gemeentehuis. Een man geeft een formulier aan een medewerkster. Ze kijkt naar het formulier en schudt haar hoofd."
+     },
+     {
+      "id": "A2-M1-LUI-F08",
+      "type": "luistertekst",
+      "setting": "Weerbericht op de radio",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Weervrouw",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Weervrouw",
+        "text": "Vandaag is het droog en zonnig, met een temperatuur van twintig graden. Morgen wordt het kouder en gaat het regenen. Neem dus morgen een paraplu mee."
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q09",
+        "stem": "Hoe is het weer morgen?",
+        "options": {
+         "A": "Koud en nat.",
+         "B": "Warm en zonnig.",
+         "C": "Droog en koud."
+        },
+        "key": "A",
+        "reason_en": "Tomorrow will be colder with rain.",
+        "evidence": "Morgen wordt het kouder en gaat het regenen."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F09",
+      "type": "film",
+      "setting": "In de klas van de taalschool",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Docent",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-4Hz",
+        "rate": "-3%"
+       },
+       {
+        "name": "Cursiste",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Cursiste",
+        "text": "Meester, wanneer is het examen?"
+       },
+       {
+        "speaker": "Docent",
+        "text": "Het examen is op 12 maart. Volgende week maken we een proefexamen in de klas."
+       },
+       {
+        "speaker": "Cursiste",
+        "text": "Moeten we daarvoor iets meenemen?"
+       },
+       {
+        "speaker": "Docent",
+        "text": "Alleen een pen. Woordenboeken mogen niet."
+       }
+      ],
+      "word_count": 31,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q10",
+        "stem": "Wat gebeurt er volgende week?",
+        "options": {
+         "A": "Ze oefenen in de klas met een proefexamen.",
+         "B": "Ze doen het echte examen.",
+         "C": "Ze krijgen een nieuw woordenboek."
+        },
+        "key": "A",
+        "reason_en": "Next week they do a practice exam in class.",
+        "evidence": "Volgende week maken we een proefexamen in de klas."
+       }
+      ],
+      "film_description": "Een klaslokaal. Een docent staat bij het bord. Een cursiste steekt haar vinger op."
+     },
+     {
+      "id": "A2-M1-LUI-F10",
+      "type": "luistertekst",
+      "setting": "Gesprek aan de telefoon met een vriendin",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Lina",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+3Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Mira",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Lina",
+        "text": "Hoi Mira! Zullen we zaterdag samen naar de markt gaan?"
+       },
+       {
+        "speaker": "Mira",
+        "text": "Zaterdag kan ik niet, dan werk ik. Zondag wel."
+       },
+       {
+        "speaker": "Lina",
+        "text": "Zondag is er geen markt. Zullen we dan zondag naar het park gaan?"
+       },
+       {
+        "speaker": "Mira",
+        "text": "Leuk! Om twee uur?"
+       },
+       {
+        "speaker": "Lina",
+        "text": "Goed, tot zondag!"
+       }
+      ],
+      "word_count": 39,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q11",
+        "stem": "Wat gaan Lina en Mira doen?",
+        "options": {
+         "A": "Zondag naar het park gaan.",
+         "B": "Zaterdag naar de markt gaan.",
+         "C": "Zondag naar de markt gaan."
+        },
+        "key": "A",
+        "reason_en": "Mira works Saturday; there is no market Sunday; they choose the park on Sunday.",
+        "evidence": "Zullen we dan zondag naar het park gaan?"
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F11",
+      "type": "film",
+      "setting": "In de trein",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Conducteur",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Reiziger",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Conducteur",
+        "text": "Mag ik uw kaartje zien?"
+       },
+       {
+        "speaker": "Reiziger",
+        "text": "Ja, het staat op mijn telefoon. Ik ga naar Groningen."
+       },
+       {
+        "speaker": "Conducteur",
+        "text": "Dan moet u in Zwolle overstappen. Deze trein gaat naar Leeuwarden."
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q12",
+        "stem": "Wat moet de vrouw doen?",
+        "options": {
+         "A": "Uitstappen in Leeuwarden.",
+         "B": "In Zwolle een andere trein nemen.",
+         "C": "Een nieuw kaartje kopen."
+        },
+        "key": "B",
+        "reason_en": "To reach Groningen she must change trains in Zwolle.",
+        "evidence": "Dan moet u in Zwolle overstappen."
+       }
+      ],
+      "film_description": "Een treincoupé. Een conducteur in uniform staat bij een vrouw met een koffer. De vrouw laat haar telefoon zien."
+     },
+     {
+      "id": "A2-M1-LUI-F12",
+      "type": "luistertekst",
+      "setting": "Bericht van de school",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Directeur",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "-2Hz",
+        "rate": "-2%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Directeur",
+        "text": "Beste ouders, morgen is de school om twaalf uur uit. De leraren hebben ’s middags een vergadering. Kinderen die naar de opvang gaan, kunnen daar ’s middags gewoon terecht."
+       }
+      ],
+      "word_count": 29,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q13",
+        "stem": "Waarom is de school morgen om twaalf uur uit?",
+        "options": {
+         "A": "Het is een feestdag.",
+         "B": "De leraren hebben een vergadering.",
+         "C": "De school wordt schoongemaakt."
+        },
+        "key": "B",
+        "reason_en": "Teachers have a meeting in the afternoon.",
+        "evidence": "De leraren hebben ’s middags een vergadering."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F13",
+      "type": "film",
+      "setting": "In een kledingwinkel",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Verkoper",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-2Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Klant",
+        "text": "Deze trui is te groot. Hebt u hem in maat M?"
+       },
+       {
+        "speaker": "Verkoper",
+        "text": "In blauw niet meer, sorry. Wel in het groen."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Groen vind ik niet mooi. Dan neem ik hem niet."
+       }
+      ],
+      "word_count": 30,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q14",
+        "stem": "Wat doet de vrouw?",
+        "options": {
+         "A": "Ze koopt de groene trui.",
+         "B": "Ze koopt de trui niet.",
+         "C": "Ze koopt de blauwe trui in maat L."
+        },
+        "key": "B",
+        "reason_en": "Only green is available in M; she doesn't like green and won't buy.",
+        "evidence": "Dan neem ik hem niet."
+       }
+      ],
+      "film_description": "Een kledingwinkel. Een vrouw komt uit een paskamer met een blauwe trui. De trui is te groot."
+     },
+     {
+      "id": "A2-M1-LUI-F14",
+      "type": "film",
+      "setting": "Bij de buren",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Buurvrouw",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Buurman",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-6Hz",
+        "rate": "-4%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Buurvrouw",
+        "text": "Hallo buurman. Dit pakje is gisteren bij mij bezorgd. Het is voor u."
+       },
+       {
+        "speaker": "Buurman",
+        "text": "O, wat aardig! Ik was gisteren bij mijn dochter. Dank u wel."
+       },
+       {
+        "speaker": "Buurvrouw",
+        "text": "Graag gedaan."
+       }
+      ],
+      "word_count": 27,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q15",
+        "stem": "Waarom brengt de vrouw het pakje?",
+        "options": {
+         "A": "Het is per ongeluk bij haar bezorgd.",
+         "B": "Ze heeft het voor de buurman gekocht.",
+         "C": "De buurman heeft haar dat gevraagd."
+        },
+        "key": "A",
+        "reason_en": "The parcel was delivered to her yesterday but is for him.",
+        "evidence": "Dit pakje is gisteren bij mij bezorgd. Het is voor u."
+       }
+      ],
+      "film_description": "Een voordeur van een rijtjeshuis. Een oudere man doet open. Een vrouw staat voor de deur met een pakje in haar handen."
+     },
+     {
+      "id": "A2-M1-LUI-F15",
+      "type": "luistertekst",
+      "setting": "Telefoongesprek met een taxibedrijf",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Centralist",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Centralist",
+        "text": "Taxi Centrum, goedemiddag."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Goedemiddag. Ik wil een taxi bestellen voor morgenochtend. Ik moet om zeven uur op het station zijn."
+       },
+       {
+        "speaker": "Centralist",
+        "text": "Dan komt de taxi om kwart voor zeven bij u. Wat is uw adres?"
+       },
+       {
+        "speaker": "Klant",
+        "text": "Molenweg 21."
+       }
+      ],
+      "word_count": 36,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q16",
+        "stem": "Hoe laat komt de taxi?",
+        "options": {
+         "A": "Om kwart voor zeven.",
+         "B": "Om zeven uur.",
+         "C": "Om kwart over zeven."
+        },
+        "key": "A",
+        "reason_en": "The taxi will come at a quarter to seven.",
+        "evidence": "Dan komt de taxi om kwart voor zeven bij u."
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F16",
+      "type": "film",
+      "setting": "In het ziekenhuis",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Verpleegkundige",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Bezoeker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Bezoeker",
+        "text": "Ik kom voor mevrouw Yilmaz."
+       },
+       {
+        "speaker": "Verpleegkundige",
+        "text": "Zij ligt op kamer 214. Maar bloemen mogen niet op deze afdeling."
+       },
+       {
+        "speaker": "Bezoeker",
+        "text": "O, dat wist ik niet. Wat moet ik ermee doen?"
+       },
+       {
+        "speaker": "Verpleegkundige",
+        "text": "U kunt ze bij de balie laten. Dan neemt de familie ze mee naar huis."
+       }
+      ],
+      "word_count": 42,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q17",
+        "stem": "Wat moet de man met de bloemen doen?",
+        "options": {
+         "A": "Ze naar kamer 214 brengen.",
+         "B": "Ze bij de balie achterlaten.",
+         "C": "Ze in de auto leggen."
+        },
+        "key": "B",
+        "reason_en": "Flowers are not allowed; leave them at the desk.",
+        "evidence": "U kunt ze bij de balie laten."
+       }
+      ],
+      "film_description": "Een gang in een ziekenhuis. Een man met bloemen loopt naar een verpleegkundige achter een balie. Op een bord staat: ‘Bezoektijd 15.00 – 20.00’."
+     },
+     {
+      "id": "A2-M1-LUI-F17",
+      "type": "luistertekst",
+      "setting": "Reclame op de radio",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Stem",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+2Hz",
+        "rate": "+4%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Stem",
+        "text": "Wilt u leren autorijden? Bij Rijschool Veilig krijgt u de eerste les gratis. Een les duurt een uur. Wij hebben ook lessen in de avond en op zaterdag. Bel nu: 0800 – 12 34."
+       }
+      ],
+      "word_count": 33,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q18",
+        "stem": "Wat krijgt u gratis bij de rijschool?",
+        "options": {
+         "A": "Het examen.",
+         "B": "De lessen op zaterdag.",
+         "C": "De eerste les."
+        },
+        "key": "C",
+        "reason_en": "The first lesson is free.",
+        "evidence": "krijgt u de eerste les gratis"
+       }
+      ]
+     },
+     {
+      "id": "A2-M1-LUI-F18",
+      "type": "film",
+      "setting": "Bij de apotheek",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Apothekersassistente",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-3Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Apothekersassistente",
+        "text": "Neem één tablet ’s ochtends en één ’s avonds, na het eten. Niet op een lege maag."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Hoe lang moet ik ze nemen?"
+       },
+       {
+        "speaker": "Apothekersassistente",
+        "text": "Tien dagen. Ook als u zich eerder beter voelt."
+       }
+      ],
+      "word_count": 32,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q19",
+        "stem": "Wanneer moet de man de tabletten nemen?",
+        "options": {
+         "A": "Voor het eten, één keer per dag.",
+         "B": "Na het eten, twee keer per dag.",
+         "C": "Alleen als hij zich niet goed voelt."
+        },
+        "key": "B",
+        "reason_en": "One tablet morning and evening, after food.",
+        "evidence": "Neem één tablet ’s ochtends en één ’s avonds, na het eten."
+       },
+       {
+        "id": "A2-M1-LUI-Q20",
+        "stem": "Hoe lang moet hij de tabletten nemen?",
+        "options": {
+         "A": "Tot hij zich beter voelt.",
+         "B": "Tien dagen.",
+         "C": "Eén week."
+        },
+        "key": "B",
+        "reason_en": "Ten days, even if he feels better sooner.",
+        "evidence": "Tien dagen. Ook als u zich eerder beter voelt."
+       }
+      ],
+      "film_description": "Een apotheek. Een vrouw achter de balie geeft een doosje medicijnen aan een man. Ze wijst naar het etiket op het doosje."
+     },
+     {
+      "id": "A2-M1-LUI-F19",
+      "type": "film",
+      "setting": "Een sollicitatie in een restaurant",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Eigenaar",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Sollicitante",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+2Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Eigenaar",
+        "text": "Hebt u al eerder in een restaurant gewerkt?"
+       },
+       {
+        "speaker": "Sollicitante",
+        "text": "Ja, twee jaar in de keuken. Maar ik wil nu graag in de bediening werken."
+       },
+       {
+        "speaker": "Eigenaar",
+        "text": "Kunt u ook in het weekend werken?"
+       },
+       {
+        "speaker": "Sollicitante",
+        "text": "Zaterdag wel, zondag niet."
+       },
+       {
+        "speaker": "Eigenaar",
+        "text": "Dat is goed. U kunt volgende week beginnen."
+       }
+      ],
+      "word_count": 42,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q21",
+        "stem": "Wat wil de vrouw graag doen?",
+        "options": {
+         "A": "In de keuken werken.",
+         "B": "In de bediening werken.",
+         "C": "Op zondag werken."
+        },
+        "key": "B",
+        "reason_en": "She worked in the kitchen but now wants to serve customers.",
+        "evidence": "ik wil nu graag in de bediening werken"
+       },
+       {
+        "id": "A2-M1-LUI-Q22",
+        "stem": "Wanneer kan de vrouw niet werken?",
+        "options": {
+         "A": "Op zaterdag.",
+         "B": "Volgende week.",
+         "C": "Op zondag."
+        },
+        "key": "C",
+        "reason_en": "Saturday yes, Sunday no.",
+        "evidence": "Zaterdag wel, zondag niet."
+       }
+      ],
+      "film_description": "Een leeg restaurant in de ochtend. Een man en een jonge vrouw zitten aan een tafel. De vrouw heeft een cv op tafel liggen."
+     },
+     {
+      "id": "A2-M1-LUI-F20",
+      "type": "film",
+      "setting": "Een les over afval scheiden",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Voorlichtster",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "-1Hz",
+        "rate": "-2%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Voorlichtster",
+        "text": "Dit is een leeg pak melk. Dat gaat in de oranje container, samen met plastic en blik. Schillen van groente en fruit gaan in de groene container. En wat overblijft, gaat in de grijze container."
+       }
+      ],
+      "word_count": 35,
+      "questions": [
+       {
+        "id": "A2-M1-LUI-Q23",
+        "stem": "In welke container gaat een leeg melkpak?",
+        "options": {
+         "A": "In de groene container.",
+         "B": "In de grijze container.",
+         "C": "In de oranje container."
+        },
+        "key": "C",
+        "reason_en": "Drink cartons go in the orange bin with plastic and tins.",
+        "evidence": "Dat gaat in de oranje container, samen met plastic en blik."
+       },
+       {
+        "id": "A2-M1-LUI-Q24",
+        "stem": "Wat gaat er in de groene container?",
+        "options": {
+         "A": "Plastic en blik.",
+         "B": "Lege melkpakken.",
+         "C": "Schillen van groente en fruit."
+        },
+        "key": "C",
+        "reason_en": "Vegetable and fruit peel goes in the green bin.",
+        "evidence": "Schillen van groente en fruit gaan in de groene container."
+       }
+      ],
+      "film_description": "Een buurthuis. Een vrouw staat bij drie containers: een groene, een oranje en een grijze. Ze houdt een leeg melkpak omhoog."
+     }
+    ]
+   },
+   "spreken": {
+    "minutes": 35,
+    "on_computer": true,
+    "format": "watch a short film, then answer out loud",
+    "item_count_status": "AlmiDutch design; official item count and answer times UNCONFIRMED",
+    "tasks": [
+     {
+      "id": "A2-M1-SPR-SP01",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de vrouw.",
+      "video_description": "Een vrouw in een buurthuis kijkt in de camera en vraagt vriendelijk: ‘Hoe komt u meestal naar de les?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kom meestal met de fiets.",
+        "words": 6
+       },
+       "strong": {
+        "text": "Ik kom meestal met de fiets, maar als het hard regent, neem ik de bus.",
+        "words": 15
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP02",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de man.",
+      "video_description": "Een man bij een balie van de bibliotheek vraagt: ‘Wat leest u graag?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik lees graag kookboeken.",
+        "words": 4
+       },
+       "strong": {
+        "text": "Ik lees graag kookboeken en verhalen over andere landen. Nederlandse boeken zijn nog een beetje moeilijk voor mij.",
+        "words": 18
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP03",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen de kassière?",
+      "video_description": "U staat in een winkel bij de kassa. De kassière zegt: ‘Dat is vijftien euro.’ U ziet dat u uw portemonnee thuis hebt laten liggen.",
+      "model_answers": {
+       "just_pass": {
+        "text": "O, sorry. Ik heb mijn portemonnee niet bij me. Ik kom straks terug.",
+        "words": 13
+       },
+       "strong": {
+        "text": "O nee, wat vervelend. Ik heb mijn portemonnee thuis laten liggen. Mag ik de boodschappen hier laten staan? Over tien minuten ben ik terug.",
+        "words": 24
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP04",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de collega.",
+      "video_description": "Een collega in een kantine vraagt: ‘Wat heb je gisteravond gedaan?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik heb tv gekeken met mijn man.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Gisteravond heb ik voor mijn familie gekookt en daarna hebben we samen een film gekeken.",
+        "words": 15
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP05",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Vertel de dokter wat er is.",
+      "video_description": "U bent bij de huisarts. De dokter vraagt: ‘Wat is er aan de hand?’ U hebt al drie dagen hoofdpijn.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik heb al drie dagen hoofdpijn. Ik slaap ook slecht.",
+        "words": 10
+       },
+       "strong": {
+        "text": "Ik heb al drie dagen veel hoofdpijn, vooral ’s ochtends. Paracetamol helpt niet goed en ik slaap ook slecht.",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP06",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de buurvrouw.",
+      "video_description": "Een buurvrouw in het trappenhuis vraagt: ‘Hoe lang woont u al in Nederland?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik woon hier al twee jaar.",
+        "words": 6
+       },
+       "strong": {
+        "text": "Ik woon nu twee jaar in Nederland. Eerst woonde ik in Utrecht, en sinds vorig jaar woon ik hier.",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP07",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen Peter?",
+      "video_description": "U belt naar uw werk. Uw leidinggevende neemt op en zegt: ‘Met Peter.’ Uw kind is ziek en u kunt vandaag niet komen.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Hallo Peter, met Nadia. Mijn zoon is ziek. Ik kan vandaag niet komen.",
+        "words": 13
+       },
+       "strong": {
+        "text": "Goedemorgen Peter, met Nadia. Mijn zoon heeft koorts en ik moet bij hem blijven. Ik kan vandaag helaas niet komen werken. Morgen bel ik je weer.",
+        "words": 26
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP08",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de man.",
+      "video_description": "Een man op een verjaardagsfeest vraagt: ‘Wat voor werk doe je?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik werk in een schoonmaakbedrijf.",
+        "words": 5
+       },
+       "strong": {
+        "text": "Ik werk bij een schoonmaakbedrijf. Ik maak kantoren schoon, meestal ’s avonds.",
+        "words": 12
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP09",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen de vrouw?",
+      "video_description": "U zit in de bus. Een oudere vrouw met een wandelstok stapt in. Alle plaatsen zijn bezet, maar u zit.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Mevrouw, wilt u hier zitten?",
+        "words": 5
+       },
+       "strong": {
+        "text": "Mevrouw, gaat u maar hier zitten. Ik sta wel, want ik moet zo toch uitstappen.",
+        "words": 15
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP10",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de docent.",
+      "video_description": "Een docent in een klaslokaal vraagt: ‘Wat vind je het moeilijkst aan Nederlands?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "De uitspraak vind ik moeilijk.",
+        "words": 5
+       },
+       "strong": {
+        "text": "Het moeilijkst vind ik de uitspraak, vooral de ‘g’ en de ‘ui’. Ook praten mensen soms heel snel.",
+        "words": 18
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP11",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen de ober?",
+      "video_description": "U bent in een restaurant. De ober brengt soep, maar u hebt kip besteld.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Sorry, ik heb kip besteld, geen soep.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Pardon, ik denk dat er iets fout is gegaan. Ik heb geen soep besteld, maar de kip met rijst.",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP12",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de vriendin.",
+      "video_description": "Een vriendin aan de telefoon vraagt: ‘Wat ga je in het weekend doen?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik ga naar mijn zus.",
+        "words": 5
+       },
+       "strong": {
+        "text": "Zaterdag ga ik naar mijn zus in Rotterdam, en zondag blijf ik lekker thuis.",
+        "words": 14
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP13",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies één vakantie en vertel waarom.",
+      "video_description": "Een man vraagt: ‘U wilt op vakantie. Welke vakantie kiest u?’ U ziet drie foto’s: een strand met zon, een berg met sneeuw en een stad met musea.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kies het strand. Ik houd van de zon en de zee. In de sneeuw heb ik het te koud.",
+        "words": 20
+       },
+       "strong": {
+        "text": "Ik kies de vakantie aan het strand. Ik houd van de zon en ik zwem graag in de zee. Mijn kinderen kunnen daar lekker spelen. Sneeuw vind ik mooi, maar ik heb het dan snel koud. En een stad is leuk, maar dat is meer voor een weekend.",
+        "words": 48
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP14",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies een cadeau en vertel waarom.",
+      "video_description": "Een vrouw vraagt: ‘U wilt een cadeau kopen voor uw buurvrouw. Zij wordt zeventig. Wat koopt u?’ U ziet drie foto’s: bloemen, een boek en een doos chocolade.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik koop bloemen. Bloemen zijn mooi. Mijn buurvrouw houdt van bloemen.",
+        "words": 11
+       },
+       "strong": {
+        "text": "Ik koop een bos bloemen voor haar. Mijn buurvrouw werkt elke dag in haar tuin, dus ik weet dat ze van bloemen houdt. Chocolade mag ze niet zoveel eten, en ik weet niet welke boeken ze leuk vindt.",
+        "words": 38
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP15",
+      "type": "beschrijven",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Vertel wat u op de foto ziet.",
+      "video_description": "Een man vraagt: ‘Wat ziet u op de foto?’ U ziet een foto van een gezin in een park: een vader die met een kind voetbalt, een moeder die op een kleed zit en een hond.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik zie een park. Een vader speelt voetbal met een kind. De moeder zit op een kleed. Er is ook een hond.",
+        "words": 22
+       },
+       "strong": {
+        "text": "Op de foto zie ik een gezin in het park. De vader voetbalt met een jongetje en de moeder zit op een kleed in het gras. Naast haar ligt een hond. Het is mooi weer, want de zon schijnt.",
+        "words": 39
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SPR-SP16",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies één baan en vertel waarom.",
+      "video_description": "Een vrouw vraagt: ‘U zoekt werk. Welke baan kiest u?’ U ziet drie foto’s: werken in een supermarkt, werken in een kinderopvang en werken in een fabriek.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kies de kinderopvang. Ik werk graag met kinderen. Ik heb zelf ook drie kinderen.",
+        "words": 15
+       },
+       "strong": {
+        "text": "Ik kies de baan in de kinderopvang, omdat ik graag met kinderen werk. Ik heb zelf drie kinderen, dus ik heb veel ervaring. In een fabriek is het werk vaak hetzelfde, en dat vind ik saai.",
+        "words": 36
+       }
+      }
+     }
+    ]
+   },
+   "schrijven": {
+    "minutes": 40,
+    "pen_and_paper": true,
+    "tasks_official": 4,
+    "word_range_status": "AlmiDutch guidance - official word counts are not published",
+    "tasks": [
+     {
+      "id": "A2-M1-SCH-S01",
+      "type": "formulier",
+      "prompt": "U wilt lid worden van de sportschool. Vul het formulier in.\nNaam: …\nAdres: …\nGeboortedatum: …\nTelefoonnummer: …\nWelke sport wilt u doen? …\nOp welke dagen wilt u sporten? …\nWaarom wilt u sporten? (schrijf één zin) …",
+      "word_range": [
+       10,
+       70
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Naam: Amal Hassan\nAdres: Dorpsstraat 14, 3811 AB Amersfoort\nGeboortedatum: 3 mei 1990\nTelefoonnummer: 06 – 12 34 56 78\nWelke sport wilt u doen? Fitness\nOp welke dagen wilt u sporten? Maandag en woensdag\nWaarom wilt u sporten? Ik wil gezond blijven.",
+        "words": 42
+       },
+       "strong": {
+        "text": "Naam: Amal Hassan\nAdres: Dorpsstraat 14, 3811 AB Amersfoort\nGeboortedatum: 3 mei 1990\nTelefoonnummer: 06 – 12 34 56 78\nWelke sport wilt u doen? Fitness en yoga\nOp welke dagen wilt u sporten? Maandagavond en woensdagochtend\nWaarom wilt u sporten? Ik zit de hele dag op mijn werk en ik wil meer bewegen, zodat ik minder last van mijn rug heb.",
+        "words": 61
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SCH-S02",
+      "type": "kort bericht",
+      "prompt": "Uw collega Linda heeft u geholpen met een moeilijke klus. Schrijf een kort bericht aan Linda. Bedank haar en stel iets voor om samen te doen.",
+      "word_range": [
+       20,
+       60
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Hoi Linda,\nBedankt voor je hulp vandaag. Dat was heel aardig. Zullen we morgen samen koffie drinken? Ik trakteer!\nGroetjes, Samira",
+        "words": 21
+       },
+       "strong": {
+        "text": "Hoi Linda,\nHartelijk bedankt voor je hulp met de bestellingen vandaag. Zonder jou was ik nooit op tijd klaar geweest. Zullen we morgen in de pauze samen koffie drinken? Ik trakteer op een stuk appeltaart!\nGroetjes, Samira",
+        "words": 37
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SCH-S03",
+      "type": "e-mail",
+      "prompt": "Uw kind is ziek en kan morgen niet naar school. Schrijf een e-mail aan de leerkracht.\nSchrijf:\n– wie u bent;\n– wat er met uw kind is;\n– wanneer uw kind waarschijnlijk weer komt.",
+      "word_range": [
+       25,
+       80
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Beste juf Petra,\nIk ben de moeder van Noah uit groep 4. Noah is ziek. Hij heeft koorts. Hij kan morgen niet naar school komen. Ik denk dat hij maandag weer komt.\nMet vriendelijke groet,\nAyesha Malik",
+        "words": 37
+       },
+       "strong": {
+        "text": "Beste juf Petra,\nIk ben de moeder van Noah uit groep 4. Noah heeft sinds vanmiddag hoge koorts en hij hoest veel, dus hij blijft morgen thuis. Ik ga morgen met hem naar de huisarts. Als het beter gaat, komt hij maandag weer naar school. Kunt u mij laten weten welk huiswerk hij moet maken?\nMet vriendelijke groet,\nAyesha Malik",
+        "words": 60
+       }
+      }
+     },
+     {
+      "id": "A2-M1-SCH-S04",
+      "type": "brief",
+      "prompt": "U woont in een huurhuis. De verwarming is kapot. Schrijf een korte brief aan de woningcorporatie.\nSchrijf:\n– wat er kapot is en sinds wanneer;\n– wat het probleem is voor u;\n– wat u wilt.",
+      "word_range": [
+       30,
+       90
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Geachte heer, mevrouw,\nMijn verwarming is kapot. Dat is sinds zaterdag. Het is erg koud in huis. Mijn kinderen zijn klein en ze hebben het koud. Wilt u snel iemand sturen om de verwarming te maken?\nMet vriendelijke groet,\nMehmet Kaya\nRozenlaan 7",
+        "words": 43
+       },
+       "strong": {
+        "text": "Geachte heer, mevrouw,\nSinds zaterdag 12 januari is de verwarming in mijn woning aan de Rozenlaan 7 kapot. De radiatoren blijven koud, ook als ik de thermostaat hoger zet. Het is nu ’s nachts maar veertien graden in huis, en ik heb twee kleine kinderen. Wilt u zo snel mogelijk een monteur sturen? Ik ben elke dag na drie uur thuis.\nMet vriendelijke groet,\nMehmet Kaya\nTelefoon: 06 – 98 76 54 32",
+        "words": 72
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "A2-M2",
+   "lezen": {
+    "minutes": 65,
+    "on_computer": true,
+    "options_per_question": 3,
+    "item_count_status": "AlmiDutch design; official item count UNCONFIRMED",
+    "texts": [
+     {
+      "id": "A2-M2-LEZ-T1",
+      "title": "Briefje in de lift",
+      "genre": "mededeling",
+      "intended_reader": "bewoners van de flat",
+      "body": "Beste bewoners,\n\nOp donderdag 14 november doet de lift het niet. Er komt een monteur voor onderhoud. Hij werkt van 8.00 tot 16.00 uur.\n\nHebt u hulp nodig met boodschappen of met de trap? Bel dan de huismeester, Jan, op 06 – 23 45 67 89.\n\nWoont u op de 8e verdieping of hoger en kunt u slecht lopen? Laat het Jan dan vóór dinsdag weten.\n\nExcuses voor het ongemak.\n\nWoonstichting De Toren",
+      "word_count": 74,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q01",
+        "stem": "Waarom doet de lift het niet op 14 november?",
+        "options": {
+         "A": "De lift is kapotgegaan.",
+         "B": "Er is geen stroom in de flat.",
+         "C": "Er wordt aan de lift gewerkt."
+        },
+        "key": "C",
+        "reason_en": "A technician comes for maintenance.",
+        "evidence": "Er komt een monteur voor onderhoud."
+       },
+       {
+        "id": "A2-M2-LEZ-Q02",
+        "stem": "Wie kan Jan om hulp vragen?",
+        "options": {
+         "A": "Bewoners die de monteur willen spreken.",
+         "B": "Bewoners die hulp nodig hebben met boodschappen.",
+         "C": "Bewoners die de lift willen gebruiken."
+        },
+        "key": "B",
+        "reason_en": "Call Jan if you need help with shopping or the stairs.",
+        "evidence": "Hebt u hulp nodig met boodschappen of met de trap?"
+       },
+       {
+        "id": "A2-M2-LEZ-Q03",
+        "stem": "Wat moeten bewoners van hoog in de flat die slecht lopen doen?",
+        "options": {
+         "A": "Op donderdag na vier uur naar huis komen.",
+         "B": "Dat vóór dinsdag aan Jan doorgeven.",
+         "C": "De woonstichting een brief sturen."
+        },
+        "key": "B",
+        "reason_en": "Tell Jan before Tuesday.",
+        "evidence": "Laat het Jan dan vóór dinsdag weten."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T2",
+      "title": "Sms van de tandarts",
+      "genre": "sms-bericht",
+      "intended_reader": "patiënt",
+      "body": "Tandartspraktijk Witte Tand:\nHerinnering: u hebt een afspraak op maandag 3 maart om 9.15 uur bij tandarts De Graaf.\nKunt u niet komen? Bel ons minimaal 24 uur van tevoren: 010 – 22 33 44.\nTe laat afgezegd of niet gekomen? Dan betaalt u € 35.\nNeem uw verzekeringspas mee.",
+      "word_count": 50,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q04",
+        "stem": "Wat is het doel van dit bericht?",
+        "options": {
+         "A": "De patiënt aan een afspraak herinneren.",
+         "B": "De patiënt uitnodigen voor een nieuwe afspraak.",
+         "C": "De patiënt vragen om een rekening te betalen."
+        },
+        "key": "A",
+        "reason_en": "It is a reminder of an appointment.",
+        "evidence": "Herinnering: u hebt een afspraak"
+       },
+       {
+        "id": "A2-M2-LEZ-Q05",
+        "stem": "Wanneer moet u € 35 betalen?",
+        "options": {
+         "A": "Als u op vrijdag belt dat u niet komt.",
+         "B": "Als u uw verzekeringspas vergeet.",
+         "C": "Als u op maandag om 8 uur ’s ochtends afzegt."
+        },
+        "key": "C",
+        "reason_en": "Cancelling less than 24 hours ahead costs €35; Monday 8:00 is too late for a 9:15 appointment.",
+        "evidence": "Te laat afgezegd of niet gekomen? Dan betaalt u € 35."
+       },
+       {
+        "id": "A2-M2-LEZ-Q06",
+        "stem": "Wat moet de patiënt meenemen naar de afspraak?",
+        "options": {
+         "A": "Zijn verzekeringspas.",
+         "B": "Zijn telefoon met de sms.",
+         "C": "€ 35 voor de tandarts."
+        },
+        "key": "A",
+        "reason_en": "The message says to bring the insurance card.",
+        "evidence": "Neem uw verzekeringspas mee."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T3",
+      "title": "Vacature: hulp in de keuken",
+      "genre": "advertentie",
+      "intended_reader": "mensen die werk zoeken",
+      "body": "Restaurant De Kade zoekt:\nHULP IN DE KEUKEN (20 uur per week)\n\nWat ga je doen?\n– Groente snijden\n– Afwassen\n– De keuken schoonmaken\n\nWij vragen:\n– Je kunt goed samenwerken.\n– Je kunt werken op vrijdag, zaterdag en zondag.\n– Je spreekt een beetje Nederlands.\n– Ervaring is niet nodig. Wij leren je alles.\n\nWij bieden:\n– Een vast salaris per uur\n– Gratis eten tijdens je dienst\n\nInteresse? Kom langs bij Rachid, dinsdag tot en met donderdag tussen 14.00 en 16.00 uur. Neem je cv mee.",
+      "word_count": 82,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q07",
+        "stem": "Wat hoort bij dit werk?",
+        "options": {
+         "A": "Eten koken.",
+         "B": "Afwassen.",
+         "C": "Klanten helpen."
+        },
+        "key": "B",
+        "reason_en": "Washing up is one of the tasks.",
+        "evidence": "Afwassen"
+       },
+       {
+        "id": "A2-M2-LEZ-Q08",
+        "stem": "Wie kan solliciteren?",
+        "options": {
+         "A": "Iemand met ervaring die alleen doordeweeks kan werken.",
+         "B": "Iemand die alleen op maandag en dinsdag kan werken.",
+         "C": "Iemand zonder ervaring die in het weekend kan werken."
+        },
+        "key": "C",
+        "reason_en": "Experience is not needed; weekend availability is.",
+        "evidence": "Ervaring is niet nodig. Wij leren je alles."
+       },
+       {
+        "id": "A2-M2-LEZ-Q09",
+        "stem": "Hoe kun je solliciteren?",
+        "options": {
+         "A": "Een e-mail sturen naar Rachid.",
+         "B": "Bellen op dinsdag na vier uur.",
+         "C": "Langsgaan bij het restaurant met je cv."
+        },
+        "key": "C",
+        "reason_en": "Go to the restaurant and bring your CV.",
+        "evidence": "Kom langs bij Rachid"
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T4",
+      "title": "Informatie van het consultatiebureau",
+      "genre": "folder",
+      "intended_reader": "ouders van een baby",
+      "body": "Welkom bij het consultatiebureau!\n\nUw baby komt regelmatig bij ons. Wij kijken hoe uw kind groeit. Wij meten en wegen uw baby. Uw kind krijgt hier ook vaccinaties (prikken).\n\nU krijgt altijd een brief met de datum en de tijd van de afspraak. Kunt u niet? Bel ons dan om een nieuwe afspraak te maken.\n\nHebt u vragen over eten, slapen of huilen? U kunt het ons altijd vragen. Wij helpen u graag.\n\nHet consultatiebureau is gratis.\n\nNeem het groeiboekje van uw baby mee naar elke afspraak.",
+      "word_count": 87,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q10",
+        "stem": "Wat gebeurt er op het consultatiebureau?",
+        "options": {
+         "A": "Ze geven de baby eten.",
+         "B": "Ze geven ouders les in koken.",
+         "C": "Ze kijken hoe de baby groeit."
+        },
+        "key": "C",
+        "reason_en": "They check the baby's growth, measure and weigh.",
+        "evidence": "Wij kijken hoe uw kind groeit."
+       },
+       {
+        "id": "A2-M2-LEZ-Q11",
+        "stem": "Hoeveel kost het consultatiebureau?",
+        "options": {
+         "A": "Niets.",
+         "B": "Dat staat in de brief.",
+         "C": "Dat hangt af van de verzekering."
+        },
+        "key": "A",
+        "reason_en": "It is free.",
+        "evidence": "Het consultatiebureau is gratis."
+       },
+       {
+        "id": "A2-M2-LEZ-Q12",
+        "stem": "Wat moet u altijd meenemen?",
+        "options": {
+         "A": "De brief met de afspraak.",
+         "B": "Het groeiboekje van de baby.",
+         "C": "Uw verzekeringspas."
+        },
+        "key": "B",
+        "reason_en": "Bring the baby's growth booklet.",
+        "evidence": "Neem het groeiboekje van uw baby mee naar elke afspraak."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T5",
+      "title": "Bericht in de groepsapp van de klas",
+      "genre": "chatbericht",
+      "intended_reader": "ouders van groep 6",
+      "body": "Hallo allemaal! 😊\n\nVrijdag gaan we met groep 6 naar de kinderboerderij. We vertrekken om 9.00 uur met de bus vanaf school. We zijn om 14.30 uur terug.\n\nGeef uw kind mee:\n– een lunchpakket en iets te drinken\n– laarzen of oude schoenen (het kan modderig zijn!)\n– een regenjas\n\nSnoep is niet nodig, de kinderen krijgen daar een ijsje.\n\nWie wil mee als begeleider? Ik zoek nog twee ouders. Stuur mij een berichtje.\n\nGroetjes, meester Tim",
+      "word_count": 76,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q13",
+        "stem": "Wat moeten de kinderen meenemen?",
+        "options": {
+         "A": "Geld voor een ijsje.",
+         "B": "Eten en drinken voor de lunch.",
+         "C": "Snoep voor in de bus."
+        },
+        "key": "B",
+        "reason_en": "Children must bring a packed lunch and a drink.",
+        "evidence": "een lunchpakket en iets te drinken"
+       },
+       {
+        "id": "A2-M2-LEZ-Q14",
+        "stem": "Waarom moeten de kinderen oude schoenen aan?",
+        "options": {
+         "A": "Het kan er vies en nat zijn.",
+         "B": "Ze gaan een lange wandeling maken.",
+         "C": "Ze mogen niet met nieuwe schoenen in de bus."
+        },
+        "key": "A",
+        "reason_en": "It may be muddy.",
+        "evidence": "het kan modderig zijn"
+       },
+       {
+        "id": "A2-M2-LEZ-Q15",
+        "stem": "Wat vraagt meester Tim aan de ouders?",
+        "options": {
+         "A": "Of ouders de kinderen willen brengen.",
+         "B": "Of twee ouders mee willen gaan.",
+         "C": "Of ouders een lunch willen maken."
+        },
+        "key": "B",
+        "reason_en": "He is looking for two parents to accompany the trip.",
+        "evidence": "Ik zoek nog twee ouders."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T6",
+      "title": "Bord bij een parkeerplaats",
+      "genre": "bord",
+      "intended_reader": "automobilisten",
+      "body": "PARKEREN\n\nMaandag t/m zaterdag 9.00 – 21.00 uur: betaald parkeren.\n€ 2,80 per uur. Maximaal 3 uur.\nZondag: gratis parkeren.\n\nBetalen met de app of bij de automaat bij de ingang. Geen contant geld.\n\nAlleen voor vergunninghouders: plaatsen met een gele lijn.\nFout geparkeerd? U krijgt een boete.",
+      "word_count": 51,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q16",
+        "stem": "Hoe lang mag u op dinsdag parkeren?",
+        "options": {
+         "A": "Hoogstens drie uur.",
+         "B": "Zo lang als u wilt.",
+         "C": "Tot negen uur ’s ochtends."
+        },
+        "key": "A",
+        "reason_en": "Paid parking is limited to a maximum of three hours.",
+        "evidence": "Maximaal 3 uur."
+       },
+       {
+        "id": "A2-M2-LEZ-Q17",
+        "stem": "Hoe kunt u betalen?",
+        "options": {
+         "A": "Met de app of bij de automaat, niet contant.",
+         "B": "Alleen met munten bij de automaat.",
+         "C": "Alleen met contant geld bij de automaat."
+        },
+        "key": "A",
+        "reason_en": "App or machine; no cash.",
+        "evidence": "Geen contant geld."
+       },
+       {
+        "id": "A2-M2-LEZ-Q18",
+        "stem": "Wie mag op een plaats met een gele lijn staan?",
+        "options": {
+         "A": "Mensen met een vergunning.",
+         "B": "Mensen die op zondag komen.",
+         "C": "Mensen die drie uur betalen."
+        },
+        "key": "A",
+        "reason_en": "Yellow-line places are only for permit holders.",
+        "evidence": "Alleen voor vergunninghouders: plaatsen met een gele lijn."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T7",
+      "title": "Taalcursus in de buurt",
+      "genre": "aankondiging",
+      "intended_reader": "mensen die Nederlands willen leren",
+      "body": "Nederlands leren in de buurt!\n\nWilt u beter Nederlands praten? Kom naar de praatgroep in wijkcentrum De Ster.\n\nWanneer? Elke woensdag van 10.00 tot 11.30 uur.\nVoor wie? Voor iedereen die al een beetje Nederlands spreekt.\nWat doen we? We praten over dagelijkse dingen: boodschappen doen, de dokter, werk zoeken.\nKosten? Gratis. Koffie en thee zijn ook gratis.\n\nHebt u kleine kinderen? In de kamer naast de praatgroep is kinderopvang.\n\nAanmelden is niet nodig. Kom gewoon langs!",
+      "word_count": 79,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q19",
+        "stem": "Voor wie is de praatgroep?",
+        "options": {
+         "A": "Voor mensen die nog helemaal geen Nederlands spreken.",
+         "B": "Voor mensen die al wat Nederlands kennen.",
+         "C": "Voor mensen die Nederlands willen leren schrijven."
+        },
+        "key": "B",
+        "reason_en": "It is for anyone who already speaks a little Dutch.",
+        "evidence": "Voor iedereen die al een beetje Nederlands spreekt."
+       },
+       {
+        "id": "A2-M2-LEZ-Q20",
+        "stem": "Wat kunnen ouders met kleine kinderen doen?",
+        "options": {
+         "A": "Hun kinderen meenemen naar de praatgroep.",
+         "B": "Op een andere dag naar de praatgroep komen.",
+         "C": "Hun kinderen naar de opvang in de kamer ernaast brengen."
+        },
+        "key": "C",
+        "reason_en": "There is childcare in the room next door.",
+        "evidence": "In de kamer naast de praatgroep is kinderopvang."
+       },
+       {
+        "id": "A2-M2-LEZ-Q21",
+        "stem": "Wat moet u doen als u mee wilt doen?",
+        "options": {
+         "A": "Gewoon op woensdag naar het wijkcentrum gaan.",
+         "B": "U eerst aanmelden bij het wijkcentrum.",
+         "C": "Eerst een toets doen bij het wijkcentrum."
+        },
+        "key": "A",
+        "reason_en": "No registration is needed; just come.",
+        "evidence": "Aanmelden is niet nodig. Kom gewoon langs!"
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LEZ-T8",
+      "title": "Brief van de energieleverancier",
+      "genre": "brief",
+      "intended_reader": "klant",
+      "body": "Beste mevrouw Osei,\n\nU gaat verhuizen. Dat hebt u ons laten weten. Dank u wel.\n\nWij hebben uw nieuwe adres: Beukenlaan 33 in Hengelo. Vanaf 1 april krijgt u daar stroom en gas van ons.\n\nWilt u op de dag van de verhuizing de meterstanden van uw oude en uw nieuwe huis doorgeven? Dat kan in de app of op onze website. Maak ook een foto van de meters.\n\nUw maandbedrag blijft voorlopig hetzelfde. Na twee maanden kijken wij of het moet veranderen.\n\nMet vriendelijke groet,\nKlantenservice EnergiePlus",
+      "word_count": 88,
+      "questions": [
+       {
+        "id": "A2-M2-LEZ-Q22",
+        "stem": "Wat moet mevrouw Osei op de verhuisdag doen?",
+        "options": {
+         "A": "Een nieuw contract met EnergiePlus tekenen.",
+         "B": "De meterstanden van twee huizen doorgeven.",
+         "C": "De klantenservice van EnergiePlus bellen."
+        },
+        "key": "B",
+        "reason_en": "Give the meter readings of the old and new home.",
+        "evidence": "de meterstanden van uw oude en uw nieuwe huis doorgeven"
+       },
+       {
+        "id": "A2-M2-LEZ-Q23",
+        "stem": "Vanaf wanneer krijgt mevrouw Osei op haar nieuwe adres stroom en gas van EnergiePlus?",
+        "options": {
+         "A": "Vanaf de dag dat ze de meterstanden doorgeeft.",
+         "B": "Over twee maanden.",
+         "C": "Vanaf 1 april."
+        },
+        "key": "C",
+        "reason_en": "Supply at the new address starts on 1 April.",
+        "evidence": "Vanaf 1 april krijgt u daar stroom en gas van ons."
+       },
+       {
+        "id": "A2-M2-LEZ-Q24",
+        "stem": "Wat gebeurt er met het maandbedrag?",
+        "options": {
+         "A": "Het wordt meteen hoger.",
+         "B": "Het wordt meteen lager.",
+         "C": "Het blijft eerst gelijk."
+        },
+        "key": "C",
+        "reason_en": "The monthly amount stays the same for now.",
+        "evidence": "Uw maandbedrag blijft voorlopig hetzelfde."
+       }
+      ]
+     }
+    ]
+   },
+   "luisteren": {
+    "minutes": 45,
+    "on_computer": true,
+    "plays_per_fragment": 1,
+    "options_per_question": 3,
+    "item_count_status": "AlmiDutch design; official item count UNCONFIRMED; play-once is AlmiDutch exam-mode setting",
+    "fragments": [
+     {
+      "id": "A2-M2-LUI-F01",
+      "type": "film",
+      "setting": "Op de markt",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Marktvrouw",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Klant",
+        "text": "Hoeveel kosten de sinaasappels?"
+       },
+       {
+        "speaker": "Marktvrouw",
+        "text": "Tien voor drie euro."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Doe maar tien. En heeft u ook bananen?"
+       },
+       {
+        "speaker": "Marktvrouw",
+        "text": "Nee, vandaag niet. Morgen weer. Morgen heb ik ook verse aardbeien."
+       }
+      ],
+      "word_count": 27,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q01",
+        "stem": "Wat koopt de man?",
+        "options": {
+         "A": "Tien bananen.",
+         "B": "Drie sinaasappels.",
+         "C": "Tien sinaasappels."
+        },
+        "key": "C",
+        "reason_en": "He takes ten oranges; there are no bananas today.",
+        "evidence": "Doe maar tien."
+       }
+      ],
+      "film_description": "Een markt met kramen vol fruit. Een man wijst naar een bak sinaasappels. Een vrouw met een geldtas staat achter de kraam."
+     },
+     {
+      "id": "A2-M2-LUI-F02",
+      "type": "luistertekst",
+      "setting": "Bericht van de woningcorporatie",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Medewerker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-3Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Medewerker",
+        "text": "Goedemorgen, met Erik van Woonstichting Groen. U hebt gebeld over de lekkende kraan. De loodgieter komt morgen tussen acht en twaalf uur. Wilt u dan thuis zijn? Als dat niet kan, bel ons dan vandaag terug."
+       }
+      ],
+      "word_count": 36,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q02",
+        "stem": "Wanneer komt de loodgieter?",
+        "options": {
+         "A": "Morgenochtend.",
+         "B": "Vandaag.",
+         "C": "Morgenmiddag."
+        },
+        "key": "A",
+        "reason_en": "Tomorrow between eight and twelve.",
+        "evidence": "De loodgieter komt morgen tussen acht en twaalf uur."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F03",
+      "type": "film",
+      "setting": "Bij de fietsenmaker",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Fietsenmaker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Klant",
+        "text": "Mijn band is lek. Kunt u hem maken?"
+       },
+       {
+        "speaker": "Fietsenmaker",
+        "text": "Ja, dat kan. Het kost twaalf euro. Hij is om vijf uur klaar."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Prima. Dan kom ik hem om vijf uur halen."
+       }
+      ],
+      "word_count": 30,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q03",
+        "stem": "Wanneer haalt de vrouw de fiets op?",
+        "options": {
+         "A": "Morgen.",
+         "B": "Om vijf uur.",
+         "C": "Over een uur."
+        },
+        "key": "B",
+        "reason_en": "The bike will be ready at five; she will collect it then.",
+        "evidence": "Dan kom ik hem om vijf uur halen."
+       }
+      ],
+      "film_description": "Een fietsenwinkel. Een vrouw duwt een fiets met een platte achterband naar binnen. Een man in een blauwe overall komt naar haar toe."
+     },
+     {
+      "id": "A2-M2-LUI-F04",
+      "type": "film",
+      "setting": "Op het werk in een magazijn",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Teamleider",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-5Hz",
+        "rate": "-3%"
+       },
+       {
+        "name": "Nieuwe medewerker",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Teamleider",
+        "text": "Dit is je hesje. Dat moet je altijd aan in het magazijn. En hier zijn handschoenen."
+       },
+       {
+        "speaker": "Nieuwe medewerker",
+        "text": "Moet ik ook schoenen meenemen?"
+       },
+       {
+        "speaker": "Teamleider",
+        "text": "Nee, veiligheidsschoenen krijg je morgen van ons."
+       }
+      ],
+      "word_count": 28,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q04",
+        "stem": "Wat krijgt de vrouw morgen?",
+        "options": {
+         "A": "Een hesje.",
+         "B": "Handschoenen.",
+         "C": "Veiligheidsschoenen."
+        },
+        "key": "C",
+        "reason_en": "Safety shoes will be provided tomorrow.",
+        "evidence": "veiligheidsschoenen krijg je morgen van ons"
+       }
+      ],
+      "film_description": "Een magazijn. Een man in een geel hesje geeft een vrouw een paar handschoenen en een hesje."
+     },
+     {
+      "id": "A2-M2-LUI-F05",
+      "type": "luistertekst",
+      "setting": "Omroepbericht op het station",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Omroepster",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Omroepster",
+        "text": "Reizigers naar Rotterdam: de trein van 10.15 uur rijdt niet. Neemt u de trein van 10.45 uur op spoor 3. Excuses voor het ongemak."
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q05",
+        "stem": "Welke trein moeten reizigers naar Rotterdam nemen?",
+        "options": {
+         "A": "De trein van 10.15 uur.",
+         "B": "De trein op spoor 10.",
+         "C": "De trein van 10.45 uur."
+        },
+        "key": "C",
+        "reason_en": "The 10.15 is cancelled; take the 10.45 from platform 3.",
+        "evidence": "Neemt u de trein van 10.45 uur op spoor 3."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F06",
+      "type": "film",
+      "setting": "Bij de buurvrouw",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Buurvrouw",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+2Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Buurman",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Buurman",
+        "text": "Sorry, mijn zoon heeft de bal over de schutting geschoten."
+       },
+       {
+        "speaker": "Buurvrouw",
+        "text": "Geen probleem. Hier is hij."
+       },
+       {
+        "speaker": "Buurman",
+        "text": "Dank u wel. Is er niets kapot?"
+       },
+       {
+        "speaker": "Buurvrouw",
+        "text": "Nee hoor, alleen een paar bloemen."
+       }
+      ],
+      "word_count": 28,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q06",
+        "stem": "Waarom praat de man met de buurvrouw?",
+        "options": {
+         "A": "Hij wil de bal van zijn zoon terug.",
+         "B": "Hij wil bloemen voor zijn tuin.",
+         "C": "Hij wil helpen in haar tuin."
+        },
+        "key": "A",
+        "reason_en": "His son kicked the ball over the fence.",
+        "evidence": "mijn zoon heeft de bal over de schutting geschoten"
+       }
+      ],
+      "film_description": "Een tuin achter een huis. Een man staat bij de schutting en praat met de buurvrouw. In de tuin van de buurvrouw ligt een voetbal."
+     },
+     {
+      "id": "A2-M2-LUI-F07",
+      "type": "luistertekst",
+      "setting": "Telefoongesprek met de kapper",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Kapster",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-2Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Kapster",
+        "text": "Kapsalon Mooi, goedemiddag."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Goedemiddag. Kan ik zaterdag langskomen om mijn haar te laten knippen?"
+       },
+       {
+        "speaker": "Kapster",
+        "text": "Zaterdag is vol. Vrijdag om vier uur kan wel."
+       },
+       {
+        "speaker": "Klant",
+        "text": "Goed, dan kom ik vrijdag."
+       }
+      ],
+      "word_count": 28,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q07",
+        "stem": "Wanneer gaat de man naar de kapper?",
+        "options": {
+         "A": "Zaterdag om vier uur.",
+         "B": "Vrijdag om vier uur.",
+         "C": "Vrijdag om twee uur."
+        },
+        "key": "B",
+        "reason_en": "Saturday is full; he books Friday at four.",
+        "evidence": "Goed, dan kom ik vrijdag."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F08",
+      "type": "film",
+      "setting": "In de bibliotheek",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Medewerker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Jongen",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+6Hz",
+        "rate": "+5%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Jongen",
+        "text": "Ik wil deze boeken lenen."
+       },
+       {
+        "speaker": "Medewerker",
+        "text": "Mag ik je pasje? ... O, je hebt nog een boek thuis. Dat had vorige week terug moeten zijn."
+       },
+       {
+        "speaker": "Jongen",
+        "text": "O, dat ben ik vergeten."
+       },
+       {
+        "speaker": "Medewerker",
+        "text": "Je mag deze boeken lenen, maar breng dat andere boek morgen terug."
+       }
+      ],
+      "word_count": 40,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q08",
+        "stem": "Wat moet de jongen morgen doen?",
+        "options": {
+         "A": "Een boek terugbrengen.",
+         "B": "Een nieuw pasje halen.",
+         "C": "Een boete betalen."
+        },
+        "key": "A",
+        "reason_en": "He must return the overdue book tomorrow.",
+        "evidence": "breng dat andere boek morgen terug"
+       }
+      ],
+      "film_description": "Een bibliotheek. Een jongen van ongeveer tien jaar staat bij de balie met drie boeken. Achter hem staan computers."
+     },
+     {
+      "id": "A2-M2-LUI-F09",
+      "type": "luistertekst",
+      "setting": "Reclame op de radio",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Stem",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+3Hz",
+        "rate": "+4%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Stem",
+        "text": "Deze week bij Meubelhuis Comfort: alle stoelen voor de halve prijs! En wie een tafel koopt, krijgt de bezorging gratis. De actie duurt tot zondag."
+       }
+      ],
+      "word_count": 25,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q09",
+        "stem": "Wat is deze week gratis bij een tafel?",
+        "options": {
+         "A": "Een stoel.",
+         "B": "De halve tafel.",
+         "C": "Het bezorgen."
+        },
+        "key": "C",
+        "reason_en": "Buying a table gives free delivery.",
+        "evidence": "wie een tafel koopt, krijgt de bezorging gratis"
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F10",
+      "type": "film",
+      "setting": "Bij de huisarts aan de telefoon",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Assistente",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Moeder",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Moeder",
+        "text": "Mijn dochter heeft sinds gisteren koorts. Ze is vier jaar."
+       },
+       {
+        "speaker": "Assistente",
+        "text": "Drinkt ze genoeg?"
+       },
+       {
+        "speaker": "Moeder",
+        "text": "Ja, ze drinkt wel."
+       },
+       {
+        "speaker": "Assistente",
+        "text": "Geef haar paracetamol voor kinderen. Als de koorts morgen niet lager is, mag u om half negen bellen voor een afspraak."
+       }
+      ],
+      "word_count": 38,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q10",
+        "stem": "Wat moet de moeder doen als de koorts morgen niet lager is?",
+        "options": {
+         "A": "Meteen naar de huisarts gaan.",
+         "B": "Opnieuw bellen voor een afspraak.",
+         "C": "Naar het ziekenhuis bellen."
+        },
+        "key": "B",
+        "reason_en": "If the fever is not lower tomorrow, call at 8:30 for an appointment.",
+        "evidence": "mag u om half negen bellen voor een afspraak"
+       }
+      ],
+      "film_description": "Een vrouw zit thuis op de bank met een telefoon. Naast haar ligt een klein meisje onder een deken."
+     },
+     {
+      "id": "A2-M2-LUI-F11",
+      "type": "luistertekst",
+      "setting": "Gesprek tussen collega’s",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Saskia",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Yusuf",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Saskia",
+        "text": "Yusuf, ga je vanavond mee naar het etentje van het werk?"
+       },
+       {
+        "speaker": "Yusuf",
+        "text": "Ik weet het nog niet. Mijn vrouw moet werken, dus ik moet op de kinderen passen."
+       },
+       {
+        "speaker": "Saskia",
+        "text": "Kan je moeder niet oppassen?"
+       },
+       {
+        "speaker": "Yusuf",
+        "text": "Goed idee. Ik bel haar even."
+       }
+      ],
+      "word_count": 38,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q11",
+        "stem": "Wat gaat Yusuf doen?",
+        "options": {
+         "A": "Thuisblijven met de kinderen.",
+         "B": "Met zijn vrouw naar het etentje gaan.",
+         "C": "Zijn moeder bellen."
+        },
+        "key": "C",
+        "reason_en": "He will call his mother about babysitting.",
+        "evidence": "Ik bel haar even."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F12",
+      "type": "film",
+      "setting": "Bij het gemeentehuis",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Medewerker",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-4Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Vrouw",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Medewerker",
+        "text": "Goedemiddag. Waarvoor komt u?"
+       },
+       {
+        "speaker": "Vrouw",
+        "text": "Ik wil mijn nieuwe adres doorgeven. Ik ben verhuisd."
+       },
+       {
+        "speaker": "Medewerker",
+        "text": "Dat kan ook online, maar ik help u nu. Mag ik uw ID-kaart?"
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q12",
+        "stem": "Waarom gaat de vrouw naar de gemeente?",
+        "options": {
+         "A": "Ze is verhuisd en geeft haar adres door.",
+         "B": "Ze wil een nieuwe ID-kaart aanvragen.",
+         "C": "Ze zoekt een nieuw huis."
+        },
+        "key": "A",
+        "reason_en": "She has moved and wants to register her new address.",
+        "evidence": "Ik wil mijn nieuwe adres doorgeven."
+       }
+      ],
+      "film_description": "Een wachtruimte in het gemeentehuis. Op een scherm staan nummers. Een vrouw met een kaartje in haar hand loopt naar balie 4."
+     },
+     {
+      "id": "A2-M2-LUI-F13",
+      "type": "luistertekst",
+      "setting": "Bericht op de voicemail van een vriend",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Daan",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+2Hz",
+        "rate": "+2%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Daan",
+        "text": "Hoi, met Daan. Het voetballen van vanavond gaat niet door, het veld is te nat. We spelen volgende week dinsdag. Zelfde tijd, zelfde plek. Tot dan!"
+       }
+      ],
+      "word_count": 26,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q13",
+        "stem": "Waarom gaat het voetballen niet door?",
+        "options": {
+         "A": "Er zijn te weinig spelers.",
+         "B": "Het veld is te nat.",
+         "C": "Daan is ziek."
+        },
+        "key": "B",
+        "reason_en": "The pitch is too wet.",
+        "evidence": "het veld is te nat"
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F14",
+      "type": "film",
+      "setting": "In de kledingwinkel bij de kassa",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Kassière",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+1Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Klant",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Klant",
+        "text": "Ik wil dit overhemd ruilen. Het is te klein."
+       },
+       {
+        "speaker": "Kassière",
+        "text": "Hebt u een grotere maat gevonden?"
+       },
+       {
+        "speaker": "Klant",
+        "text": "Nee, die is er niet meer."
+       },
+       {
+        "speaker": "Kassière",
+        "text": "Dan krijgt u een tegoedbon. Daarmee kunt u later iets anders kopen."
+       }
+      ],
+      "word_count": 33,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q14",
+        "stem": "Wat krijgt de man?",
+        "options": {
+         "A": "Een tegoedbon.",
+         "B": "Zijn geld terug.",
+         "C": "Een groter overhemd."
+        },
+        "key": "A",
+        "reason_en": "No bigger size, so he gets a store credit voucher.",
+        "evidence": "Dan krijgt u een tegoedbon."
+       }
+      ],
+      "film_description": "Een kassa in een kledingwinkel. Een man legt een overhemd op de toonbank en geeft een bonnetje."
+     },
+     {
+      "id": "A2-M2-LUI-F15",
+      "type": "luistertekst",
+      "setting": "Informatie over de bus",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Stem",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Stem",
+        "text": "Let op: vanaf maandag rijdt buslijn 5 niet meer door de Hoofdstraat. Daar wordt aan de weg gewerkt. De bus rijdt via de Parklaan. De halte Hoofdstraat vervalt. Stap in of uit bij de halte Parklaan."
+       }
+      ],
+      "word_count": 36,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q15",
+        "stem": "Waar moeten reizigers vanaf maandag instappen?",
+        "options": {
+         "A": "Bij de halte Hoofdstraat.",
+         "B": "Bij de halte Parklaan.",
+         "C": "Bij het station."
+        },
+        "key": "B",
+        "reason_en": "The Hoofdstraat stop is dropped; use Parklaan.",
+        "evidence": "Stap in of uit bij de halte Parklaan."
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F16",
+      "type": "film",
+      "setting": "Een vader en een leerkracht",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Meester",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Vader",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-7Hz",
+        "rate": "-4%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Meester",
+        "text": "Uw dochter doet het goed met rekenen. Lezen is nog wat moeilijk."
+       },
+       {
+        "speaker": "Vader",
+        "text": "Wat kan ik thuis doen?"
+       },
+       {
+        "speaker": "Meester",
+        "text": "Lees elke avond tien minuten samen met haar. Dat helpt echt. Het mag in het Nederlands, maar ook in uw eigen taal."
+       }
+      ],
+      "word_count": 39,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q16",
+        "stem": "Wat is het advies van de meester?",
+        "options": {
+         "A": "Elke dag samen lezen.",
+         "B": "Elke dag samen rekenen.",
+         "C": "Alleen Nederlandse boeken lezen."
+        },
+        "key": "A",
+        "reason_en": "Read together ten minutes every evening.",
+        "evidence": "Lees elke avond tien minuten samen met haar."
+       },
+       {
+        "id": "A2-M2-LUI-Q17",
+        "stem": "Waar heeft de dochter moeite mee?",
+        "options": {
+         "A": "Met rekenen.",
+         "B": "Met lezen.",
+         "C": "Met haar eigen taal."
+        },
+        "key": "B",
+        "reason_en": "She is good at arithmetic but reading is still hard.",
+        "evidence": "Lezen is nog wat moeilijk."
+       }
+      ],
+      "film_description": "Een klaslokaal na schooltijd. Een vader zit op een klein stoeltje tegenover de leerkracht. Op tafel ligt een rapport."
+     },
+     {
+      "id": "A2-M2-LUI-F17",
+      "type": "film",
+      "setting": "In een restaurant",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Ober",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-2Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Gast",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Ober",
+        "text": "Wat wilt u drinken?"
+       },
+       {
+        "speaker": "Gast",
+        "text": "Een glas water, alstublieft. Zonder ijs."
+       },
+       {
+        "speaker": "Ober",
+        "text": "En wilt u al eten bestellen?"
+       },
+       {
+        "speaker": "Gast",
+        "text": "Ja, de vegetarische pasta."
+       },
+       {
+        "speaker": "Ober",
+        "text": "Prima. Het eten is over twintig minuten klaar."
+       }
+      ],
+      "word_count": 28,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q18",
+        "stem": "Wat bestelt de vrouw?",
+        "options": {
+         "A": "Water zonder ijs en de vegetarische pasta.",
+         "B": "Water met ijs en de vegetarische pasta.",
+         "C": "Alleen een glas water zonder ijs."
+        },
+        "key": "A",
+        "reason_en": "Water without ice and the vegetarian pasta.",
+        "evidence": "Ja, de vegetarische pasta."
+       }
+      ],
+      "film_description": "Een restaurant. Een vrouw zit met een menukaart aan een tafel. Een ober met een schort staat naast haar."
+     },
+     {
+      "id": "A2-M2-LUI-F18",
+      "type": "luistertekst",
+      "setting": "Bericht van de sportschool",
+      "is_film": false,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Trainer",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "+1Hz",
+        "rate": "+3%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Trainer",
+        "text": "Hallo allemaal! Vanaf volgende week is er op zaterdagochtend een nieuwe les: yoga voor beginners. De les begint om negen uur en duurt een uur. Neem een matje mee als je dat hebt."
+       }
+      ],
+      "word_count": 33,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q19",
+        "stem": "Wat is er nieuw bij de sportschool?",
+        "options": {
+         "A": "Een yogales op zaterdag.",
+         "B": "Een les voor gevorderden.",
+         "C": "Nieuwe matjes voor iedereen."
+        },
+        "key": "A",
+        "reason_en": "A new beginners' yoga class on Saturday morning.",
+        "evidence": "op zaterdagochtend een nieuwe les: yoga voor beginners"
+       }
+      ]
+     },
+     {
+      "id": "A2-M2-LUI-F19",
+      "type": "film",
+      "setting": "Een gesprek bij de opvang",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Leidster",
+        "voice": "nl-NL-ColetteNeural",
+        "pitch": "+0Hz",
+        "rate": "+0%"
+       },
+       {
+        "name": "Moeder",
+        "voice": "nl-NL-FennaNeural",
+        "pitch": "-2Hz",
+        "rate": "+0%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Moeder",
+        "text": "Vandaag haalt mijn zus hem op. Zij heet Amina."
+       },
+       {
+        "speaker": "Leidster",
+        "text": "Dan moet ze haar ID-kaart laten zien. Wij kennen haar nog niet."
+       },
+       {
+        "speaker": "Moeder",
+        "text": "Oké, dat zeg ik tegen haar."
+       }
+      ],
+      "word_count": 27,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q20",
+        "stem": "Wat moet de zus van de moeder doen?",
+        "options": {
+         "A": "Eerst de leidster bellen.",
+         "B": "Haar ID-kaart laten zien.",
+         "C": "Een formulier invullen."
+        },
+        "key": "B",
+        "reason_en": "The staff do not know her, so she must show ID.",
+        "evidence": "Dan moet ze haar ID-kaart laten zien."
+       }
+      ],
+      "film_description": "Een kinderopvang. Een moeder geeft een tas aan een leidster. Een jongetje zwaait."
+     },
+     {
+      "id": "A2-M2-LUI-F20",
+      "type": "film",
+      "setting": "Uitleg over de afvalpas",
+      "is_film": true,
+      "plays": 1,
+      "preview_seconds": 25,
+      "speakers": [
+       {
+        "name": "Voorlichter",
+        "voice": "nl-NL-MaartenNeural",
+        "pitch": "-1Hz",
+        "rate": "-2%"
+       }
+      ],
+      "transcript": [
+       {
+        "speaker": "Voorlichter",
+        "text": "Met deze pas kunt u de container openen. Houd de pas voor het lampje. Het klepje gaat dan open. Bent u uw pas kwijt? Dan kunt u bij de gemeente een nieuwe pas aanvragen. Dat kost vijf euro."
+       }
+      ],
+      "word_count": 38,
+      "questions": [
+       {
+        "id": "A2-M2-LUI-Q21",
+        "stem": "Hoe opent u de container?",
+        "options": {
+         "A": "Door op een knop te drukken.",
+         "B": "Door een code in te toetsen.",
+         "C": "Door de pas voor het lampje te houden."
+        },
+        "key": "C",
+        "reason_en": "Hold the pass in front of the light.",
+        "evidence": "Houd de pas voor het lampje."
+       },
+       {
+        "id": "A2-M2-LUI-Q22",
+        "stem": "Wat kost een nieuwe pas?",
+        "options": {
+         "A": "Niets.",
+         "B": "Vijftien euro.",
+         "C": "Vijf euro."
+        },
+        "key": "C",
+        "reason_en": "A new pass costs five euros.",
+        "evidence": "Dat kost vijf euro."
+       }
+      ],
+      "film_description": "Een man staat bij een grijze ondergrondse container in een straat. Hij houdt een pasje voor een rond lampje op de container."
+     }
+    ]
+   },
+   "spreken": {
+    "minutes": 35,
+    "on_computer": true,
+    "format": "watch a short film, then answer out loud",
+    "item_count_status": "AlmiDutch design; official item count and answer times UNCONFIRMED",
+    "tasks": [
+     {
+      "id": "A2-M2-SPR-SP01",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de man.",
+      "video_description": "Een man in een wachtkamer kijkt in de camera en vraagt: ‘Waar komt u vandaan?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kom uit Syrië.",
+        "words": 4
+       },
+       "strong": {
+        "text": "Ik kom uit Syrië, uit de stad Aleppo. Sinds drie jaar woon ik in Nederland.",
+        "words": 15
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP02",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de vrouw.",
+      "video_description": "Een vrouw op een schoolplein vraagt: ‘Hoeveel kinderen heeft u?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik heb twee kinderen.",
+        "words": 4
+       },
+       "strong": {
+        "text": "Ik heb twee kinderen: een zoon van acht en een dochter van vijf. Ze zitten allebei op deze school.",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP03",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat vraagt u aan de medewerker?",
+      "video_description": "U bent in een supermarkt. U zoekt rijst, maar u kunt het niet vinden. Een medewerker vult de schappen.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Pardon, waar is de rijst?",
+        "words": 5
+       },
+       "strong": {
+        "text": "Pardon meneer, ik zoek de rijst, maar ik kan hem nergens vinden. Kunt u mij zeggen waar die ligt?",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP04",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de collega.",
+      "video_description": "Een collega vraagt bij de koffieautomaat: ‘Wat eet je het liefst?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik eet het liefst rijst met kip.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Het liefst eet ik rijst met kip en groente, zoals mijn moeder het vroeger maakte. Dat kook ik ook vaak zelf.",
+        "words": 21
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP05",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Geef de vrouw antwoord.",
+      "video_description": "U staat bij de bushalte. Een vrouw vraagt: ‘Weet u hoe laat de bus naar het ziekenhuis komt?’ Op het bord ziet u: ‘Lijn 8 – 14.20’.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ja, bus 8 komt om 14.20 uur.",
+        "words": 8
+       },
+       "strong": {
+        "text": "Ja, dat is lijn 8. Volgens het bord komt hij om twintig over twee, dus over een paar minuten.",
+        "words": 19
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP06",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de docent.",
+      "video_description": "Een docent vraagt: ‘Wat doe je graag in je vrije tijd?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik wandel graag.",
+        "words": 3
+       },
+       "strong": {
+        "text": "In mijn vrije tijd wandel ik graag in het park, en op zaterdag speel ik voetbal met vrienden.",
+        "words": 18
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP07",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen de assistente?",
+      "video_description": "U hebt een afspraak bij de huisarts om 10 uur. U staat in de file en komt te laat. U belt de praktijk.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Goedemorgen, ik heb om tien uur een afspraak. Ik sta in de file. Ik kom te laat.",
+        "words": 17
+       },
+       "strong": {
+        "text": "Goedemorgen, met Rahimi. Ik heb om tien uur een afspraak, maar ik sta in de file. Ik ben er waarschijnlijk om kwart over tien. Kan dat nog, of moet ik een nieuwe afspraak maken?",
+        "words": 34
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP08",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de buurman.",
+      "video_description": "Een buurman in de lift vraagt: ‘Heb je een leuk weekend gehad?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ja, ik ben naar het strand gegaan.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Ja, heel leuk! Zondag ben ik met mijn kinderen naar het strand gegaan. Het was mooi weer.",
+        "words": 17
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP09",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen de man?",
+      "video_description": "U zit in de trein. Uw buurman heeft zijn tas op de stoel naast u gezet. U wilt dat uw vriendin daar gaat zitten.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Mag mijn vriendin hier zitten?",
+        "words": 5
+       },
+       "strong": {
+        "text": "Pardon meneer, wilt u uw tas misschien weghalen? Dan kan mijn vriendin naast mij zitten. Dank u wel.",
+        "words": 18
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP10",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de vrouw.",
+      "video_description": "Een vrouw bij een uitzendbureau vraagt: ‘Welke talen spreekt u?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik spreek Arabisch en een beetje Nederlands.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Ik spreek Arabisch en Engels, en nu ook een beetje Nederlands. Ik leer elke dag nieuwe woorden.",
+        "words": 17
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP11",
+      "type": "situatie",
+      "part": "deel A",
+      "answer_seconds": 30,
+      "prompt": "Wat zegt u tegen uw collega?",
+      "video_description": "U bent op een feestje bij een collega. Hij geeft u een glas wijn. U drinkt geen alcohol.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Nee, dank je. Ik drink geen alcohol.",
+        "words": 7
+       },
+       "strong": {
+        "text": "Dank je wel, maar ik drink geen alcohol. Heb je misschien een glas water of sap voor me?",
+        "words": 18
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP12",
+      "type": "vraag beantwoorden",
+      "part": "deel A",
+      "answer_seconds": 20,
+      "prompt": "Beantwoord de vraag van de vrouw.",
+      "video_description": "Een vrouw bij de gemeente vraagt: ‘Wat voor werk wilt u later doen?’",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik wil in de zorg werken.",
+        "words": 6
+       },
+       "strong": {
+        "text": "Later wil ik graag in de zorg werken, bijvoorbeeld in een verpleeghuis. Ik help graag oudere mensen.",
+        "words": 17
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP13",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies één sport en vertel waarom.",
+      "video_description": "Een man vraagt: ‘U wilt sporten. Welke sport kiest u?’ U ziet drie foto’s: zwemmen, voetbal en fietsen.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kies zwemmen. Dat is goed voor je lichaam. Ik zwom vroeger ook veel.",
+        "words": 14
+       },
+       "strong": {
+        "text": "Ik kies zwemmen, omdat het goed is voor je hele lichaam en je rug. Vroeger zwom ik veel in de zee in mijn land. Voetbal vind ik leuk om te kijken, maar zelf spelen is te druk voor mij.",
+        "words": 39
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP14",
+      "type": "beschrijven",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Vertel wat u op de foto ziet.",
+      "video_description": "Een vrouw vraagt: ‘Wat ziet u op de foto?’ U ziet een keuken: een man kookt, een meisje dekt de tafel en op het fornuis staat een pan met soep.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik zie een keuken. Een man kookt soep. Een meisje zet borden op de tafel.",
+        "words": 15
+       },
+       "strong": {
+        "text": "Op de foto zie ik een keuken. Een man staat bij het fornuis en kookt soep in een grote pan. Een meisje, misschien zijn dochter, dekt de tafel met borden en lepels. Ik denk dat ze zo gaan eten.",
+        "words": 39
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP15",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies één huis en vertel waarom.",
+      "video_description": "Een man vraagt: ‘U gaat verhuizen. Welk huis kiest u?’ U ziet drie foto’s: een appartement in de stad, een huis met een tuin in een dorp en een kamer bij een station.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kies het huis met de tuin. Mijn kinderen kunnen buiten spelen. Het dorp is rustig.",
+        "words": 16
+       },
+       "strong": {
+        "text": "Ik kies het huis met de tuin in het dorp. Mijn kinderen kunnen dan veilig buiten spelen en ik kan groente kweken. Het appartement in de stad is handig, maar het is daar te druk en te duur voor ons.",
+        "words": 40
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SPR-SP16",
+      "type": "foto kiezen en uitleggen",
+      "part": "deel B",
+      "answer_seconds": 45,
+      "prompt": "Kies één manier en vertel waarom.",
+      "video_description": "Een vrouw vraagt: ‘U wilt Nederlands oefenen. Wat doet u?’ U ziet drie foto’s: een taalcafé, een televisie met Nederlandse tv en vrijwilligerswerk in een tuin.",
+      "model_answers": {
+       "just_pass": {
+        "text": "Ik kies het taalcafé. Daar kan ik met mensen praten. Dat helpt mij.",
+        "words": 13
+       },
+       "strong": {
+        "text": "Ik kies het vrijwilligerswerk in de tuin. Dan moet ik Nederlands praten met de andere vrijwilligers, en ik doe ook iets nuttigs. Tv kijken helpt ook, maar dan praat ik zelf niet.",
+        "words": 32
+       }
+      }
+     }
+    ]
+   },
+   "schrijven": {
+    "minutes": 40,
+    "pen_and_paper": true,
+    "tasks_official": 4,
+    "word_range_status": "AlmiDutch guidance - official word counts are not published",
+    "tasks": [
+     {
+      "id": "A2-M2-SCH-S01",
+      "type": "formulier",
+      "prompt": "U wilt uw kind aanmelden voor zwemles. Vul het formulier in.\nNaam van het kind: …\nLeeftijd van het kind: …\nNaam van de ouder: …\nE-mailadres: …\nKan uw kind al een beetje zwemmen? …\nWelke dag past het beste? …\nHeeft uw kind een allergie of een ziekte? (schrijf één zin) …",
+      "word_range": [
+       10,
+       70
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Naam van het kind: Omar Haddad\nLeeftijd van het kind: 6 jaar\nNaam van de ouder: Rania Haddad\nE-mailadres: rania.haddad@mail.nl\nKan uw kind al een beetje zwemmen? Nee\nWelke dag past het beste? Woensdag\nHeeft uw kind een allergie of een ziekte? Nee, hij is gezond.",
+        "words": 49
+       },
+       "strong": {
+        "text": "Naam van het kind: Omar Haddad\nLeeftijd van het kind: 6 jaar\nNaam van de ouder: Rania Haddad\nE-mailadres: rania.haddad@mail.nl\nKan uw kind al een beetje zwemmen? Nee, maar hij is niet bang voor water.\nWelke dag past het beste? Woensdagmiddag of zaterdagochtend\nHeeft uw kind een allergie of een ziekte? Omar heeft astma, maar met zijn pufje kan hij gewoon sporten.",
+        "words": 65
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SCH-S02",
+      "type": "kort bericht",
+      "prompt": "U kunt morgen niet naar de Nederlandse les. Schrijf een kort bericht aan uw docent, Marieke. Zeg waarom u niet komt en vraag wat het huiswerk is.",
+      "word_range": [
+       20,
+       60
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Hallo Marieke,\nIk kan morgen niet naar de les komen. Ik moet naar het ziekenhuis. Wat is het huiswerk?\nGroeten, Tarek",
+        "words": 21
+       },
+       "strong": {
+        "text": "Hallo Marieke,\nMorgen kan ik helaas niet naar de les komen, want ik heb een afspraak in het ziekenhuis met mijn vader. Hij spreekt nog geen Nederlands. Kunt u mij laten weten wat het huiswerk is?\nGroeten, Tarek",
+        "words": 38
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SCH-S03",
+      "type": "e-mail",
+      "prompt": "U hebt iets gekocht in een webwinkel: een waterkoker. Hij werkt niet. Schrijf een e-mail aan de webwinkel.\nSchrijf:\n– wat u hebt gekocht en wanneer;\n– wat het probleem is;\n– wat u wilt.",
+      "word_range": [
+       25,
+       80
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Beste klantenservice,\nOp 2 mei heb ik bij u een waterkoker gekocht. Hij werkt niet. Het lampje gaat niet aan. Ik wil graag een nieuwe waterkoker.\nMet vriendelijke groet,\nLi Wei",
+        "words": 31
+       },
+       "strong": {
+        "text": "Beste klantenservice,\nOp 2 mei heb ik bij u een witte waterkoker besteld (bestelnummer 55821). Gisteren heb ik hem gekregen, maar hij werkt niet: het lampje gaat niet aan en het water wordt niet warm. Ik wil de waterkoker graag ruilen voor een nieuwe. Hoe kan ik hem terugsturen?\nMet vriendelijke groet,\nLi Wei",
+        "words": 54
+       }
+      }
+     },
+     {
+      "id": "A2-M2-SCH-S04",
+      "type": "kaart",
+      "prompt": "Uw buurvrouw heeft een baby gekregen. Schrijf een kaartje voor haar. Feliciteer haar, wens haar iets toe en bied hulp aan.",
+      "word_range": [
+       20,
+       70
+      ],
+      "model_answers": {
+       "just_pass": {
+        "text": "Lieve Sanne,\nGefeliciteerd met jullie dochter! Veel geluk met z’n drieën. Als je hulp nodig hebt, bel me maar.\nLiefs, Fatma",
+        "words": 21
+       },
+       "strong": {
+        "text": "Lieve Sanne en Bram,\nVan harte gefeliciteerd met de geboorte van jullie dochter Lotte! Wat een mooie naam. Ik wens jullie heel veel geluk en ook een beetje slaap. Als ik iets voor jullie kan doen, zoals boodschappen of koken, zeg het maar. Ik woon tenslotte naast jullie!\nLiefs, Fatma",
+        "words": 50
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
