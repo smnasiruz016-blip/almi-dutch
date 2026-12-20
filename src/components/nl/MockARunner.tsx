@@ -340,7 +340,7 @@ export function MockARunner({ form, items, readSeconds }: { form: MockFormMeta; 
   const note = dictionaryNote(form, section.skill);
   return (
     <div ref={shell} className="bg-almi-bg [&:fullscreen]:overflow-y-auto [&:fullscreen]:p-6">
-      <div className="sticky top-0 z-10 mb-5 flex items-center justify-between gap-3 rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-3 backdrop-blur">
+      <div className="sticky top-[7.25rem] z-10 mb-5 [:fullscreen_&]:top-0 flex items-center justify-between gap-3 rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-3 backdrop-blur">
         <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
           {form.name} · {section.labelNl} ({idx + 1}/{sections.length})
         </p>
