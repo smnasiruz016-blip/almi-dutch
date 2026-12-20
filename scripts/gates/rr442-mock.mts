@@ -34,6 +34,9 @@ const LIVE_IMPORT = /^(@anthropic-ai\/sdk|openai|@ai-sdk\/|ai$|edge-tts|microsof
 const SPEECH_API = /\bspeechSynthesis\b|\bSpeechSynthesisUtterance\b/;
 const OPTIONS: Record<string, number> = { READING: 4, LISTENING: 3, KNM: 3 };
 const MINUTES: Record<string, number[]> = { "programma-i": [110, 90, 100, 30], "programma-ii": [100, 90, 100, 30], knm: [45] };
+// RR-484: forms B and C keep the times of form A; the inburgering A2 forms have their own (inburgeren.nl)
+for (const b of ["programma-i", "programma-ii", "knm"]) for (const l of ["b", "c"]) MINUTES[`${b}-${l}`] = MINUTES[b];
+for (const l of ["a", "b"]) MINUTES[`inburgering-a2-${l}`] = [65, 45, 40, 35];
 
 type Summary = Record<string, { counts: Record<string, number> }>;
 const summary: Summary = JSON.parse(readFileSync(join(ROOT, "scripts", "seed", "raw", "mock-a", "almidutch_mocks_content.json"), "utf8")).summary;

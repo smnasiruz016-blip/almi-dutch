@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getCurrentUser } from "@/lib/auth";
 
 export default async function VerifyEmailPage({
   searchParams,
@@ -27,21 +28,22 @@ export default async function VerifyEmailPage({
   }
 
   if (status === "expired" || status === "invalid") {
+    const signedIn = Boolean(await getCurrentUser()); // RR-484: never "Log in" to a signed-in learner
     return (
       <div className="rounded-2xl border border-almi-coral/30 bg-almi-paper p-8 shadow-sm text-center">
         <h1 className="text-2xl font-semibold text-almi-ink">
           {status === "expired" ? "Link expired" : "Invalid link"}
         </h1>
         <p className="mt-2 text-sm text-almi-text-muted">
-          The verification link is no longer valid. Log in and request a fresh one
+          The verification link is no longer valid. {signedIn ? "Request" : "Log in and request"} a fresh one
           from the banner on your account page.
         </p>
         <Link
-          href="/login"
+          href={signedIn ? "/account" : "/login"}
           className="mt-6 inline-flex min-h-[44px] items-center justify-center bg-almi-coral px-6 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep"
           style={{ borderRadius: 9999 }}
         >
-          Log in
+          {signedIn ? "Go to my account" : "Log in"}
         </Link>
       </div>
     );

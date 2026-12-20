@@ -1,0 +1,866 @@
+[
+ {
+  "id": "w001",
+  "theme": "Werk en inkomen",
+  "word": "de sollicitatie",
+  "meaning": "job application",
+  "before": "Haar ",
+  "shown": "sollicitatie",
+  "after": " bij het ziekenhuis was goed voorbereid."
+ },
+ {
+  "id": "w002",
+  "theme": "Werk en inkomen",
+  "word": "het contract",
+  "meaning": "contract",
+  "before": "Lees het ",
+  "shown": "contract",
+  "after": " goed voordat u tekent."
+ },
+ {
+  "id": "w003",
+  "theme": "Werk en inkomen",
+  "word": "de werkgever",
+  "meaning": "employer",
+  "before": "Mijn ",
+  "shown": "werkgever",
+  "after": " betaalt de cursus."
+ },
+ {
+  "id": "w004",
+  "theme": "Werk en inkomen",
+  "word": "de werknemer",
+  "meaning": "employee",
+  "before": "Een ",
+  "shown": "werknemer",
+  "after": " heeft recht op vakantie."
+ },
+ {
+  "id": "w005",
+  "theme": "Werk en inkomen",
+  "word": "de collega",
+  "meaning": "colleague",
+  "before": "Ik lunch elke dag met een ",
+  "shown": "collega",
+  "after": "."
+ },
+ {
+  "id": "w006",
+  "theme": "Werk en inkomen",
+  "word": "het loon",
+  "meaning": "wages",
+  "before": "Het ",
+  "shown": "loon",
+  "after": " staat op de 25e op mijn rekening."
+ },
+ {
+  "id": "w007",
+  "theme": "Werk en inkomen",
+  "word": "de vakantiedag",
+  "meaning": "day of leave",
+  "before": "Ik heb nog één ",
+  "shown": "vakantiedag",
+  "after": " over dit jaar."
+ },
+ {
+  "id": "w008",
+  "theme": "Werk en inkomen",
+  "word": "de proeftijd",
+  "meaning": "trial period",
+  "before": "In de ",
+  "shown": "proeftijd",
+  "after": " kunnen beide kanten snel stoppen."
+ },
+ {
+  "id": "w009",
+  "theme": "Werk en inkomen",
+  "word": "de uitkering",
+  "meaning": "benefit payment",
+  "before": "Na zijn ontslag vroeg hij een ",
+  "shown": "uitkering",
+  "after": " aan."
+ },
+ {
+  "id": "w010",
+  "theme": "Werk en inkomen",
+  "word": "de vakbond",
+  "meaning": "trade union",
+  "before": "De ",
+  "shown": "vakbond",
+  "after": " praat met de directie over de werktijden."
+ },
+ {
+  "id": "w011",
+  "theme": "Werk en inkomen",
+  "word": "de vacature",
+  "meaning": "job vacancy",
+  "before": "Ik zag een ",
+  "shown": "vacature",
+  "after": " voor kok in de krant."
+ },
+ {
+  "id": "w012",
+  "theme": "Werk en inkomen",
+  "word": "overwerken",
+  "meaning": "to work overtime",
+  "before": "Deze week moet ik twee avonden ",
+  "shown": "overwerken",
+  "after": "."
+ },
+ {
+  "id": "w013",
+  "theme": "Wonen",
+  "word": "de huur",
+  "meaning": "rent",
+  "before": "De ",
+  "shown": "huur",
+  "after": " gaat in juli omhoog."
+ },
+ {
+  "id": "w014",
+  "theme": "Wonen",
+  "word": "de huurder",
+  "meaning": "tenant",
+  "before": "De nieuwe ",
+  "shown": "huurder",
+  "after": " krijgt morgen de sleutel."
+ },
+ {
+  "id": "w015",
+  "theme": "Wonen",
+  "word": "de verhuurder",
+  "meaning": "landlord",
+  "before": "Bel de ",
+  "shown": "verhuurder",
+  "after": " als de verwarming kapot is."
+ },
+ {
+  "id": "w016",
+  "theme": "Wonen",
+  "word": "de hypotheek",
+  "meaning": "mortgage",
+  "before": "Voor hun huis hebben ze een ",
+  "shown": "hypotheek",
+  "after": " bij de bank."
+ },
+ {
+  "id": "w017",
+  "theme": "Wonen",
+  "word": "de buurt",
+  "meaning": "neighbourhood",
+  "before": "In onze ",
+  "shown": "buurt",
+  "after": " is elke zaterdag markt."
+ },
+ {
+  "id": "w018",
+  "theme": "Wonen",
+  "word": "de borg",
+  "meaning": "deposit",
+  "before": "U krijgt de ",
+  "shown": "borg",
+  "after": " terug als de woning schoon is."
+ },
+ {
+  "id": "w019",
+  "theme": "Wonen",
+  "word": "de woningcorporatie",
+  "meaning": "housing association",
+  "before": "De ",
+  "shown": "woningcorporatie",
+  "after": " repareert het dak."
+ },
+ {
+  "id": "w020",
+  "theme": "Wonen",
+  "word": "het afval",
+  "meaning": "waste",
+  "before": "Wij scheiden ons ",
+  "shown": "afval",
+  "after": ": glas, papier en plastic."
+ },
+ {
+  "id": "w021",
+  "theme": "Wonen",
+  "word": "verhuizen",
+  "meaning": "to move house",
+  "before": "In mei ",
+  "shown": "verhuizen",
+  "after": " we naar Zwolle."
+ },
+ {
+  "id": "w022",
+  "theme": "Wonen",
+  "word": "de inboedelverzekering",
+  "meaning": "home contents insurance",
+  "before": "Na de brand betaalde de ",
+  "shown": "inboedelverzekering",
+  "after": " een nieuwe bank en tafel."
+ },
+ {
+  "id": "w023",
+  "theme": "Wonen",
+  "word": "de energierekening",
+  "meaning": "energy bill",
+  "before": "Door de zonnepanelen is de ",
+  "shown": "energierekening",
+  "after": " lager."
+ },
+ {
+  "id": "w024",
+  "theme": "Wonen",
+  "word": "de buren",
+  "meaning": "neighbours",
+  "before": "Onze ",
+  "shown": "buren",
+  "after": " geven de planten water als wij weg zijn."
+ },
+ {
+  "id": "w025",
+  "theme": "Gezondheid en zorg",
+  "word": "de huisarts",
+  "meaning": "family doctor",
+  "before": "Ga met deze pijn eerst naar de ",
+  "shown": "huisarts",
+  "after": "."
+ },
+ {
+  "id": "w026",
+  "theme": "Gezondheid en zorg",
+  "word": "de apotheek",
+  "meaning": "pharmacy",
+  "before": "Het medicijn ligt klaar bij de ",
+  "shown": "apotheek",
+  "after": "."
+ },
+ {
+  "id": "w027",
+  "theme": "Gezondheid en zorg",
+  "word": "het recept",
+  "meaning": "prescription",
+  "before": "Zonder ",
+  "shown": "recept",
+  "after": " krijgt u dit medicijn niet."
+ },
+ {
+  "id": "w028",
+  "theme": "Gezondheid en zorg",
+  "word": "de bijsluiter",
+  "meaning": "package leaflet",
+  "before": "In de ",
+  "shown": "bijsluiter",
+  "after": " staat hoe u de pillen inneemt."
+ },
+ {
+  "id": "w029",
+  "theme": "Gezondheid en zorg",
+  "word": "de zorgverzekering",
+  "meaning": "health insurance",
+  "before": "Een ",
+  "shown": "zorgverzekering",
+  "after": " is in Nederland verplicht."
+ },
+ {
+  "id": "w030",
+  "theme": "Gezondheid en zorg",
+  "word": "het eigen risico",
+  "meaning": "deductible",
+  "before": "Bloedonderzoek gaat vaak van uw ",
+  "shown": "eigen risico",
+  "after": " af."
+ },
+ {
+  "id": "w031",
+  "theme": "Gezondheid en zorg",
+  "word": "de verwijzing",
+  "meaning": "referral",
+  "before": "Met een ",
+  "shown": "verwijzing",
+  "after": " kunt u naar de specialist."
+ },
+ {
+  "id": "w032",
+  "theme": "Gezondheid en zorg",
+  "word": "de koorts",
+  "meaning": "fever",
+  "before": "Het kind heeft ",
+  "shown": "koorts",
+  "after": " en blijft thuis."
+ },
+ {
+  "id": "w033",
+  "theme": "Gezondheid en zorg",
+  "word": "de spoedeisende hulp",
+  "meaning": "emergency department",
+  "before": "Met een gebroken been gaat u naar de ",
+  "shown": "spoedeisende hulp",
+  "after": "."
+ },
+ {
+  "id": "w034",
+  "theme": "Gezondheid en zorg",
+  "word": "het consultatiebureau",
+  "meaning": "child health clinic",
+  "before": "Op het ",
+  "shown": "consultatiebureau",
+  "after": " krijgt de baby een prik."
+ },
+ {
+  "id": "w035",
+  "theme": "Gezondheid en zorg",
+  "word": "de verloskundige",
+  "meaning": "midwife",
+  "before": "De ",
+  "shown": "verloskundige",
+  "after": " komt na de bevalling thuis langs."
+ },
+ {
+  "id": "w036",
+  "theme": "Gezondheid en zorg",
+  "word": "de tandarts",
+  "meaning": "dentist",
+  "before": "Ik laat mijn gebit twee keer per jaar door de ",
+  "shown": "tandarts",
+  "after": " controleren."
+ },
+ {
+  "id": "w037",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de basisschool",
+  "meaning": "primary school",
+  "before": "Onze dochter begint in augustus op de ",
+  "shown": "basisschool",
+  "after": "."
+ },
+ {
+  "id": "w038",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de middelbare school",
+  "meaning": "secondary school",
+  "before": "Na groep acht gaat hij naar de ",
+  "shown": "middelbare school",
+  "after": "."
+ },
+ {
+  "id": "w039",
+  "theme": "Onderwijs en opvoeding",
+  "word": "het rapport",
+  "meaning": "school report",
+  "before": "Op haar ",
+  "shown": "rapport",
+  "after": " staat een acht voor rekenen."
+ },
+ {
+  "id": "w040",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de leerplicht",
+  "meaning": "compulsory education",
+  "before": "Door de ",
+  "shown": "leerplicht",
+  "after": " moeten kinderen vanaf vijf jaar naar school."
+ },
+ {
+  "id": "w041",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de opleiding",
+  "meaning": "course of study",
+  "before": "Zij volgt een ",
+  "shown": "opleiding",
+  "after": " tot verpleegkundige."
+ },
+ {
+  "id": "w042",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de stage",
+  "meaning": "work placement",
+  "before": "Tijdens zijn ",
+  "shown": "stage",
+  "after": " leerde hij veel over het vak."
+ },
+ {
+  "id": "w043",
+  "theme": "Onderwijs en opvoeding",
+  "word": "het huiswerk",
+  "meaning": "homework",
+  "before": "Hij maakt zijn ",
+  "shown": "huiswerk",
+  "after": " aan de keukentafel."
+ },
+ {
+  "id": "w044",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de ouderavond",
+  "meaning": "parents' evening",
+  "before": "Op de ",
+  "shown": "ouderavond",
+  "after": " praten we met de leraar."
+ },
+ {
+  "id": "w045",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de kinderopvang",
+  "meaning": "childcare",
+  "before": "Op dinsdag gaat ons zoontje naar de ",
+  "shown": "kinderopvang",
+  "after": "."
+ },
+ {
+  "id": "w046",
+  "theme": "Onderwijs en opvoeding",
+  "word": "zich inschrijven",
+  "meaning": "to enrol",
+  "before": "U kunt zich voor de cursus online ",
+  "shown": "inschrijven",
+  "after": "."
+ },
+ {
+  "id": "w047",
+  "theme": "Onderwijs en opvoeding",
+  "word": "het vak",
+  "meaning": "subject",
+  "before": "Geschiedenis is haar favoriete ",
+  "shown": "vak",
+  "after": "."
+ },
+ {
+  "id": "w048",
+  "theme": "Onderwijs en opvoeding",
+  "word": "de leraar",
+  "meaning": "teacher",
+  "before": "De ",
+  "shown": "leraar",
+  "after": " legt de som nog een keer uit."
+ },
+ {
+  "id": "w049",
+  "theme": "Instanties",
+  "word": "de aanvraag",
+  "meaning": "application",
+  "before": "Uw ",
+  "shown": "aanvraag",
+  "after": " voor zorgtoeslag is ontvangen."
+ },
+ {
+  "id": "w050",
+  "theme": "Instanties",
+  "word": "het formulier",
+  "meaning": "form",
+  "before": "Vul het ",
+  "shown": "formulier",
+  "after": " in met een blauwe pen."
+ },
+ {
+  "id": "w051",
+  "theme": "Instanties",
+  "word": "de handtekening",
+  "meaning": "signature",
+  "before": "Onder de brief staat mijn ",
+  "shown": "handtekening",
+  "after": "."
+ },
+ {
+  "id": "w052",
+  "theme": "Instanties",
+  "word": "de belastingaangifte",
+  "meaning": "tax return",
+  "before": "In maart doe ik mijn ",
+  "shown": "belastingaangifte",
+  "after": "."
+ },
+ {
+  "id": "w053",
+  "theme": "Instanties",
+  "word": "de toeslag",
+  "meaning": "allowance",
+  "before": "Met een laag inkomen krijgt u soms een ",
+  "shown": "toeslag",
+  "after": "."
+ },
+ {
+  "id": "w054",
+  "theme": "Instanties",
+  "word": "de identiteitskaart",
+  "meaning": "identity card",
+  "before": "Neem uw ",
+  "shown": "identiteitskaart",
+  "after": " mee naar de balie."
+ },
+ {
+  "id": "w055",
+  "theme": "Instanties",
+  "word": "het bezwaar",
+  "meaning": "objection",
+  "before": "Bent u het niet eens met de brief? Maak dan ",
+  "shown": "bezwaar",
+  "after": "."
+ },
+ {
+  "id": "w056",
+  "theme": "Instanties",
+  "word": "de balie",
+  "meaning": "desk",
+  "before": "Meld u bij de ",
+  "shown": "balie",
+  "after": " op de eerste verdieping."
+ },
+ {
+  "id": "w057",
+  "theme": "Instanties",
+  "word": "het bewijsstuk",
+  "meaning": "supporting document",
+  "before": "Stuur bij elke aanvraag een ",
+  "shown": "bewijsstuk",
+  "after": " mee."
+ },
+ {
+  "id": "w058",
+  "theme": "Instanties",
+  "word": "de boete",
+  "meaning": "fine",
+  "before": "Wie door rood rijdt, krijgt een ",
+  "shown": "boete",
+  "after": "."
+ },
+ {
+  "id": "w059",
+  "theme": "Instanties",
+  "word": "de aangifte",
+  "meaning": "police report",
+  "before": "Na de inbraak deden we ",
+  "shown": "aangifte",
+  "after": " bij de politie."
+ },
+ {
+  "id": "w060",
+  "theme": "Instanties",
+  "word": "de gemeente",
+  "meaning": "municipality",
+  "before": "Bij de ",
+  "shown": "gemeente",
+  "after": " vraagt u een paspoort aan."
+ },
+ {
+  "id": "w061",
+  "theme": "Staat en recht",
+  "word": "de verkiezingen",
+  "meaning": "elections",
+  "before": "Bij de ",
+  "shown": "verkiezingen",
+  "after": " kiezen we een nieuwe gemeenteraad."
+ },
+ {
+  "id": "w062",
+  "theme": "Staat en recht",
+  "word": "de grondwet",
+  "meaning": "constitution",
+  "before": "In de ",
+  "shown": "grondwet",
+  "after": " staan de rechten van iedereen."
+ },
+ {
+  "id": "w063",
+  "theme": "Staat en recht",
+  "word": "de rechter",
+  "meaning": "judge",
+  "before": "De ",
+  "shown": "rechter",
+  "after": " luistert naar beide kanten."
+ },
+ {
+  "id": "w064",
+  "theme": "Staat en recht",
+  "word": "de wet",
+  "meaning": "law",
+  "before": "Volgens de ",
+  "shown": "wet",
+  "after": " mag je niet discrimineren."
+ },
+ {
+  "id": "w065",
+  "theme": "Staat en recht",
+  "word": "de Tweede Kamer",
+  "meaning": "House of Representatives",
+  "before": "De ",
+  "shown": "Tweede Kamer",
+  "after": " stemt vandaag over het plan."
+ },
+ {
+  "id": "w066",
+  "theme": "Staat en recht",
+  "word": "stemmen",
+  "meaning": "to vote",
+  "before": "Wie achttien is en de Nederlandse nationaliteit heeft, mag ",
+  "shown": "stemmen",
+  "after": "."
+ },
+ {
+  "id": "w067",
+  "theme": "Staat en recht",
+  "word": "de vrijheid van meningsuiting",
+  "meaning": "freedom of speech",
+  "before": "Door de ",
+  "shown": "vrijheid van meningsuiting",
+  "after": " mag je kritiek geven op de regering."
+ },
+ {
+  "id": "w068",
+  "theme": "Staat en recht",
+  "word": "de gelijke behandeling",
+  "meaning": "equal treatment",
+  "before": "Iedereen heeft recht op ",
+  "shown": "gelijke behandeling",
+  "after": "."
+ },
+ {
+  "id": "w069",
+  "theme": "Staat en recht",
+  "word": "de minister",
+  "meaning": "minister",
+  "before": "De ",
+  "shown": "minister",
+  "after": " legt het besluit uit."
+ },
+ {
+  "id": "w070",
+  "theme": "Staat en recht",
+  "word": "de burgemeester",
+  "meaning": "mayor",
+  "before": "De ",
+  "shown": "burgemeester",
+  "after": " opent het nieuwe buurthuis."
+ },
+ {
+  "id": "w071",
+  "theme": "Staat en recht",
+  "word": "het zelfbeschikkingsrecht",
+  "meaning": "right to self-determination",
+  "before": "Door het ",
+  "shown": "zelfbeschikkingsrecht",
+  "after": " bepaalt een vrouw zelf met wie ze trouwt."
+ },
+ {
+  "id": "w072",
+  "theme": "Staat en recht",
+  "word": "de rechtsstaat",
+  "meaning": "state under the rule of law",
+  "before": "In een ",
+  "shown": "rechtsstaat",
+  "after": " moet ook de overheid zich aan de regels houden."
+ },
+ {
+  "id": "w073",
+  "theme": "Omgaan met elkaar",
+  "word": "de uitnodiging",
+  "meaning": "invitation",
+  "before": "We kregen een ",
+  "shown": "uitnodiging",
+  "after": " voor de bruiloft."
+ },
+ {
+  "id": "w074",
+  "theme": "Omgaan met elkaar",
+  "word": "feliciteren",
+  "meaning": "to congratulate",
+  "before": "Op een verjaardag ",
+  "shown": "feliciteren",
+  "after": " we ook de familie."
+ },
+ {
+  "id": "w075",
+  "theme": "Omgaan met elkaar",
+  "word": "het verzoek",
+  "meaning": "request",
+  "before": "Uw ",
+  "shown": "verzoek",
+  "after": " om een andere werktijd is goedgekeurd."
+ },
+ {
+  "id": "w076",
+  "theme": "Omgaan met elkaar",
+  "word": "de gewoonte",
+  "meaning": "custom",
+  "before": "Samen koffie drinken is hier een ",
+  "shown": "gewoonte",
+  "after": "."
+ },
+ {
+  "id": "w077",
+  "theme": "Omgaan met elkaar",
+  "word": "de visite",
+  "meaning": "visitors",
+  "before": "Zondag krijgen we ",
+  "shown": "visite",
+  "after": " van mijn schoonouders."
+ },
+ {
+  "id": "w078",
+  "theme": "Omgaan met elkaar",
+  "word": "het misverstand",
+  "meaning": "misunderstanding",
+  "before": "Het was een ",
+  "shown": "misverstand",
+  "after": ": de les begint om negen uur."
+ },
+ {
+  "id": "w079",
+  "theme": "Omgaan met elkaar",
+  "word": "de discriminatie",
+  "meaning": "discrimination",
+  "before": "",
+  "shown": "Discriminatie",
+  "after": " op het werk kunt u melden."
+ },
+ {
+  "id": "w080",
+  "theme": "Omgaan met elkaar",
+  "word": "het vooroordeel",
+  "meaning": "prejudice",
+  "before": "Een ",
+  "shown": "vooroordeel",
+  "after": " verdwijnt vaak als je iemand leert kennen."
+ },
+ {
+  "id": "w081",
+  "theme": "Omgaan met elkaar",
+  "word": "zich verontschuldigen",
+  "meaning": "to apologise",
+  "before": "Ik wil me ",
+  "shown": "verontschuldigen",
+  "after": " omdat ik te laat ben."
+ },
+ {
+  "id": "w082",
+  "theme": "Omgaan met elkaar",
+  "word": "afzeggen",
+  "meaning": "to cancel",
+  "before": "Kunt u niet komen? Dan moet u de afspraak ",
+  "shown": "afzeggen",
+  "after": "."
+ },
+ {
+  "id": "w083",
+  "theme": "Omgaan met elkaar",
+  "word": "de fooi",
+  "meaning": "tip",
+  "before": "De ober was vriendelijk, dus we gaven een ",
+  "shown": "fooi",
+  "after": "."
+ },
+ {
+  "id": "w084",
+  "theme": "Omgaan met elkaar",
+  "word": "het vrijwilligerswerk",
+  "meaning": "volunteer work",
+  "before": "Hij doet ",
+  "shown": "vrijwilligerswerk",
+  "after": " bij de voedselbank."
+ },
+ {
+  "id": "w085",
+  "theme": "Geschiedenis en land",
+  "word": "de dijk",
+  "meaning": "dike",
+  "before": "De ",
+  "shown": "dijk",
+  "after": " beschermt het dorp tegen het water."
+ },
+ {
+  "id": "w086",
+  "theme": "Geschiedenis en land",
+  "word": "de provincie",
+  "meaning": "province",
+  "before": "Assen ligt in de ",
+  "shown": "provincie",
+  "after": " Drenthe."
+ },
+ {
+  "id": "w087",
+  "theme": "Geschiedenis en land",
+  "word": "de hoofdstad",
+  "meaning": "capital",
+  "before": "Amsterdam is de ",
+  "shown": "hoofdstad",
+  "after": " van Nederland."
+ },
+ {
+  "id": "w088",
+  "theme": "Geschiedenis en land",
+  "word": "de haven",
+  "meaning": "port",
+  "before": "In de ",
+  "shown": "haven",
+  "after": " van Rotterdam komen grote schepen aan."
+ },
+ {
+  "id": "w089",
+  "theme": "Geschiedenis en land",
+  "word": "de bezetting",
+  "meaning": "occupation",
+  "before": "Tijdens de ",
+  "shown": "bezetting",
+  "after": " was er weinig te eten."
+ },
+ {
+  "id": "w090",
+  "theme": "Geschiedenis en land",
+  "word": "de bevrijding",
+  "meaning": "liberation",
+  "before": "Op 5 mei vieren we de ",
+  "shown": "bevrijding",
+  "after": "."
+ },
+ {
+  "id": "w091",
+  "theme": "Geschiedenis en land",
+  "word": "de herdenking",
+  "meaning": "remembrance ceremony",
+  "before": "Bij de ",
+  "shown": "herdenking",
+  "after": " op 4 mei zijn we twee minuten stil."
+ },
+ {
+  "id": "w092",
+  "theme": "Geschiedenis en land",
+  "word": "de slavernij",
+  "meaning": "slavery",
+  "before": "In 1863 schafte Nederland de ",
+  "shown": "slavernij",
+  "after": " in Suriname af."
+ },
+ {
+  "id": "w093",
+  "theme": "Geschiedenis en land",
+  "word": "de watersnoodramp",
+  "meaning": "flood disaster",
+  "before": "Bij de ",
+  "shown": "watersnoodramp",
+  "after": " van 1953 stroomde Zeeland onder water."
+ },
+ {
+  "id": "w094",
+  "theme": "Geschiedenis en land",
+  "word": "de grens",
+  "meaning": "border",
+  "before": "Maastricht ligt dicht bij de ",
+  "shown": "grens",
+  "after": " met België."
+ },
+ {
+  "id": "w095",
+  "theme": "Geschiedenis en land",
+  "word": "de bevolking",
+  "meaning": "population",
+  "before": "De ",
+  "shown": "bevolking",
+  "after": " van de stad groeit snel."
+ },
+ {
+  "id": "w096",
+  "theme": "Geschiedenis en land",
+  "word": "de polder",
+  "meaning": "reclaimed land",
+  "before": "In de ",
+  "shown": "polder",
+  "after": " lag vroeger een meer."
+ }
+]

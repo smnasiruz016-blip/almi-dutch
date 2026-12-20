@@ -34,7 +34,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   const form = mockFormBySlug(String(body.form ?? ""));
   if (!form) return NextResponse.json({ ok: false, error: "Unknown mock" }, { status: 404 });
 
-  const { marks, reveal } = gradeMockObjective(form.exam, body.answers && typeof body.answers === "object" ? body.answers : {});
+  const { marks, reveal } = gradeMockObjective(form, body.answers && typeof body.answers === "object" ? body.answers : {});
 
   const byItem = new Map<string, { points: number; max: number; response: Record<string, string | null> }>();
   for (const m of marks) {

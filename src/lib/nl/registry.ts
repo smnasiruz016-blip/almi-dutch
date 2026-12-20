@@ -44,7 +44,7 @@ export const SKILL_LABELS: Record<DutchSkill, { nl: string; en: string }> = {
   WRITING: { nl: "Schrijven", en: "Writing" },
   SPEAKING: { nl: "Spreken", en: "Speaking" },
   KNM: { nl: "Kennis van de Nederlandse Maatschappij", en: "Knowledge of Dutch Society (KNM)" },
-  ONA: { nl: "Oriëntatie op de Nederlandse Arbeidsmarkt", en: "Labour-market orientation (ONA)" },
+  ONA: { nl: "Oriëntatie op de Nederlandse Arbeidsmarkt", en: "Labour-market orientation (ONA, 2013 law only)" },
 };
 
 // NT2 Staatsexamen — two programmes. Diploma NT2 requires passing all four parts.
@@ -61,19 +61,18 @@ export const NT2_EXAMS: ExamMeta[] = [
   },
 ];
 
-// Inburgering — four language skills + KNM + ONA. Level is set by the date the
-// integration obligation started (Wet inburgering 2021): B1 on/after 1 Jan 2022,
-// otherwise A2. Passing the exam is commonly used as the language proof for
-// naturalisatie — but confirm the current rule with DUO / IND.
+// Inburgering. Which parts apply depends on the law (lib/nl/law.ts holds the checked sentences, RR-484): the 2013 law =
+// A2 + KNM + ONA; the 2021 law = a personal route, with the Staatsexamen NT2 as the B1/B2 language exam, KNM and the MAP
+// (a free module, no exam). ONA practice stays reachable on both pages and says it is for the 2013 law only.
 export const INBURGERING_EXAMS: ExamMeta[] = [
   {
     exam: "INBURGERING_A2", track: "INBURGERING", slug: "inburgering-a2", name: "Inburgering (A2)", cefr: "A2", goalCefr: "A2",
-    blurb: "Civic integration at A2 — for obligations that started before 1 Jan 2022.",
+    blurb: "Civic integration at A2 — if you came before 1 January 2022, or if your municipality lets you switch from B1 to A2.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING", "KNM", "ONA"], lead: true, mockMinutes: 210,
   },
   {
     exam: "INBURGERING_B1", track: "INBURGERING", slug: "inburgering-b1", name: "Inburgering (B1)", cefr: "B1", goalCefr: "B1",
-    blurb: "Civic integration at B1 — Wet inburgering 2021 (obligation on/after 1 Jan 2022).",
+    blurb: "Practice at B1 for the 2021 law. The B1 language exam itself is the Staatsexamen NT2, Programma I.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING", "KNM", "ONA"], lead: true, mockMinutes: 220,
   },
 ];

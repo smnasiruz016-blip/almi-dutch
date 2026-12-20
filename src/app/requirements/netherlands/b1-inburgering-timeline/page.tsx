@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
+import { LAW, NATURALISATION, ROUTES } from "@/lib/nl/law";
 
-// Honest requirements explainer: which inburgering language level applies (A2
-// vs B1) by integration-obligation date, and how to PREPARE for it. Framed as
+// Honest requirements explainer: which inburgering law, route and level apply (RR-484: the 2021 law has three routes, so
+// "B1 from 2022, A2 otherwise" was too simple; the checked sentences come from lib/nl/law.ts), and how to PREPARE for it. Framed as
 // honest preparation — never as beating or getting around DUO/IND. ISR.
 export const revalidate = false;
 
@@ -10,51 +12,41 @@ const SITE = "https://almidutch.almiworld.com";
 const PATH = "/requirements/netherlands/b1-inburgering-timeline";
 
 export const metadata: Metadata = {
-  title: { absolute: "A2 or B1 for inburgering? The Dutch language requirement by obligation date | AlmiDutch" },
+  title: { absolute: "A2 or B1 for inburgering? Laws, routes and levels explained | AlmiDutch" },
   description:
-    "Which Dutch language level do you need for inburgering — A2 or B1? It depends on when your integration obligation started. An honest explainer, and how to practise the four skills + KNM + ONA. Confirm the current rule with DUO / IND.",
+    "Which Dutch do you need for inburgering, A2 or B1? It depends on which law applies and on your route: B1 route, education route, Z-route, or the switch from B1 to A2. Each rule with its official page.",
   alternates: { canonical: PATH },
   openGraph: {
-    title: "A2 or B1 for inburgering — the Dutch requirement by obligation date",
+    title: "A2 or B1 for inburgering: laws, routes and levels",
     description:
-      "Honest guide to the A2-vs-B1 inburgering language routes by obligation date, and how to prepare. Confirm the current rule with DUO / IND.",
+      "The two laws, the three routes and the switch from B1 to A2, each with its official page.",
   },
 };
 
 const FAQ = [
   {
     q: "Do I need A2 or B1 Dutch for inburgering?",
-    a: "It depends on when your integration obligation (inburgeringsplicht) started. Under the Wet inburgering 2021, people whose obligation started on or after 1 January 2022 generally follow the B1 route (the B1-route, with some individual learning routes); people whose obligation started earlier generally fall under the older system where A2 was the common language level. Your personal situation and any exemptions are decided by DUO — confirm your own requirement with them.",
+    a: `${LAW.which.text} ${LAW.law2013.text} ${LAW.law2021.text} ${ROUTES[3].fact.text}`,
   },
   {
     q: "What changed on 1 January 2022?",
-    a: "The Wet inburgering 2021 came into force, raising the general language ambition from A2 toward B1 for new integrators and adding personalised routes. The date that matters is when your obligation started, not today's date — so two people integrating in the same year can have different requirements.",
+    a: `${LAW.law2021.text} There are three routes: the B1 route, the education route (onderwijsroute) and the Z-route. ${LAW.map.text}`,
   },
   {
     q: "Is passing inburgering enough for a residence permit or naturalisatie?",
-    a: "Passing inburgering (or NT2) is commonly used as the Dutch-language proof toward a stronger residence permit and, later, naturalisatie — but the full residency and citizenship conditions are set by the IND and change over time. We don't state fixed years or a fixed level; always confirm the current requirement with DUO / IND.",
+    a: NATURALISATION,
   },
   {
     q: "How does AlmiDutch help?",
-    a: "AlmiDutch is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) plus KNM and ONA at A2 or B1, and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official CvTE/DUO result.",
+    a: "AlmiDutch is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) and KNM at A2 or B1, sit timed mocks, and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official CvTE/DUO result.",
   },
-] as const;
+];
 
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
-
-function Row({ when, level, note }: { when: string; level: string; note: string }) {
-  return (
-    <div className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 sm:grid-cols-[8rem_5rem_1fr]">
-      <div className="text-sm font-semibold text-almi-ink">{when}</div>
-      <div className="text-sm font-bold text-almi-coral-deep">{level}</div>
-      <div className="text-sm text-almi-text sm:col-span-1 col-span-2">{note}</div>
-    </div>
-  );
-}
 
 export default function Page() {
   return (
@@ -73,47 +65,30 @@ export default function Page() {
         <header>
           <p className="text-sm font-bold uppercase tracking-widest text-almi-accent-deep">Requirements · Netherlands</p>
           <h1 className="mt-2 text-3xl font-semibold leading-tight text-almi-ink sm:text-4xl">
-            A2 or B1 for inburgering? It depends on your obligation date.
+            A2 or B1 for inburgering? It depends on the law and your route.
           </h1>
           <p className="mt-3 text-base text-almi-text">
-            The Dutch language level you need for inburgering isn&apos;t the same for everyone — it&apos;s tied to
-            when your integration obligation (<em>inburgeringsplicht</em>) started, not to today&apos;s date. Here&apos;s
-            an honest read on which route applies, and how to prepare for it.
+            The Dutch you need for inburgering isn&apos;t the same for everyone. First comes the law: it depends on when you came
+            to the Netherlands. Under the newer law, your route decides the rest.
           </p>
         </header>
 
-        <section className="mt-8 space-y-3">
-          <Row when="From 1 Jan 2022" level="B1" note="Obligations starting on/after this date generally follow the B1 route under the Wet inburgering 2021 (with individual learning routes for some). " />
-          <Row when="Before 1 Jan 2022" level="A2" note="Obligations that started earlier generally fall under the previous system, where A2 was the common language level." />
-          <p className="text-xs text-almi-text-muted">
-            Individual situations, exemptions and learning routes are decided by DUO. This is general information, not
-            advice about your case.
-          </p>
-        </section>
-
-        <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">Why the date, not the year, matters</h2>
-          <p className="mt-3 text-base text-almi-text">
-            The <strong>Wet inburgering 2021</strong> came into force on 1 January 2022 and raised the general language
-            ambition from A2 toward B1, while adding more personalised routes. Because the trigger is when your
-            obligation began, two people integrating around the same time can genuinely have different requirements.
-            That&apos;s exactly why it&apos;s worth checking your own status rather than assuming.
-          </p>
+        <section className="mt-8">
+          <InburgeringRoutes a2 />
         </section>
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">How to prepare — honestly</h2>
           <p className="mt-3 text-base text-almi-text">
             Whichever route applies, the preparation is the same shape: get comfortable with the four language skills —
-            Reading, Listening, Writing and Speaking — plus <strong>KNM</strong> (Knowledge of Dutch Society) and{" "}
-            <strong>ONA</strong> (orientation on the Dutch labour market). AlmiDutch lets you practise all of them at A2
-            or B1 and shows an honest per-skill readiness band (Clear or Borderline) against the real task criteria — an
+            Reading, Listening, Writing and Speaking — plus <strong>KNM</strong> (Knowledge of Dutch Society). AlmiDutch lets you practise
+            all of them at A2 or B1, with ONA practice for people under the 2013 law, and shows an honest per-skill readiness band (Clear or Borderline) against the real task criteria — an
             estimate to guide your prep, never an official CvTE or DUO result.
           </p>
         </section>
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
-          <p className="text-base font-semibold text-almi-ink">Practise the four skills + KNM + ONA at your level.</p>
+          <p className="text-base font-semibold text-almi-ink">Practise the four skills and KNM at your level.</p>
           <Link
             href="/signup"
             className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
