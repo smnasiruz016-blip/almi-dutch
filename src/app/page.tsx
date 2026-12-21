@@ -347,7 +347,7 @@ export default function Home() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
-            Both Dutch tracks at your level, honest readiness estimates, 100% original material.
+            Both Dutch tracks at your level, honest readiness estimates, 100% original material.{" "}
             <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn={PRICE_SIGNED_IN} />
           </p>
           <div className="mt-8">

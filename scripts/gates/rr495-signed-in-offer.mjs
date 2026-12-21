@@ -22,7 +22,11 @@ export function unguarded(src) {
   return bad;
 }
 
+/** RR-495b: a sentence followed on the next line by <BySignIn …/> loses its space ("material.Try free" was live). */
+const glued = (src) => { const L = src.split(/\r?\n/), out = []; for (let i = 1; i < L.length; i++) if (/^\s*<BySignIn\b/.test(L[i]) && /[A-Za-z0-9.,!?:;)]\s*$/.test(L[i - 1]) && !/[>{}]\s*$/.test(L[i - 1]) && !/^\s*(\/\/|\*)/.test(L[i - 1])) out.push(i); return out; };
+
 const run = (files) => {
+  for (const f of STATIC) { const g = glued(files[f]); ok(g.length === 0, `${f}: no sentence glued to the sign-in text after it${g.length ? ` (line ${g.join(", ")})` : ""}`); }
   for (const f of STATIC) {
     const bad = unguarded(files[f]);
     ok(bad.length === 0, `${f}: every offer or sign-up line is in a signed-out branch${bad.length ? ` (${bad.join(" | ")})` : ""}`);
@@ -37,6 +41,7 @@ const run = (files) => {
 const files = Object.fromEntries([...STATIC, "src/app/pricing/page.tsx"].map((f) => [f, readFileSync(f, "utf8")]));
 if (process.argv.includes("--red")) {
   const plant = [
+    ["src/app/page.tsx", (s) => s.replace("100% original material.{\" \"}", "100% original material.")],
     ["src/app/page.tsx", (s) => s.replace(/<BySignIn\s+signedOut=\{<Link href="\/signup" className=\{HERO_BTN\}>/, "<div>{<Link href=\"/signup\" className={HERO_BTN}>")],
     ["src/app/page.tsx", (s) => s.replace('<BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn={PRICE_SIGNED_IN} />', "Try free for 48 hours, no card. Then $12/month.")],
     ["src/app/page.tsx", (s) => s.replace("{f.q === COST_Q ? <BySignIn signedOut={f.a} signedIn={COST_SIGNED_IN} /> : f.a}", "{f.a}")],
