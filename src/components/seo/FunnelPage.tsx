@@ -1,10 +1,14 @@
 import Link from "next/link";
+import { BySignIn } from "@/components/BySignIn";
 import type { SeoPage } from "@/lib/seo/content";
 import { MISSION_LINE } from "@/lib/seo/content";
 
+const BAND_BTN =
+  "mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
+
 // Shared server-rendered layout for every programmatic SEO page (study / jobs /
 // level). Emits JSON-LD, breadcrumbs, honest body, FAQ, internal links, and the
-// trial CTA. No client JS.
+// trial CTA. Client JS only for the CTA band (BySignIn: the offer for signed-out visitors, RR-495).
 export function FunnelPage({ page }: { page: SeoPage }) {
   return (
     <main className="bg-almi-bg text-almi-text">
@@ -49,13 +53,21 @@ export function FunnelPage({ page }: { page: SeoPage }) {
         {/* Trial CTA band */}
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
           <p className="text-base font-semibold text-almi-ink">Practise Dutch with honest readiness.</p>
-          <Link
-            href="/signup"
-            className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Try free for 48 hours, no card
-          </Link>
-          <p className="mt-3 text-xs text-almi-text-muted">Then $12/month · cancel anytime · {MISSION_LINE}</p>
+          {/* RR-495: the offer only to a signed-out visitor; a signed-in learner goes to their practice */}
+          <BySignIn
+            signedOut={
+              <>
+                <Link href="/signup" className={BAND_BTN}>Try free for 48 hours, no card</Link>
+                <p className="mt-3 text-xs text-almi-text-muted">Then $12/month · cancel anytime · {MISSION_LINE}</p>
+              </>
+            }
+            signedIn={
+              <>
+                <Link href="/practice" className={BAND_BTN}>Go to your practice</Link>
+                <p className="mt-3 text-xs text-almi-text-muted">{MISSION_LINE}</p>
+              </>
+            }
+          />
         </section>
 
         {/* FAQ */}
