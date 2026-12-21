@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BySignIn } from "@/components/BySignIn";
 import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { LAW, NATURALISATION, ROUTES } from "@/lib/nl/law";
+
+const BAND_BTN =
+  "mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
 
 // Honest requirements explainer: which inburgering law, route and level apply (RR-484: the 2021 law has three routes, so
 // "B1 from 2022, A2 otherwise" was too simple; the checked sentences come from lib/nl/law.ts), and how to PREPARE for it. Framed as
@@ -89,13 +93,16 @@ export default function Page() {
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
           <p className="text-base font-semibold text-almi-ink">Practise the four skills and KNM at your level.</p>
-          <Link
-            href="/signup"
-            className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Try free for 48 hours, no card
-          </Link>
-          <p className="mt-3 text-xs text-almi-text-muted">Then $12/month · cancel anytime</p>
+          {/* RR-495: the offer only to a signed-out visitor */}
+          <BySignIn
+            signedOut={
+              <>
+                <Link href="/signup" className={BAND_BTN}>Try free for 48 hours, no card</Link>
+                <p className="mt-3 text-xs text-almi-text-muted">Then $12/month · cancel anytime</p>
+              </>
+            }
+            signedIn={<Link href="/practice" className={BAND_BTN}>Go to your practice</Link>}
+          />
         </section>
 
         <section className="mt-10 rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5">

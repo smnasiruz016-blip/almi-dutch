@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { NT2_EXAMS } from "@/lib/nl/registry";
 import { HeroAccountLink } from "@/components/HeroAccountLink";
+import { BySignIn } from "@/components/BySignIn";
 import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { siteCounts } from "@/lib/nl/counts";
 import { KNM_COUNT_NOTE, LAW, NATURALISATION } from "@/lib/nl/law";
@@ -59,6 +60,16 @@ const PRICING_LINES = [
   "Flat $12/month with one-click cancellation inside your account",
 ];
 
+// RR-495 · what a signed-in learner sees instead of the "Try free for 48 hours" offer (their 48 hours started at sign-up).
+const COST_Q = "How much does AlmiDutch cost?";
+const PRICE_SIGNED_IN = "$12/month unlocks Writing, Speaking, ONA and the timed mocks. Cancel anytime.";
+const COST_SIGNED_IN =
+  "$12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.";
+const GO = { href: "/practice", label: "Go to your practice" };
+const CTA_BTN =
+  "inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
+const HERO_BTN = `${CTA_BTN} focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30`;
+
 const FAQ = [
   {
     q: "Which Dutch exams does AlmiDutch cover?",
@@ -85,7 +96,7 @@ const FAQ = [
     a: "No. Every text, audio transcript, writing task and speaking prompt is original, written from scratch to mirror the real task types. We never copy or reproduce official CvTE or DUO material.",
   },
   {
-    q: "How much does AlmiDutch cost?",
+    q: COST_Q,
     a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.",
   },
 ];
@@ -161,19 +172,20 @@ export default function Home() {
               exam's real criteria, so you know exactly what to work on next.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/signup"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
-              >
-                Try free for 48 hours
-              </Link>
+              <BySignIn
+                signedOut={<Link href="/signup" className={HERO_BTN}>Try free for 48 hours</Link>}
+                signedIn={<Link href={GO.href} className={HERO_BTN}>Continue practising</Link>}
+              />
               <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm font-medium text-almi-ink" data-testid="volumes">
               {N.practice} practice tasks · {N.mocks} timed mocks · {N.words} words in the trainer
             </p>
             <p className="mt-2 text-sm text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month · cancel anytime · Reading, Listening &amp; KNM free · Original material, never copied
+              <BySignIn
+                signedOut={<>Try free for 48 hours, no card. Then $12/month · cancel anytime · Reading, Listening &amp; KNM free · Original material, never copied</>}
+                signedIn={<>{PRICE_SIGNED_IN} · Reading, Listening &amp; KNM free · Original material, never copied</>}
+              />
             </p>
           </div>
           <ReadinessMockup />
@@ -210,12 +222,10 @@ export default function Home() {
           </p>
           <div className="mt-8 text-left"><InburgeringRoutes /></div>
           <div className="mt-8">
-            <Link
-              href="/signup"
-              className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-            >
-              Practise inburgering — free for 48 hours, no card
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Practise inburgering — free for 48 hours, no card</Link>}
+              signedIn={<Link href="/practice" className={CTA_BTN}>Practise inburgering</Link>}
+            />
           </div>
         </div>
       </section>
@@ -287,7 +297,9 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month. Cancel anytime.</p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink">
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} />
+          </p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
@@ -300,9 +312,10 @@ export default function Home() {
             25% of AlmiDutch proceeds fund the Shamool Foundation's social mission.
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Try free for 48 hours</Link>}
+              signedIn={<Link href={GO.href} className={CTA_BTN}>{GO.label}</Link>}
+            />
           </div>
           <p className="mt-4 text-sm text-almi-text-muted">
             <Link href="/pricing" className="underline hover:text-almi-ink">See full pricing</Link>
@@ -318,7 +331,9 @@ export default function Home() {
             {FAQ.map((f) => (
               <div key={f.q} className="rounded-2xl border border-almi-bg-peach bg-almi-bg p-6">
                 <dt className="text-lg font-semibold text-almi-ink">{f.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{f.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text">
+                  {f.q === COST_Q ? <BySignIn signedOut={f.a} signedIn={COST_SIGNED_IN} /> : f.a}
+                </dd>
               </div>
             ))}
           </dl>
@@ -333,12 +348,13 @@ export default function Home() {
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
             Both Dutch tracks at your level, honest readiness estimates, 100% original material.
-            Try free for 48 hours, no card. Then $12/month.
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn={PRICE_SIGNED_IN} />
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Try free for 48 hours</Link>}
+              signedIn={<Link href={GO.href} className={CTA_BTN}>{GO.label}</Link>}
+            />
           </div>
         </div>
       </section>
