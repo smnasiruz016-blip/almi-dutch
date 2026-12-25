@@ -57,14 +57,14 @@ const PRICING_LINES = [
   "Free auto-marked Reading, Listening and KNM practice, and a free word trainer",
   "AI analysis modelled on the published NT2 / inburgering task formats and criteria — always an estimate, never an official CvTE/DUO score",
   "ONA practice (for people under the Civic Integration Act 2013 only)",
-  "Flat $12/month with one-click cancellation inside your account",
+  "Flat $15/month with one-click cancellation inside your account",
 ];
 
 // RR-495 · what a signed-in learner sees instead of the "Try free for 48 hours" offer (their 48 hours started at sign-up).
 const COST_Q = "How much does AlmiDutch cost?";
-const PRICE_SIGNED_IN = "$12/month unlocks Writing, Speaking, ONA and the timed mocks. Cancel anytime.";
+const PRICE_SIGNED_IN = "$15/month unlocks Writing, Speaking, ONA and the timed mocks. Cancel anytime.";
 const COST_SIGNED_IN =
-  "$12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.";
+  "$15/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.";
 const GO = { href: "/practice", label: "Go to your practice" };
 const CTA_BTN =
   "inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
@@ -97,7 +97,7 @@ const FAQ = [
   },
   {
     q: COST_Q,
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. Reading, Listening and KNM practice is free; AI feedback on Writing and Speaking and the timed mocks (Staatsexamen NT2-style, inburgering A2-style and KNM-style) are part of the subscription.",
   },
 ];
 
@@ -183,7 +183,7 @@ export default function Home() {
             </p>
             <p className="mt-2 text-sm text-almi-text-muted">
               <BySignIn
-                signedOut={<>Try free for 48 hours, no card. Then $12/month · cancel anytime · Reading, Listening &amp; KNM free · Original material, never copied</>}
+                signedOut={<>Try free for 48 hours, no card. Then $15/month · cancel anytime · Reading, Listening &amp; KNM free · Original material, never copied</>}
                 signedIn={<>{PRICE_SIGNED_IN} · Reading, Listening &amp; KNM free · Original material, never copied</>}
               />
             </p>
@@ -298,7 +298,7 @@ export default function Home() {
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
           <p className="mt-3 text-xl font-semibold text-almi-ink">
-            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} />
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $15/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} />
           </p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
@@ -348,7 +348,7 @@ export default function Home() {
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
             Both Dutch tracks at your level, honest readiness estimates, 100% original material.{" "}
-            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn={PRICE_SIGNED_IN} />
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $15/month." signedIn={PRICE_SIGNED_IN} />
           </p>
           <div className="mt-8">
             <BySignIn

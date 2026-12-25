@@ -98,7 +98,7 @@ export default function Page() {
             signedOut={
               <>
                 <Link href="/signup" className={BAND_BTN}>Try free for 48 hours, no card</Link>
-                <p className="mt-3 text-xs text-almi-text-muted">Then $12/month · cancel anytime</p>
+                <p className="mt-3 text-xs text-almi-text-muted">Then $15/month · cancel anytime</p>
               </>
             }
             signedIn={<Link href="/practice" className={BAND_BTN}>Go to your practice</Link>}
