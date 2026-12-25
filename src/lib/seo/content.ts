@@ -64,7 +64,7 @@ const CITIZENSHIP_HEDGE = NATURALISATION;
 const MISSION_LINE =
   "25% of AlmiDutch proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
-  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking open at sign-up, with one AI-scored answer of each. Then $12/month for everything, including the timed mocks. Cancel anytime.";
+  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking open at sign-up, with one AI-scored answer of each. Then $15/month for everything, including the timed mocks. Cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // Higher education in Dutch typically sits around B2; vocational/work around B1.

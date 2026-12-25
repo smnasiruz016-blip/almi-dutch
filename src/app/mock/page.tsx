@@ -22,7 +22,7 @@ export default function MockListPage() {
           Each mock is sat part by part, each part on its own clock, which keeps running if you reload. Listening fragments play once. At the end you
           see your raw result per part, every question with the right answer and an explanation, the transcripts, and model
           answers for each writing and speaking task. All material is original AlmiDutch content. The mocks
-          are part of the $12/month plan; they are practice, not an official result.
+          are part of the $15/month plan; they are practice, not an official result.
         </p>
         <div className="mt-8 space-y-4">
           {MOCK_FORMS.map((f) => {

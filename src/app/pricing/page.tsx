@@ -9,7 +9,7 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiDutch Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates for the NT2 Staatsexamen and the Inburgering exam.",
+    "AlmiDutch Pro — try free for 48 hours, no card. Then $15/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates for the NT2 Staatsexamen and the Inburgering exam.",
 };
 
 const N = siteCounts();
@@ -40,7 +40,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">
             {/* RR-495: a signed-in learner's 48 hours started at sign-up, so the offer is not theirs to take */}
-            {user ? "$12/month unlocks Writing, Speaking, ONA and the timed mocks." : "Try free for 48 hours, no card. Then $12/month."}
+            {user ? "$15/month unlocks Writing, Speaking, ONA and the timed mocks." : "Try free for 48 hours, no card. Then $15/month."}
           </h1>
           <p className="mt-3 text-base text-almi-text-muted">
             One subscription. Honest AI feedback and full-length practice. Cancel anytime.
@@ -62,7 +62,7 @@ export default async function PricingPage({
         <div className="mx-auto mt-10 grid max-w-md gap-6">
           <PlanCard
             name="Pro"
-            price="$12"
+            price="$15"
             period="/month"
             blurb="One subscription. Cancel anytime."
             features={FEATURES}
@@ -74,7 +74,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          {user ? "" : "No card for the free 48 hours. "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
           Reading, Listening and KNM stay free.
         </p>
       </main>

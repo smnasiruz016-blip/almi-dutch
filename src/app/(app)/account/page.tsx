@@ -104,7 +104,7 @@ export default async function AccountPage({
               className="inline-flex min-h-[40px] items-center justify-center bg-almi-coral px-4 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep"
               style={{ borderRadius: 6 }}
             >
-              Unlock for $12/month
+              Unlock for $15/month
             </Link>
           )}
         </div>
@@ -113,7 +113,7 @@ export default async function AccountPage({
             <p className="mt-3 text-sm text-almi-text-muted">
               Reading, Listening and KNM practice is free. Your free 48 hours (no card) open Writing, Speaking and ONA (2013 law), with one
               AI-scored Writing and one AI-scored Speaking; the timed mocks and everything after the 48 hours unlock for
-              $12/month, cancel anytime.
+              $15/month, cancel anytime.
             </p>
             <div className="mt-3">
               <FreeTimeBanner user={user} />

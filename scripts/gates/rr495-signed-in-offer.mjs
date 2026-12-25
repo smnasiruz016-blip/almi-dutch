@@ -33,7 +33,7 @@ const run = (files) => {
   }
   ok(/f\.q === COST_Q \? <BySignIn signedOut=\{f\.a\} signedIn=\{COST_SIGNED_IN\} \/>/.test(files["src/app/page.tsx"]), "home: the cost answer is shown by sign-in state");
   const pricing = files["src/app/pricing/page.tsx"];
-  ok(/\{user \? "\$12\/month unlocks[^"]*" : "Try free for 48 hours, no card\. Then \$12\/month\."\}/.test(pricing), "pricing: the headline depends on the signed-in user");
+  ok(/\{user \? "\$15\/month unlocks[^"]*" : "Try free for 48 hours, no card\. Then \$15\/month\."\}/.test(pricing), "pricing: the headline depends on the signed-in user");
   ok(/\{user \? "" : "No card for the free 48 hours\. "\}/.test(pricing), "pricing: the footnote's free-48-hours words only for a signed-out visitor");
   ok(/\{!isLoggedIn \? \(/.test(pricing), "pricing: the plan card's sign-up button only for a signed-out visitor");
 };
@@ -43,12 +43,12 @@ if (process.argv.includes("--red")) {
   const plant = [
     ["src/app/page.tsx", (s) => s.replace("100% original material.{\" \"}", "100% original material.")],
     ["src/app/page.tsx", (s) => s.replace(/<BySignIn\s+signedOut=\{<Link href="\/signup" className=\{HERO_BTN\}>/, "<div>{<Link href=\"/signup\" className={HERO_BTN}>")],
-    ["src/app/page.tsx", (s) => s.replace('<BySignIn signedOut="Try free for 48 hours, no card. Then $12/month." signedIn={PRICE_SIGNED_IN} />', "Try free for 48 hours, no card. Then $12/month.")],
+    ["src/app/page.tsx", (s) => s.replace('<BySignIn signedOut="Try free for 48 hours, no card. Then $15/month." signedIn={PRICE_SIGNED_IN} />', "Try free for 48 hours, no card. Then $15/month.")],
     ["src/app/page.tsx", (s) => s.replace("{f.q === COST_Q ? <BySignIn signedOut={f.a} signedIn={COST_SIGNED_IN} /> : f.a}", "{f.a}")],
     ["src/components/seo/FunnelPage.tsx", (s) => s.replace(/<BySignIn\s+signedOut=\{/, "<div data-x={")],
     ["src/app/requirements/netherlands/b1-inburgering-timeline/page.tsx", (s) => s.replace(/<BySignIn\s+signedOut=\{/, "<div data-x={")],
     ["src/app/pricing/page.tsx", (s) => s.replace('{user ? "" : "No card for the free 48 hours. "}', "No card for the free 48 hours. ")],
-    ["src/app/pricing/page.tsx", (s) => s.replace('{user ? "$12/month unlocks', '{false ? "$12/month unlocks')],
+    ["src/app/pricing/page.tsx", (s) => s.replace('{user ? "$15/month unlocks', '{false ? "$15/month unlocks')],
   ];
   run(files);
   if (fails.length) { console.log("\nthe clean files are RED, so a planted fault proves nothing"); process.exit(1); }
