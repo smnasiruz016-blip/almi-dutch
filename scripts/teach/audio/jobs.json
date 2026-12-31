@@ -1,0 +1,10034 @@
+{
+ "packVersion": "2026-12-29.1",
+ "jobs": [
+  {
+   "id": "n0001",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0002",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0003",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0004",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0005",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0006",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0007",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0008",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0009",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0010",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0011",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0012",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0013",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0014",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0015",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0016",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0017",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0018",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0019",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0020",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0021",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0022",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0023",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0024",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0025",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0026",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0027",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "IJ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0028",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hallo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0029",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "goedemorgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0030",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "goedemiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0031",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "goedenavond",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0032",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tot ziens",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0033",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dank je wel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0034",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dank u wel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0035",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "alsjeblieft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0036",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "alstublieft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0037",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "sorry",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0038",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0039",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "nee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0040",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "luisteren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0041",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "nul",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0042",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "één",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0043",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "twee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0044",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "drie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0045",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0046",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vijf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0047",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0048",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zeven",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0049",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "acht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0050",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "negen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0051",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0052",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana: S, A, N, A."
+    }
+   ]
+  },
+  {
+   "id": "n0053",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja. Naam. Man."
+    }
+   ]
+  },
+  {
+   "id": "n0054",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zes, zeven. Nul, uur."
+    }
+   ]
+  },
+  {
+   "id": "n0055",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Goedenavond!"
+    }
+   ]
+  },
+  {
+   "id": "n0056",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Acht, negen, tien."
+    }
+   ]
+  },
+  {
+   "id": "n0057",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vijf. Klein. Huis. Neus."
+    }
+   ]
+  },
+  {
+   "id": "n0058",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0059",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen."
+    }
+   ]
+  },
+  {
+   "id": "n0060",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana Javed?",
+     "pitch": "-12Hz",
+     "rate": "-20%",
+     "say": "Sana Djaveed?"
+    }
+   ]
+  },
+  {
+   "id": "n0061",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja."
+    }
+   ]
+  },
+  {
+   "id": "n0062",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Luister: twee, drie, vier.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0063",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Twee, drie, vier."
+    }
+   ]
+  },
+  {
+   "id": "n0064",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja! Alsjeblieft.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0065",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank u wel."
+    }
+   ]
+  },
+  {
+   "id": "n0066",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0067",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen. Sana Javed.",
+     "say": "Goedemorgen. Sana Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0068",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Sorry?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0069",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "S, A, N, A. J, A, V, E, D."
+    }
+   ]
+  },
+  {
+   "id": "n0070",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dank u wel.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0071",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Tot ziens!"
+    }
+   ]
+  },
+  {
+   "id": "n0072",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Tot ziens!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0073",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "B, C, D, P."
+    }
+   ]
+  },
+  {
+   "id": "n0074",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "E, I, IJ.",
+     "rate": "-35%",
+     "say": "E. I. IJ."
+    }
+   ]
+  },
+  {
+   "id": "n0075",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "G, H, J, K."
+    }
+   ]
+  },
+  {
+   "id": "n0076",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "W, X, Y, Z.",
+     "rate": "-10%",
+     "say": "W! X! Y! Z!"
+    }
+   ]
+  },
+  {
+   "id": "n0077",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "L, M, O, Q, R, U.",
+     "rate": "-15%",
+     "say": "L! M! O! Q! R! U!"
+    }
+   ]
+  },
+  {
+   "id": "n0078",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "S, A, N, A."
+    }
+   ]
+  },
+  {
+   "id": "n0079",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Luister: nul, één, tien."
+    }
+   ]
+  },
+  {
+   "id": "n0080",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Acht? Nee, negen."
+    }
+   ]
+  },
+  {
+   "id": "n0081",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen!"
+    }
+   ]
+  },
+  {
+   "id": "n0082",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "S, A, N, A."
+    }
+   ]
+  },
+  {
+   "id": "n0083",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Alsjeblieft. — Dank je wel."
+    }
+   ]
+  },
+  {
+   "id": "n0084",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sorry! Tot ziens!"
+    }
+   ]
+  },
+  {
+   "id": "n0085",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Luister: A, B, C.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0086",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0087",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "jij",
+     "rate": "-10%",
+     "say": "jij!"
+    }
+   ]
+  },
+  {
+   "id": "n0088",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "u",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0089",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "hij",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "n0090",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zij",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0091",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "wij",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0092",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jullie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0093",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zijn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0094",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "heten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0095",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "komen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0096",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "spreken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0097",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "uit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0098",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "waar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0099",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0100",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hoe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0101",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0102",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ook",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0103",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "goed",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0104",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "naam",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0105",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "taal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0106",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0107",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Nederlands",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0108",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Engels",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0109",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Urdu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0110",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Arabisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0111",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Pakistaans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0112",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Marokkaans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0113",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "meneer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0114",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "mevrouw",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0115",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben Sana. Hij is Kamran."
+    }
+   ]
+  },
+  {
+   "id": "n0116",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij zijn uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n0117",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Jullie zijn uit Marokko."
+    }
+   ]
+  },
+  {
+   "id": "n0118",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe heet u? — Ik heet Kamran Javed.",
+     "say": "Hoe heet u? — Ik heet Kamran Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0119",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Waar kom je vandaan? — Ik kom uit Marokko."
+    }
+   ]
+  },
+  {
+   "id": "n0120",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Meneer, komt u uit Nederland?"
+    }
+   ]
+  },
+  {
+   "id": "n0121",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mevrouw, spreekt u Engels? — Ja. Zeg maar jij."
+    }
+   ]
+  },
+  {
+   "id": "n0122",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Spreek jij Nederlands? — Een beetje."
+    }
+   ]
+  },
+  {
+   "id": "n0123",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Spreekt u Urdu, meneer?"
+    }
+   ]
+  },
+  {
+   "id": "n0124",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kom je uit Tanger?"
+    }
+   ]
+  },
+  {
+   "id": "n0125",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza spreekt Arabisch en Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n0126",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana is Pakistaans. Hamza is Marokkaans."
+    }
+   ]
+  },
+  {
+   "id": "n0127",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Ik ben Marieke de Vries.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0128",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen. Ik ben Sana. Ik kom uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n0129",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En hoe heet jij?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0130",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik heet Hamza.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0131",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Waar kom je vandaan, Hamza?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0132",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik kom uit Marokko, uit Tanger. Ik spreek Arabisch.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0133",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Spreek jij ook Engels?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0134",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Een beetje.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0135",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Mevrouw de Vries, spreekt u Urdu?"
+    }
+   ]
+  },
+  {
+   "id": "n0136",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Nee! Zeg maar jij.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0137",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Spreek jij Urdu?"
+    }
+   ]
+  },
+  {
+   "id": "n0138",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Nee, ik spreek Nederlands en Engels.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0139",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag. Hoe heet u?"
+    }
+   ]
+  },
+  {
+   "id": "n0140",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik heet Kamran Javed.",
+     "say": "Ik heet Kamran Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0141",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sorry?"
+    }
+   ]
+  },
+  {
+   "id": "n0142",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Kamran Javed. K, A, M, R, A, N.",
+     "say": "Kamran Djaveed. K, A, M, R, A, N."
+    }
+   ]
+  },
+  {
+   "id": "n0143",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dank u wel. Komt u uit Pakistan?"
+    }
+   ]
+  },
+  {
+   "id": "n0144",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, ik kom uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n0145",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Spreekt u Nederlands, meneer Javed?",
+     "say": "Spreekt u Nederlands, meneer Djaveed?"
+    }
+   ]
+  },
+  {
+   "id": "n0146",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, ik spreek Nederlands, Engels en Urdu."
+    }
+   ]
+  },
+  {
+   "id": "n0147",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goed. Dank u wel."
+    }
+   ]
+  },
+  {
+   "id": "n0148",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Tot ziens!"
+    }
+   ]
+  },
+  {
+   "id": "n0149",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben Sana. Ik kom uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n0150",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hij spreekt Arabisch en Engels."
+    }
+   ]
+  },
+  {
+   "id": "n0151",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Spreekt u Nederlands, mevrouw?"
+    }
+   ]
+  },
+  {
+   "id": "n0152",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik heet Hamza. Ik kom uit Marokko, uit Tanger.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "n0153",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran spreekt goed Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n0154",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben Sana."
+    }
+   ]
+  },
+  {
+   "id": "n0155",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kom uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n0156",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik spreek Urdu en Engels."
+    }
+   ]
+  },
+  {
+   "id": "n0157",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe heet u? Waar komt u vandaan?"
+    }
+   ]
+  },
+  {
+   "id": "n0158",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Ik ben Marieke. Hoe heet jij?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0159",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hebben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0160",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "familie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0161",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vader",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0162",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "moeder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0163",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "broer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0164",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0165",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zoon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0166",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dochter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0167",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kind",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0168",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "man",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0169",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vrouw",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0170",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ouders",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0171",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "oud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0172",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0173",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0174",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "het",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0175",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "een",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0176",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "mijn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0177",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jouw",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0178",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "haar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0179",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "niet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0180",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "geen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0181",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "elf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0182",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "twaalf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0183",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dertien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0184",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "veertien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0185",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vijftien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0186",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zestien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0187",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zeventien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0188",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "achttien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0189",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "negentien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0190",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "twintig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0191",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Heb jij kinderen? — Nee, nog niet."
+    }
+   ]
+  },
+  {
+   "id": "n0192",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza heeft een zoon. Adam is vijf."
+    }
+   ]
+  },
+  {
+   "id": "n0193",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe oud ben je? — Ik ben twintig."
+    }
+   ]
+  },
+  {
+   "id": "n0194",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De vader, de moeder en het kind."
+    }
+   ]
+  },
+  {
+   "id": "n0195",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De kinderen zijn elf en twaalf."
+    }
+   ]
+  },
+  {
+   "id": "n0196",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb twee broers en twee zussen."
+    }
+   ]
+  },
+  {
+   "id": "n0197",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mevrouw Smit heeft drie kinderen."
+    }
+   ]
+  },
+  {
+   "id": "n0198",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn man heet Kamran."
+    }
+   ]
+  },
+  {
+   "id": "n0199",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza heeft een zoon. Zijn zoon heet Adam."
+    }
+   ]
+  },
+  {
+   "id": "n0200",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Salma is de moeder. Haar zoon is vijf."
+    }
+   ]
+  },
+  {
+   "id": "n0201",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Nee, ik heb geen broer."
+    }
+   ]
+  },
+  {
+   "id": "n0202",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn moeder is niet oud."
+    }
+   ]
+  },
+  {
+   "id": "n0203",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Sana, wie is dat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0204",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dat is mijn moeder. En dat is mijn vader."
+    }
+   ]
+  },
+  {
+   "id": "n0205",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En wie is dat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0206",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Mijn broer. Hij is twintig."
+    }
+   ]
+  },
+  {
+   "id": "n0207",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En dat? Is dat jouw zus?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0208",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, dat is mijn zus. Zij is zestien."
+    }
+   ]
+  },
+  {
+   "id": "n0209",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Komen jouw ouders uit Faisalabad?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0210",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, mijn ouders komen uit Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "n0211",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Mijn familie komt uit Tanger.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0212",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En jouw ouders?"
+    }
+   ]
+  },
+  {
+   "id": "n0213",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Mijn ouders komen ook uit Tanger.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0214",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Heb jij kinderen, Sana?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0215",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Nee, nog niet. En jij?"
+    }
+   ]
+  },
+  {
+   "id": "n0216",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik heb een zoon, Adam. Hij is vijf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0217",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Heeft Adam een zus?"
+    }
+   ]
+  },
+  {
+   "id": "n0218",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Nee, hij heeft geen broer en geen zus.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0219",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hoe heet jouw vrouw?"
+    }
+   ]
+  },
+  {
+   "id": "n0220",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Mijn vrouw heet Salma.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0221",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Spreekt Salma ook Nederlands?"
+    }
+   ]
+  },
+  {
+   "id": "n0222",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, zij spreekt goed Nederlands.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0223",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En Adam?"
+    }
+   ]
+  },
+  {
+   "id": "n0224",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Adam spreekt Nederlands en Arabisch!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0225",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Elf, twaalf, dertien."
+    }
+   ]
+  },
+  {
+   "id": "n0226",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Veertien, vijftien, zestien."
+    }
+   ]
+  },
+  {
+   "id": "n0227",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zeventien, achttien, negentien, twintig."
+    }
+   ]
+  },
+  {
+   "id": "n0228",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Mijn familie komt uit Faisalabad. Mijn zus is zestien en mijn broer is twintig."
+    }
+   ]
+  },
+  {
+   "id": "n0229",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik heb een zoon. Hij heet Adam en hij is vijf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0230",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dat is mijn moeder. En dat is mijn vader."
+    }
+   ]
+  },
+  {
+   "id": "n0231",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb een broer en een zus."
+    }
+   ]
+  },
+  {
+   "id": "n0232",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb geen kinderen."
+    }
+   ]
+  },
+  {
+   "id": "n0233",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe oud ben je?"
+    }
+   ]
+  },
+  {
+   "id": "n0234",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hallo! Heb jij broers en zussen?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0235",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "werken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0236",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "studeren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0237",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wonen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0238",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "doen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0239",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "in",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0240",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "op",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0241",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bij",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0242",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "werk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0243",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "leraar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0244",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "student",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0245",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "elektricien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0246",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kok",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0247",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "verpleegkundige",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0248",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ziekenhuis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0249",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bedrijf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0250",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "telefoon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0251",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0252",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "straat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0253",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dertig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0254",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "veertig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0255",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vijftig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0256",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zestig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0257",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zeventig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0258",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tachtig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0259",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "negentig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0260",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "honderd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0261",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran werkt bij een bedrijf."
+    }
+   ]
+  },
+  {
+   "id": "n0262",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik woon in Den Haag. Woon jij ook in Den Haag?"
+    }
+   ]
+  },
+  {
+   "id": "n0263",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat doe jij? — Ik ben kok."
+    }
+   ]
+  },
+  {
+   "id": "n0264",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza is kok. Salma is verpleegkundige."
+    }
+   ]
+  },
+  {
+   "id": "n0265",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Marieke is lerares."
+    }
+   ]
+  },
+  {
+   "id": "n0266",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik woon in Den Haag."
+    }
+   ]
+  },
+  {
+   "id": "n0267",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Adam is op school. Salma werkt in een ziekenhuis."
+    }
+   ]
+  },
+  {
+   "id": "n0268",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana is zesentwintig."
+    }
+   ]
+  },
+  {
+   "id": "n0269",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran is tweeëndertig."
+    }
+   ]
+  },
+  {
+   "id": "n0270",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Eenentwintig, tweeëntwintig, drieëntwintig."
+    }
+   ]
+  },
+  {
+   "id": "n1042",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hamza, wat doe jij?"
+    }
+   ]
+  },
+  {
+   "id": "n1043",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik ben kok, in een restaurant. En jij?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1044",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik werk niet. Ik leer Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n1045",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En Kamran? Wat doet hij?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1046",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hij is elektricien. Hij werkt bij een bedrijf in Den Haag."
+    }
+   ]
+  },
+  {
+   "id": "n1047",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Salma werkt ook. Zij werkt in een ziekenhuis.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1048",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Is Salma verpleegkundige?"
+    }
+   ]
+  },
+  {
+   "id": "n1049",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, zij is verpleegkundige.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0282",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen, mevrouw Javed. Werkt u?",
+     "pitch": "-12Hz",
+     "rate": "-6%",
+     "say": "Goedemorgen, mevrouw Djaveed. Werkt u?"
+    }
+   ]
+  },
+  {
+   "id": "n0283",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Nee, ik werk niet. Ik leer Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n0284",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Studeert u ook?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0285",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Nee. Ik leer hier Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n0286",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Waar woont u?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0287",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik woon in Den Haag, in het Regentessekwartier."
+    }
+   ]
+  },
+  {
+   "id": "n0288",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Heeft u een telefoon?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0289",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja."
+    }
+   ]
+  },
+  {
+   "id": "n0290",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En het nummer?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0291",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0292",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dank u wel, mevrouw Javed.",
+     "pitch": "-12Hz",
+     "rate": "-6%",
+     "say": "Dank u wel, mevrouw Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0293",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik ben elektricien. Ik werk bij een bedrijf."
+    }
+   ]
+  },
+  {
+   "id": "n0294",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik ben kok. Ik werk in een restaurant.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0295",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dertig, veertig, vijftig."
+    }
+   ]
+  },
+  {
+   "id": "n0296",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zestig, zeventig, tachtig, negentig."
+    }
+   ]
+  },
+  {
+   "id": "n0297",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vijfenveertig, honderd."
+    }
+   ]
+  },
+  {
+   "id": "n0298",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben elektricien. Ik werk bij een bedrijf."
+    }
+   ]
+  },
+  {
+   "id": "n0299",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik woon in Den Haag."
+    }
+   ]
+  },
+  {
+   "id": "n0300",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik werk niet. Ik leer Nederlands."
+    }
+   ]
+  },
+  {
+   "id": "n0301",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat doe jij? Waar woon je?"
+    }
+   ]
+  },
+  {
+   "id": "n0302",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen! Werkt u?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0303",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "laat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0304",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "uur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0305",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "half",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0306",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kwart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0307",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "over",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0308",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "voor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0309",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ochtend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0310",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "middag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0311",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "avond",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0312",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "nacht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0313",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vandaag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0314",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "nu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0315",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "opstaan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0316",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "eten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0317",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "beginnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0318",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "slapen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0319",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "gaan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0320",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "om",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0321",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0322",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "altijd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0323",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "vroeg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0324",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ontbijt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0325",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "les",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0326",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "naar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0327",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe laat is het? — Het is half negen."
+    }
+   ]
+  },
+  {
+   "id": "n0328",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het is kwart over acht."
+    }
+   ]
+  },
+  {
+   "id": "n0329",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De les begint om negen uur."
+    }
+   ]
+  },
+  {
+   "id": "n0330",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Om zeven uur sta ik op."
+    }
+   ]
+  },
+  {
+   "id": "n0331",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vandaag werk ik niet."
+    }
+   ]
+  },
+  {
+   "id": "n0332",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Om half acht begint Kamran."
+    }
+   ]
+  },
+  {
+   "id": "n0333",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana staat om zeven uur op."
+    }
+   ]
+  },
+  {
+   "id": "n0334",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe laat sta jij op?"
+    }
+   ]
+  },
+  {
+   "id": "n0335",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Om negen uur gaat Sana naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0336",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ga jij ook naar huis?"
+    }
+   ]
+  },
+  {
+   "id": "n0337",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen, Sana! Het is zes uur."
+    }
+   ]
+  },
+  {
+   "id": "n0338",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen. Vandaag sta ik om zeven uur op."
+    }
+   ]
+  },
+  {
+   "id": "n0339",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik sta altijd om zes uur op. Om half acht begin ik."
+    }
+   ]
+  },
+  {
+   "id": "n0340",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En mijn les begint om negen uur."
+    }
+   ]
+  },
+  {
+   "id": "n0341",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik eet nu. En jij?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "n0342",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik eet om acht uur. Dan ga ik naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0343",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Om vier uur ga ik naar huis."
+    }
+   ]
+  },
+  {
+   "id": "n0344",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. En nu slaap ik!"
+    }
+   ]
+  },
+  {
+   "id": "n0345",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza, hoe laat is het?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0346",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Het is half twaalf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0347",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja. Om twaalf uur gaan we naar huis.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0348",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik niet. Om drie uur begin ik.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0349",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe laat sta jij op, Hamza?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0350",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik sta om acht uur op.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0351",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En het ontbijt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0352",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Om half negen. Dan ga ik naar de les.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0353",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En 's avonds?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0354",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik werk 's avonds. Om twaalf uur 's nachts slaap ik.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0355",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het is half negen."
+    }
+   ]
+  },
+  {
+   "id": "n0356",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het is kwart over acht."
+    }
+   ]
+  },
+  {
+   "id": "n0357",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het is kwart voor zeven."
+    }
+   ]
+  },
+  {
+   "id": "n0358",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Om negen uur begint de les."
+    }
+   ]
+  },
+  {
+   "id": "n0359",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik werk in de middag en in de avond. Om drie uur begin ik.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0360",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran staat altijd vroeg op."
+    }
+   ]
+  },
+  {
+   "id": "n0361",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe laat is het? — Het is half negen."
+    }
+   ]
+  },
+  {
+   "id": "n0362",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik sta om zeven uur op."
+    }
+   ]
+  },
+  {
+   "id": "n0363",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Om negen uur ga ik naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0364",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vandaag werk ik niet."
+    }
+   ]
+  },
+  {
+   "id": "n0365",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Hoe laat is het?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0366",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "maandag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0367",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dinsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0368",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "woensdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0369",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "donderdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0370",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vrijdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0371",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zaterdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0372",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zondag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0373",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "januari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0374",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "februari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0375",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "maart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0376",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "april",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0377",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "mei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0378",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0379",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0380",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "augustus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0381",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "september",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0382",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0383",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "november",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0384",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "december",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0385",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "week",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0386",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jaar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0387",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "verjaardag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0388",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jarig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0389",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wanneer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0390",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "weer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0391",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "koud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0392",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "warm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0393",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "regenen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0394",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "winter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0395",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zomer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0396",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana is op negentien maart jarig."
+    }
+   ]
+  },
+  {
+   "id": "n0397",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wanneer ben jij jarig?"
+    }
+   ]
+  },
+  {
+   "id": "n0398",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Op zondag werkt Kamran niet."
+    }
+   ]
+  },
+  {
+   "id": "n0399",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran werkt maandag tot en met vrijdag."
+    }
+   ]
+  },
+  {
+   "id": "n0400",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Elke maandag en woensdag gaat Sana naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0401",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het regent. Het is koud."
+    }
+   ]
+  },
+  {
+   "id": "n0402",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe is het weer? — In de zomer is het warm."
+    }
+   ]
+  },
+  {
+   "id": "n0403",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana, wanneer ben jij jarig?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0404",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Op negentien maart."
+    }
+   ]
+  },
+  {
+   "id": "n0405",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe oud ben je dan?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0406",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dan ben ik zevenentwintig."
+    }
+   ]
+  },
+  {
+   "id": "n0407",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En hoe is het weer in maart in Faisalabad?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0408",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "In maart is het warm in Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "n0409",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En in de zomer?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0410",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "In de zomer is het warm, en in de winter is het 's nachts koud."
+    }
+   ]
+  },
+  {
+   "id": "n0411",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "In Nederland regent het in de winter.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0412",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En in de zomer?"
+    }
+   ]
+  },
+  {
+   "id": "n0413",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "In de zomer ook!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n1050",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Kamran, hoe is het weer op zondag?"
+    }
+   ]
+  },
+  {
+   "id": "n1051",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Op zondag regent het."
+    }
+   ]
+  },
+  {
+   "id": "n1052",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En op zaterdag?"
+    }
+   ]
+  },
+  {
+   "id": "n1053",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Op zaterdag is het warm. Op zaterdag werk ik niet."
+    }
+   ]
+  },
+  {
+   "id": "n1054",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Werkt Hamza op zaterdag?"
+    }
+   ]
+  },
+  {
+   "id": "n1055",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, Hamza werkt op zaterdag en op zondag."
+    }
+   ]
+  },
+  {
+   "id": "n1056",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En op maandag?"
+    }
+   ]
+  },
+  {
+   "id": "n1057",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Op maandag werkt hij niet. Dan is hij in de les."
+    }
+   ]
+  },
+  {
+   "id": "n0423",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Maandag, dinsdag, woensdag."
+    }
+   ]
+  },
+  {
+   "id": "n0424",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Donderdag, vrijdag, zaterdag, zondag."
+    }
+   ]
+  },
+  {
+   "id": "n0425",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Januari, februari, maart, april."
+    }
+   ]
+  },
+  {
+   "id": "n0426",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mei, juni, juli, augustus.",
+     "rate": "-25%"
+    }
+   ]
+  },
+  {
+   "id": "n0427",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "September, oktober, november, december."
+    }
+   ]
+  },
+  {
+   "id": "n0428",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben op negentien maart jarig."
+    }
+   ]
+  },
+  {
+   "id": "n0429",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben op negentien maart jarig."
+    }
+   ]
+  },
+  {
+   "id": "n0430",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wanneer ben jij jarig?"
+    }
+   ]
+  },
+  {
+   "id": "n0431",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het regent. Het is koud."
+    }
+   ]
+  },
+  {
+   "id": "n0432",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Op maandag en woensdag ga ik naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0433",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Wanneer ben jij jarig?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0434",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "stad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0435",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "plein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0436",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "station",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0437",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "apotheek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0438",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0439",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "supermarkt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0440",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "markt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0441",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "park",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0442",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "moskee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0443",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "er",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0444",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0445",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "daar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0446",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dichtbij",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0447",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ver",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0448",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "links",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0449",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "rechts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0450",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "rechtdoor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0451",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "naast",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0452",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tegenover",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0453",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hoek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0454",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "afslaan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0455",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er is een apotheek in de straat."
+    }
+   ]
+  },
+  {
+   "id": "n0456",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er zijn twee supermarkten."
+    }
+   ]
+  },
+  {
+   "id": "n0457",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Is er een bank dichtbij?"
+    }
+   ]
+  },
+  {
+   "id": "n0458",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De apotheek is naast de bank."
+    }
+   ]
+  },
+  {
+   "id": "n0459",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het park is tegenover het station."
+    }
+   ]
+  },
+  {
+   "id": "n0460",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De markt is niet ver. Hij is daar, op het plein."
+    }
+   ]
+  },
+  {
+   "id": "n0786",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoe kom ik naar de markt?"
+    }
+   ]
+  },
+  {
+   "id": "n0461",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ga rechtdoor en sla bij de bank linksaf."
+    }
+   ]
+  },
+  {
+   "id": "n0462",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kom hier!"
+    }
+   ]
+  },
+  {
+   "id": "n0463",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sla op de hoek rechtsaf."
+    }
+   ]
+  },
+  {
+   "id": "n0464",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemiddag, meneer. Sorry, waar is de apotheek?"
+    }
+   ]
+  },
+  {
+   "id": "n0465",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "De apotheek is niet ver. Ga hier rechtdoor.",
+     "pitch": "-12Hz",
+     "rate": "-10%",
+     "say": "De apotheek is niet ver! Ga hier rechtdoor."
+    }
+   ]
+  },
+  {
+   "id": "n0466",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Rechtdoor. En dan?"
+    }
+   ]
+  },
+  {
+   "id": "n0467",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dan slaat u bij de bank linksaf.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0468",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Bij de bank linksaf. Is de apotheek daar?"
+    }
+   ]
+  },
+  {
+   "id": "n0469",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja. De apotheek is naast de supermarkt, tegenover het park.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0470",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Naast de supermarkt. Dank u wel!"
+    }
+   ]
+  },
+  {
+   "id": "n0471",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Tot ziens!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n1058",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hamza, hier woon ik."
+    }
+   ]
+  },
+  {
+   "id": "n1059",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Is er een supermarkt dichtbij?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1060",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, er zijn twee supermarkten: hier op de hoek en daar, naast de bank."
+    }
+   ]
+  },
+  {
+   "id": "n1061",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En is er een markt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1062",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, de markt is op het plein. Het plein is niet ver."
+    }
+   ]
+  },
+  {
+   "id": "n1063",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Is er ook een moskee?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1064",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja. Er is een moskee dichtbij, en een park."
+    }
+   ]
+  },
+  {
+   "id": "n1065",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En het station? Is het station ver?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1066",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Nee. Ga hier links en dan rechtdoor."
+    }
+   ]
+  },
+  {
+   "id": "n1067",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goed. Dank je wel, Sana!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0482",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ga rechtdoor."
+    }
+   ]
+  },
+  {
+   "id": "n0483",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sla hier linksaf."
+    }
+   ]
+  },
+  {
+   "id": "n0484",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er zijn twee supermarkten in de straat."
+    }
+   ]
+  },
+  {
+   "id": "n0485",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De apotheek is tegenover de bank."
+    }
+   ]
+  },
+  {
+   "id": "n0486",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sorry, waar is de apotheek?"
+    }
+   ]
+  },
+  {
+   "id": "n0487",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er is een supermarkt dichtbij."
+    }
+   ]
+  },
+  {
+   "id": "n0488",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ga rechtdoor en sla bij de bank linksaf."
+    }
+   ]
+  },
+  {
+   "id": "n0489",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het station is niet ver."
+    }
+   ]
+  },
+  {
+   "id": "n0490",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hallo! Wat is er in jouw straat?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0491",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "tram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0492",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0493",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "trein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0494",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "fiets",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0495",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "fietsen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0496",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "auto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0497",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "lopen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0498",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kaartje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0499",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ov-chipkaart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0500",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "halte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0501",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "spoor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0502",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vertrekken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0503",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "aankomen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0504",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "instappen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0505",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "uitstappen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0506",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "inchecken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0507",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "uitchecken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0508",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "minuut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0509",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "welk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0510",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "met",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0511",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ga met de tram naar het station."
+    }
+   ]
+  },
+  {
+   "id": "n0512",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza gaat met de fiets naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0513",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana loopt naar de halte."
+    }
+   ]
+  },
+  {
+   "id": "n0514",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik check in met mijn ov-chipkaart."
+    }
+   ]
+  },
+  {
+   "id": "n0515",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana stapt in Scheveningen uit."
+    }
+   ]
+  },
+  {
+   "id": "n0516",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De trein komt om tien uur aan."
+    }
+   ]
+  },
+  {
+   "id": "n0517",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Welke tram gaat naar het station?"
+    }
+   ]
+  },
+  {
+   "id": "n0518",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Van welk spoor vertrekt de trein?"
+    }
+   ]
+  },
+  {
+   "id": "n0519",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen, meneer. Welke tram gaat naar Scheveningen?"
+    }
+   ]
+  },
+  {
+   "id": "n0520",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik ga ook naar Scheveningen. Ik stap hier in.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0521",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hier, bij de halte?"
+    }
+   ]
+  },
+  {
+   "id": "n0522",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja. Hebt u een ov-chipkaart?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0523",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, ik heb een ov-chipkaart."
+    }
+   ]
+  },
+  {
+   "id": "n0524",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goed. Check in in de tram, en check uit in Scheveningen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0525",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Is Scheveningen ver?"
+    }
+   ]
+  },
+  {
+   "id": "n0526",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Nee, twintig minuten met de tram.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0527",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank u wel, meneer!"
+    }
+   ]
+  },
+  {
+   "id": "n0528",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Daar is de tram!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0529",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag, meneer."
+    }
+   ]
+  },
+  {
+   "id": "n0530",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemiddag. Twee kaartjes naar Delft, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0531",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Twee kaartjes naar Delft, voor vandaag?"
+    }
+   ]
+  },
+  {
+   "id": "n0532",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, voor vandaag. Voor mij en mijn vrouw."
+    }
+   ]
+  },
+  {
+   "id": "n0533",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Alstublieft, twee kaartjes."
+    }
+   ]
+  },
+  {
+   "id": "n0534",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dank u wel. Van welk spoor vertrekt de trein?"
+    }
+   ]
+  },
+  {
+   "id": "n0535",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De trein naar Delft vertrekt van spoor vijf."
+    }
+   ]
+  },
+  {
+   "id": "n0536",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Spoor vijf. Dank u wel!"
+    }
+   ]
+  },
+  {
+   "id": "n0537",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Tot ziens!"
+    }
+   ]
+  },
+  {
+   "id": "n0538",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De trein naar Delft vertrekt van spoor vijf."
+    }
+   ]
+  },
+  {
+   "id": "n0539",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ga met de fiets naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0540",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Stap hier uit."
+    }
+   ]
+  },
+  {
+   "id": "n0541",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De bus komt om half tien aan."
+    }
+   ]
+  },
+  {
+   "id": "n0542",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Twee kaartjes naar Delft, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0543",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Welke tram gaat naar het station?"
+    }
+   ]
+  },
+  {
+   "id": "n0544",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik check in met mijn ov-chipkaart."
+    }
+   ]
+  },
+  {
+   "id": "n0545",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ga met de fiets naar de les."
+    }
+   ]
+  },
+  {
+   "id": "n0546",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag! Een kaartje naar Delft?"
+    }
+   ]
+  },
+  {
+   "id": "n0547",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "willen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0548",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kopen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0549",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kosten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0550",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hoeveel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0551",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "graag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0552",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "brood",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0553",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "rijst",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0554",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vlees",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0555",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kip",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0556",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0557",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "groente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0558",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "fruit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0559",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tomaat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0560",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ui",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0561",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "melk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0562",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "water",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0563",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0564",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0565",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0566",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "euro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0567",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "geld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0568",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "beetje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0569",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "boodschappen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0570",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een kilo tomaten."
+    }
+   ]
+  },
+  {
+   "id": "n0571",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wil jij ook brood?"
+    }
+   ]
+  },
+  {
+   "id": "n0572",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Meneer, wilt u een kip?"
+    }
+   ]
+  },
+  {
+   "id": "n0573",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoeveel kost de kip? — De kip kost zes euro."
+    }
+   ]
+  },
+  {
+   "id": "n0574",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De tomaten kosten twee euro vijftig."
+    }
+   ]
+  },
+  {
+   "id": "n0575",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag zes eieren en een kilo uien."
+    }
+   ]
+  },
+  {
+   "id": "n0576",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Een beetje melk, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0577",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen, mevrouw!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0578",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen. Is de kip halal?"
+    }
+   ]
+  },
+  {
+   "id": "n0579",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, de kip is halal.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0580",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hoeveel kost de kip?"
+    }
+   ]
+  },
+  {
+   "id": "n0581",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "De kip kost zes euro.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0582",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. Ik wil graag een kip en een kilo tomaten."
+    }
+   ]
+  },
+  {
+   "id": "n0583",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Een kip en een kilo tomaten. Ook uien?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0584",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, een kilo uien, alstublieft. Hoeveel is het?"
+    }
+   ]
+  },
+  {
+   "id": "n0585",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Het is tien euro vijftig.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0586",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0587",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dank u wel, mevrouw. Tot ziens!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0588",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hamza, wat koop jij?"
+    }
+   ]
+  },
+  {
+   "id": "n0589",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik koop rijst en vis. Hoeveel kost de rijst?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0590",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Een kilo rijst kost twee euro."
+    }
+   ]
+  },
+  {
+   "id": "n0591",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goed. En wat koop jij?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0592",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik koop melk, eieren en groente. Hoeveel kosten de eieren?"
+    }
+   ]
+  },
+  {
+   "id": "n0593",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Zes eieren kosten twee euro vijftig.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0594",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "En de melk?"
+    }
+   ]
+  },
+  {
+   "id": "n0595",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "De melk kost twee euro.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0596",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. Wil jij ook fruit?"
+    }
+   ]
+  },
+  {
+   "id": "n0597",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, een beetje fruit voor Adam.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0598",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De tomaten kosten drie euro twintig."
+    }
+   ]
+  },
+  {
+   "id": "n0599",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een kilo uien."
+    }
+   ]
+  },
+  {
+   "id": "n0600",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Is het vlees halal?"
+    }
+   ]
+  },
+  {
+   "id": "n0601",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zes eieren, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0602",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een kilo tomaten."
+    }
+   ]
+  },
+  {
+   "id": "n0603",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hoeveel kost de kip?"
+    }
+   ]
+  },
+  {
+   "id": "n0604",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Is het vlees halal?"
+    }
+   ]
+  },
+  {
+   "id": "n0605",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zes eieren en een beetje melk, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0606",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen! Wat wilt u?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0607",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "koffie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0608",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "thee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0609",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "suiker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0610",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "sap",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0611",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "broodje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0612",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "soep",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0613",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "drinken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0614",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "mogen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0615",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kunnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0616",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "betalen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0617",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "pinnen",
+     "rate": "-20%",
+     "say": "pinnen?"
+    }
+   ]
+  },
+  {
+   "id": "n0618",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "rekening",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0619",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0620",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "varkensvlees",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0621",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "alcohol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0622",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zonder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0623",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "menu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0624",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "lekker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0625",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bestellen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0626",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "glas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0627",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil een thee bestellen."
+    }
+   ]
+  },
+  {
+   "id": "n0628",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kan ik hier pinnen?"
+    }
+   ]
+  },
+  {
+   "id": "n0629",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik hier betalen?"
+    }
+   ]
+  },
+  {
+   "id": "n0630",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik eet geen varkensvlees."
+    }
+   ]
+  },
+  {
+   "id": "n0631",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Een thee zonder suiker, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0632",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza drinkt geen alcohol."
+    }
+   ]
+  },
+  {
+   "id": "n0633",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Voor mij een koffie met melk, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0634",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik de rekening?"
+    }
+   ]
+  },
+  {
+   "id": "n0635",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat willen jullie drinken?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0636",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Voor mij een thee, zonder suiker."
+    }
+   ]
+  },
+  {
+   "id": "n0637",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Voor mij een koffie met melk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0638",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Willen jullie ook een broodje?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0639",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, graag. Een broodje kip.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0640",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik wil graag soep. Is de soep met kip?"
+    }
+   ]
+  },
+  {
+   "id": "n0641",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, de soep is met kip en groente.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0642",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Om drie uur begint mijn werk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0643",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het is nu kwart over twaalf, Hamza.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0644",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "De soep is lekker!"
+    }
+   ]
+  },
+  {
+   "id": "n0645",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedenavond. Wat wilt u drinken?"
+    }
+   ]
+  },
+  {
+   "id": "n0646",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Een glas water, alstublieft. Ik drink geen alcohol.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0647",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Een glas water. Hier is het menu."
+    }
+   ]
+  },
+  {
+   "id": "n0648",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Is er varkensvlees in de soep?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0649",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Nee, de soep is met kip."
+    }
+   ]
+  },
+  {
+   "id": "n0650",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goed. Dan wil ik graag de soep bestellen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0651",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De soep. Eet smakelijk!"
+    }
+   ]
+  },
+  {
+   "id": "n0652",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Dank u wel. De soep is lekker! Mag ik de rekening?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0653",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Alstublieft, de rekening."
+    }
+   ]
+  },
+  {
+   "id": "n0654",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Kan ik hier pinnen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0655",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, u kunt hier pinnen."
+    }
+   ]
+  },
+  {
+   "id": "n0656",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Een thee zonder suiker, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0657",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik de rekening?"
+    }
+   ]
+  },
+  {
+   "id": "n0658",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kan ik hier pinnen?"
+    }
+   ]
+  },
+  {
+   "id": "n0659",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik eet geen varkensvlees."
+    }
+   ]
+  },
+  {
+   "id": "n0660",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Voor mij een thee zonder suiker, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0661",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik eet geen varkensvlees."
+    }
+   ]
+  },
+  {
+   "id": "n0662",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik de rekening?"
+    }
+   ]
+  },
+  {
+   "id": "n0663",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kan ik hier pinnen?"
+    }
+   ]
+  },
+  {
+   "id": "n0664",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag! Wat wilt u drinken?"
+    }
+   ]
+  },
+  {
+   "id": "n0665",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0666",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "broek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0667",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "overhemd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0668",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "trui",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0669",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "schoen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0670",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "jurk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0671",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hoofddoek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0672",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "maat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0673",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0674",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zwart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0675",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "rood",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0676",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "blauw",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0677",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "groen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0678",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "duur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0679",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "goedkoop",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0680",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "te",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0681",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "heel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0682",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "maar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0683",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "deze",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0684",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0685",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "die",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0686",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "dat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0687",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "winkel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0688",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "passen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0689",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een blauwe trui."
+    }
+   ]
+  },
+  {
+   "id": "n0690",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hamza heeft een wit overhemd."
+    }
+   ]
+  },
+  {
+   "id": "n0691",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De jas is rood. Hij is te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0692",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Deze jas is te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0693",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dit overhemd is goedkoop."
+    }
+   ]
+  },
+  {
+   "id": "n0694",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Die schoenen daar zijn heel duur."
+    }
+   ]
+  },
+  {
+   "id": "n0695",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De schoenen zijn goedkoop, maar de jas is te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0696",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dit overhemd is heel duur."
+    }
+   ]
+  },
+  {
+   "id": "n0697",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag, mevrouw."
+    }
+   ]
+  },
+  {
+   "id": "n0698",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemiddag. Ik wil graag een warme jas voor de winter."
+    }
+   ]
+  },
+  {
+   "id": "n0699",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Welke maat?"
+    }
+   ]
+  },
+  {
+   "id": "n0700",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Maat achtendertig."
+    }
+   ]
+  },
+  {
+   "id": "n0701",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Deze zwarte jas is maat achtendertig."
+    }
+   ]
+  },
+  {
+   "id": "n0702",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Mag ik deze jas passen?"
+    }
+   ]
+  },
+  {
+   "id": "n0703",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, dat mag."
+    }
+   ]
+  },
+  {
+   "id": "n0704",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "De jas past. Hoeveel kost hij?"
+    }
+   ]
+  },
+  {
+   "id": "n0705",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Deze jas kost negentig euro."
+    }
+   ]
+  },
+  {
+   "id": "n0706",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Negentig euro! Dat is te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0707",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Die blauwe jas daar is goedkoop: vijftig euro."
+    }
+   ]
+  },
+  {
+   "id": "n0708",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. Dan pas ik die blauwe jas."
+    }
+   ]
+  },
+  {
+   "id": "n1068",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Sana, deze jas is groen, maar hij is te duur."
+    }
+   ]
+  },
+  {
+   "id": "n1069",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hoeveel kost hij?"
+    }
+   ]
+  },
+  {
+   "id": "n1070",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Honderd euro."
+    }
+   ]
+  },
+  {
+   "id": "n1071",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Honderd euro? Dat is heel duur!"
+    }
+   ]
+  },
+  {
+   "id": "n1072",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Die trui daar is goedkoop. Hij kost twintig euro."
+    }
+   ]
+  },
+  {
+   "id": "n1073",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Welke trui? De rode trui?"
+    }
+   ]
+  },
+  {
+   "id": "n1074",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Nee, de zwarte trui, naast de schoenen."
+    }
+   ]
+  },
+  {
+   "id": "n1075",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik wil ook een hoofddoek."
+    }
+   ]
+  },
+  {
+   "id": "n1076",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Deze blauwe hoofddoek is goed, en hij is niet duur."
+    }
+   ]
+  },
+  {
+   "id": "n1077",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. Die wil ik graag."
+    }
+   ]
+  },
+  {
+   "id": "n0719",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een blauwe trui."
+    }
+   ]
+  },
+  {
+   "id": "n0720",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Deze schoenen zijn te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0721",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Welke maat? Maat veertig."
+    }
+   ]
+  },
+  {
+   "id": "n0722",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De jurk is rood en de hoofddoek is groen."
+    }
+   ]
+  },
+  {
+   "id": "n0723",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een warme jas."
+    }
+   ]
+  },
+  {
+   "id": "n0724",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik deze jas passen?"
+    }
+   ]
+  },
+  {
+   "id": "n0725",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Deze schoenen zijn te duur."
+    }
+   ]
+  },
+  {
+   "id": "n0726",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dit overhemd is wit, maar dat overhemd is blauw."
+    }
+   ]
+  },
+  {
+   "id": "n0727",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemiddag! Welke maat hebt u?"
+    }
+   ]
+  },
+  {
+   "id": "n0728",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "huis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0729",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "flat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0730",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kamer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0731",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "slaapkamer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0732",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "keuken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0733",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "badkamer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0734",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wc",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0735",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "bed",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0736",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tafel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0737",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "stoel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0738",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "raam",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0739",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "deur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0740",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "huur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0741",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "huisbaas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0742",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "verdieping",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0743",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "groot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0744",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "klein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0745",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "onder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0746",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "liggen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0747",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "staan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0748",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "eerste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0749",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "tweede",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0750",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "derde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0751",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De tafel staat in de keuken."
+    }
+   ]
+  },
+  {
+   "id": "n0752",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het geld ligt op de tafel."
+    }
+   ]
+  },
+  {
+   "id": "n0753",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er staat een bed in de slaapkamer."
+    }
+   ]
+  },
+  {
+   "id": "n0754",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De schoenen staan onder het bed."
+    }
+   ]
+  },
+  {
+   "id": "n0755",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De stoel staat naast de tafel."
+    }
+   ]
+  },
+  {
+   "id": "n0756",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij wonen op de tweede verdieping."
+    }
+   ]
+  },
+  {
+   "id": "n0757",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Meneer Jansen woont op de begane grond."
+    }
+   ]
+  },
+  {
+   "id": "n0758",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Met Jansen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0759",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen, meneer Jansen. Met Sana Javed, van de tweede verdieping.",
+     "say": "Goedemorgen, meneer Jansen. Met Sana Djaveed, van de tweede verdieping."
+    }
+   ]
+  },
+  {
+   "id": "n0760",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen, mevrouw Javed.",
+     "pitch": "-12Hz",
+     "rate": "-6%",
+     "say": "Goedemorgen, mevrouw Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0761",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Meneer Jansen, er is geen water in de badkamer."
+    }
+   ]
+  },
+  {
+   "id": "n0762",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Geen water? Is er water in de keuken?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0763",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, in de keuken is er water."
+    }
+   ]
+  },
+  {
+   "id": "n0764",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En in de wc?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0765",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "In de wc ook."
+    }
+   ]
+  },
+  {
+   "id": "n0766",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goed. Ik kom nu.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0767",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank u wel, meneer Jansen!"
+    }
+   ]
+  },
+  {
+   "id": "n0768",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hallo Sana! Is dat jouw flat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0769",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja! Dit is de kamer."
+    }
+   ]
+  },
+  {
+   "id": "n0770",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "De kamer is groot!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0771",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, en er staat een grote tafel."
+    }
+   ]
+  },
+  {
+   "id": "n0772",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En de keuken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0773",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "De keuken is klein."
+    }
+   ]
+  },
+  {
+   "id": "n0774",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hoeveel slaapkamers zijn er?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0775",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Er is één slaapkamer. Het bed staat onder het raam."
+    }
+   ]
+  },
+  {
+   "id": "n0776",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En jullie wonen op de tweede verdieping?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0777",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja. Meneer Jansen, de huisbaas, woont op de begane grond."
+    }
+   ]
+  },
+  {
+   "id": "n0778",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De schoenen staan onder het bed."
+    }
+   ]
+  },
+  {
+   "id": "n0779",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij wonen op de derde verdieping."
+    }
+   ]
+  },
+  {
+   "id": "n0780",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De keuken is klein, maar de kamer is groot."
+    }
+   ]
+  },
+  {
+   "id": "n0781",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik woon op de tweede verdieping."
+    }
+   ]
+  },
+  {
+   "id": "n0782",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De keuken is klein, maar de kamer is groot."
+    }
+   ]
+  },
+  {
+   "id": "n0783",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er staat een bed in de slaapkamer."
+    }
+   ]
+  },
+  {
+   "id": "n0784",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Er is geen water in de badkamer."
+    }
+   ]
+  },
+  {
+   "id": "n0785",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Met Jansen. Goedemorgen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0787",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "huisarts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0788",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "afspraak",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0789",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ziek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0790",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hoofd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0791",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "buik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0792",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "keel",
+     "rate": "-10%",
+     "say": "keel!"
+    }
+   ]
+  },
+  {
+   "id": "n0793",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "rug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0794",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "arm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0795",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "been",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0796",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "hand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0797",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "oog",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0798",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "koorts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0799",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "pijn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0800",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "medicijn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0801",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "recept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0802",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "moeten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0803",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "omdat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0804",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "want",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0805",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "waarom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0806",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "moe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0807",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb pijn in mijn buik."
+    }
+   ]
+  },
+  {
+   "id": "n0808",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn hoofd doet pijn."
+    }
+   ]
+  },
+  {
+   "id": "n0809",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb keelpijn en koorts."
+    }
+   ]
+  },
+  {
+   "id": "n0810",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "U moet veel water drinken."
+    }
+   ]
+  },
+  {
+   "id": "n0811",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Je moet vroeg slapen."
+    }
+   ]
+  },
+  {
+   "id": "n0812",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik moet naar de huisarts."
+    }
+   ]
+  },
+  {
+   "id": "n0813",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kom niet, want ik ben ziek."
+    }
+   ]
+  },
+  {
+   "id": "n0814",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kom niet, omdat ik ziek ben."
+    }
+   ]
+  },
+  {
+   "id": "n0815",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Waarom ben je moe? Omdat ik laat naar bed ga."
+    }
+   ]
+  },
+  {
+   "id": "n0816",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Met de praktijk van dokter Bakker, goedemorgen."
+    }
+   ]
+  },
+  {
+   "id": "n0817",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goedemorgen, met Sana Javed. Ik wil graag een afspraak.",
+     "say": "Goedemorgen, met Sana Djaveed. Ik wil graag een afspraak."
+    }
+   ]
+  },
+  {
+   "id": "n0818",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat is het probleem?"
+    }
+   ]
+  },
+  {
+   "id": "n0819",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik heb hoofdpijn en koorts."
+    }
+   ]
+  },
+  {
+   "id": "n0820",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Bent u ook moe?"
+    }
+   ]
+  },
+  {
+   "id": "n0821",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, heel moe."
+    }
+   ]
+  },
+  {
+   "id": "n0822",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kunt u vandaag om half elf komen?"
+    }
+   ]
+  },
+  {
+   "id": "n0823",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, dat kan. Dank u wel."
+    }
+   ]
+  },
+  {
+   "id": "n0824",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goed. Tot ziens, mevrouw Javed.",
+     "say": "Goed. Tot ziens, mevrouw Djaveed."
+    }
+   ]
+  },
+  {
+   "id": "n0825",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Tot ziens."
+    }
+   ]
+  },
+  {
+   "id": "n0826",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen, mevrouw Javed. Wat is het probleem?",
+     "pitch": "-12Hz",
+     "rate": "-6%",
+     "say": "Goedemorgen, mevrouw Djaveed. Wat is het probleem?"
+    }
+   ]
+  },
+  {
+   "id": "n0827",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben ziek. Ik heb hoofdpijn en koorts."
+    }
+   ]
+  },
+  {
+   "id": "n0828",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Heeft u ook keelpijn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0829",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, mijn keel doet ook pijn."
+    }
+   ]
+  },
+  {
+   "id": "n0830",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Eet u goed?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0831",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Nee, niet veel, want mijn keel doet pijn."
+    }
+   ]
+  },
+  {
+   "id": "n0832",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "U moet veel water drinken en veel slapen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0833",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Moet ik naar de apotheek?"
+    }
+   ]
+  },
+  {
+   "id": "n0834",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Nee. U moet vandaag thuis slapen. Beterschap!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0835",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank u wel, dokter."
+    }
+   ]
+  },
+  {
+   "id": "n0836",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb hoofdpijn en koorts."
+    }
+   ]
+  },
+  {
+   "id": "n0837",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn rug doet pijn."
+    }
+   ]
+  },
+  {
+   "id": "n0838",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik kom vandaag niet naar de les, want ik ben ziek."
+    }
+   ]
+  },
+  {
+   "id": "n0839",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "U moet veel water drinken."
+    }
+   ]
+  },
+  {
+   "id": "n0840",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik wil graag een afspraak."
+    }
+   ]
+  },
+  {
+   "id": "n0841",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb hoofdpijn en koorts."
+    }
+   ]
+  },
+  {
+   "id": "n0842",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn keel doet pijn."
+    }
+   ]
+  },
+  {
+   "id": "n0843",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kom niet, omdat ik ziek ben."
+    }
+   ]
+  },
+  {
+   "id": "n0844",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemorgen. Wat is het probleem?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0845",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "gemeente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0846",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "formulier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0847",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "balie",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "n0848",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "loket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0849",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "voornaam",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0850",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "achternaam",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0851",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "geboortedatum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0852",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "geboren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0853",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "getrouwd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0854",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "adres",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0855",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "paspoort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0856",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "verblijfsvergunning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0857",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "datum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0858",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "invullen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0859",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "handtekening",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0860",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "inschrijven",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0861",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "wachten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0862",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "brief",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0863",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "open",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0864",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "gesloten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0865",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben geboren op negentien maart tweeduizend."
+    }
+   ]
+  },
+  {
+   "id": "n0866",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben geboren in Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "n0867",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat is de datum van vandaag?"
+    }
+   ]
+  },
+  {
+   "id": "n0868",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kunt u dat herhalen?"
+    }
+   ]
+  },
+  {
+   "id": "n0869",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wilt u hier tekenen?"
+    }
+   ]
+  },
+  {
+   "id": "n0870",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat is uw achternaam?"
+    }
+   ]
+  },
+  {
+   "id": "n0871",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik vul het formulier in."
+    }
+   ]
+  },
+  {
+   "id": "n0872",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "U moet dit formulier invullen."
+    }
+   ]
+  },
+  {
+   "id": "n0873",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik schrijf mijn zoon in."
+    }
+   ]
+  },
+  {
+   "id": "n0874",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen. Wat is uw achternaam?"
+    }
+   ]
+  },
+  {
+   "id": "n0875",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Javed. J, A, V, E, D.",
+     "say": "Djaveed. J, A, V, E, D."
+    }
+   ]
+  },
+  {
+   "id": "n0876",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En uw voornaam?"
+    }
+   ]
+  },
+  {
+   "id": "n0877",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Sana."
+    }
+   ]
+  },
+  {
+   "id": "n0878",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat is uw geboortedatum?"
+    }
+   ]
+  },
+  {
+   "id": "n0879",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben geboren op negentien maart tweeduizend, in Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "n0880",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Bent u getrouwd?"
+    }
+   ]
+  },
+  {
+   "id": "n0881",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, ik ben getrouwd."
+    }
+   ]
+  },
+  {
+   "id": "n0882",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En wat is uw adres?"
+    }
+   ]
+  },
+  {
+   "id": "n0883",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Sorry, kunt u dat herhalen?"
+    }
+   ]
+  },
+  {
+   "id": "n0884",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Uw adres. Waar woont u?"
+    }
+   ]
+  },
+  {
+   "id": "n0885",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "O, mijn adres! Hier is een brief met mijn adres."
+    }
+   ]
+  },
+  {
+   "id": "n0886",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Goedemiddag. Mag ik een afspraak maken?"
+    }
+   ]
+  },
+  {
+   "id": "n0887",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja. U moet eerst dit formulier invullen."
+    }
+   ]
+  },
+  {
+   "id": "n0888",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Wat moet ik invullen?"
+    }
+   ]
+  },
+  {
+   "id": "n0889",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Uw voornaam, uw achternaam, uw geboortedatum en uw adres."
+    }
+   ]
+  },
+  {
+   "id": "n0890",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "En mijn paspoort?"
+    }
+   ]
+  },
+  {
+   "id": "n0891",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, uw paspoort, alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0892",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Alstublieft."
+    }
+   ]
+  },
+  {
+   "id": "n0893",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Dank u wel. Wilt u hier tekenen?"
+    }
+   ]
+  },
+  {
+   "id": "n0894",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hier? Goed."
+    }
+   ]
+  },
+  {
+   "id": "n0895",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goed. Wilt u daar wachten, bij loket drie?"
+    }
+   ]
+  },
+  {
+   "id": "n0896",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja. Dank u wel."
+    }
+   ]
+  },
+  {
+   "id": "n0897",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat is uw achternaam?"
+    }
+   ]
+  },
+  {
+   "id": "n0898",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kunt u dat herhalen?"
+    }
+   ]
+  },
+  {
+   "id": "n0899",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben geboren op negentien maart tweeduizend."
+    }
+   ]
+  },
+  {
+   "id": "n0900",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het loket is vandaag gesloten."
+    }
+   ]
+  },
+  {
+   "id": "n0901",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mag ik een afspraak maken?"
+    }
+   ]
+  },
+  {
+   "id": "n0902",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kunt u dat herhalen?"
+    }
+   ]
+  },
+  {
+   "id": "n0903",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik vul het formulier in."
+    }
+   ]
+  },
+  {
+   "id": "n0904",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben geboren in Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "n0905",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen. Wat is uw voornaam?"
+    }
+   ]
+  },
+  {
+   "id": "n0906",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "houden",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0907",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "spelen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0908",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "cricket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0909",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "voetbal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0910",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "sport",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0911",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "lezen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0912",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "boek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0913",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "muziek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0914",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "koken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0915",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kijken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0916",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "televisie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0917",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vriend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0918",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "samen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0919",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0920",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "weekend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0921",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "volgend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0922",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "uitnodigen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0923",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "feest",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0924",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "cadeau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0925",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kook graag."
+    }
+   ]
+  },
+  {
+   "id": "n0926",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Kamran speelt graag cricket."
+    }
+   ]
+  },
+  {
+   "id": "n0927",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik hou van muziek."
+    }
+   ]
+  },
+  {
+   "id": "n0928",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Morgen ga ik cricket spelen."
+    }
+   ]
+  },
+  {
+   "id": "n0929",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zaterdag gaan we voetbal kijken."
+    }
+   ]
+  },
+  {
+   "id": "n0930",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zaterdag is er een feest. Kom je ook?"
+    }
+   ]
+  },
+  {
+   "id": "n0931",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, graag!"
+    }
+   ]
+  },
+  {
+   "id": "n0932",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Sana nodigt Hamza uit."
+    }
+   ]
+  },
+  {
+   "id": "n1078",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hamza, speel jij ook cricket?"
+    }
+   ]
+  },
+  {
+   "id": "n1079",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, ik speel graag cricket! En voetbal.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1080",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Kamran speelt zondag cricket met vrienden. Kom je ook?"
+    }
+   ]
+  },
+  {
+   "id": "n1081",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hoe laat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1082",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Om tien uur 's ochtends, in het park."
+    }
+   ]
+  },
+  {
+   "id": "n1083",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, graag! Mijn werk begint om drie uur.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1084",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Kijk jij ook graag cricket op televisie?"
+    }
+   ]
+  },
+  {
+   "id": "n1085",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Nee, ik kijk niet graag televisie. Ik lees graag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1086",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Goed. Zondag om tien uur dan!"
+    }
+   ]
+  },
+  {
+   "id": "n1087",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Tot ziens, Sana!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n0943",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Marieke, vrijdag negentien maart ben ik jarig."
+    }
+   ]
+  },
+  {
+   "id": "n0944",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wat leuk! Ben je dan zevenentwintig?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0945",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja! Zaterdag is er een feest. Kom je ook?"
+    }
+   ]
+  },
+  {
+   "id": "n0946",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ja, graag! Hoe laat?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0947",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Om twaalf uur. Kamran en ik koken samen."
+    }
+   ]
+  },
+  {
+   "id": "n0948",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Lekker! Komt Hamza ook?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0949",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, Hamza komt ook, met Salma en Adam."
+    }
+   ]
+  },
+  {
+   "id": "n0950",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goed. Zaterdag om twaalf uur. Ik kom graag!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0951",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank je wel, Marieke!"
+    }
+   ]
+  },
+  {
+   "id": "n0952",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik lees graag."
+    }
+   ]
+  },
+  {
+   "id": "n0953",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik speel op zondag cricket."
+    }
+   ]
+  },
+  {
+   "id": "n0954",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Morgen ga ik voetbal kijken."
+    }
+   ]
+  },
+  {
+   "id": "n0955",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik hou van muziek."
+    }
+   ]
+  },
+  {
+   "id": "n0956",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik kook graag."
+    }
+   ]
+  },
+  {
+   "id": "n0957",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik hou van muziek."
+    }
+   ]
+  },
+  {
+   "id": "n0958",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Morgen ga ik voetbal kijken."
+    }
+   ]
+  },
+  {
+   "id": "n0959",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zaterdag is er een feest. Kom je ook?"
+    }
+   ]
+  },
+  {
+   "id": "n0960",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hallo! Wat doe jij graag in het weekend?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0961",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "gisteren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0962",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "vorig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0963",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bericht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0964",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "kaart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0965",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bezoeken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0966",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "reizen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0967",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "strand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0968",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0969",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "museum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0970",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "bruiloft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0971",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "ontmoeten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0972",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "schrijven",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0973",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "mooi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0974",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "alles",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0975",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "niets",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0976",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "groet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0977",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "blijven",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0978",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "zien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0979",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "terugkomen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "n0980",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heb gisteren gewerkt."
+    }
+   ]
+  },
+  {
+   "id": "n0981",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vorig weekend heb ik gekookt."
+    }
+   ]
+  },
+  {
+   "id": "n0982",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij hebben in Den Haag gewoond."
+    }
+   ]
+  },
+  {
+   "id": "n0983",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zaterdag zijn we naar Delft gegaan."
+    }
+   ]
+  },
+  {
+   "id": "n0984",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zondag ben ik thuis gebleven."
+    }
+   ]
+  },
+  {
+   "id": "n0985",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij hebben veel gezien."
+    }
+   ]
+  },
+  {
+   "id": "n0986",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vorige week was ik ziek."
+    }
+   ]
+  },
+  {
+   "id": "n0987",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vorig weekend heb ik gekookt."
+    }
+   ]
+  },
+  {
+   "id": "n0988",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het was mooi!"
+    }
+   ]
+  },
+  {
+   "id": "n0989",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Wat heb jij in het weekend gedaan, Sana?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0990",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Zaterdag zijn we naar Delft gegaan, met de tram."
+    }
+   ]
+  },
+  {
+   "id": "n0991",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Met Kamran?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0992",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja. We hebben de stad gezien en we hebben in een restaurant gegeten."
+    }
+   ]
+  },
+  {
+   "id": "n0993",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Was het mooi?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0994",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ja, het was heel mooi!"
+    }
+   ]
+  },
+  {
+   "id": "n0995",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "En zondag?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0996",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Zondag ben ik thuis gebleven. Ik heb een kaart voor mijn moeder geschreven."
+    }
+   ]
+  },
+  {
+   "id": "n0997",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mooi! En wat heeft Kamran zondag gedaan?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n0998",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hij heeft cricket gespeeld, in het park."
+    }
+   ]
+  },
+  {
+   "id": "n0999",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hallo Salma!"
+    }
+   ]
+  },
+  {
+   "id": "n1000",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Zaterdag zijn Kamran en ik naar Delft gegaan."
+    }
+   ]
+  },
+  {
+   "id": "n1001",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "We zijn met de tram gegaan."
+    }
+   ]
+  },
+  {
+   "id": "n1002",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "We hebben veel gezien en we hebben lekker gegeten."
+    }
+   ]
+  },
+  {
+   "id": "n1003",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Het was heel mooi!"
+    }
+   ]
+  },
+  {
+   "id": "n1004",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Zondag ben ik thuis gebleven."
+    }
+   ]
+  },
+  {
+   "id": "n1005",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Volgend weekend wil ik naar het strand in Scheveningen gaan."
+    }
+   ]
+  },
+  {
+   "id": "n1006",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Groetjes, Sana"
+    }
+   ]
+  },
+  {
+   "id": "n1007",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Gisteren heb ik gewerkt."
+    }
+   ]
+  },
+  {
+   "id": "n1008",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Zaterdag zijn we naar Delft gegaan."
+    }
+   ]
+  },
+  {
+   "id": "n1009",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vorige week was ik ziek."
+    }
+   ]
+  },
+  {
+   "id": "n1010",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Wij zijn op het strand gebleven."
+    }
+   ]
+  },
+  {
+   "id": "n1011",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Gisteren heb ik gewerkt."
+    }
+   ]
+  },
+  {
+   "id": "n1012",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Zaterdag ben ik naar de markt gegaan."
+    }
+   ]
+  },
+  {
+   "id": "n1013",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Vorige week was ik ziek."
+    }
+   ]
+  },
+  {
+   "id": "n1014",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het was heel mooi!"
+    }
+   ]
+  },
+  {
+   "id": "n1015",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Goedemorgen! Wat heb jij in het weekend gedaan?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n1088",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Hallo Hamza! Goedemiddag!"
+    }
+   ]
+  },
+  {
+   "id": "n1089",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hallo Sana! Alsjeblieft, een cadeau van Salma en Adam.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1090",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Dank je wel! Wat mooi!"
+    }
+   ]
+  },
+  {
+   "id": "n1091",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Hoe oud ben je nu?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1092",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Ik ben nu zevenentwintig!"
+    }
+   ]
+  },
+  {
+   "id": "n1093",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Wat leuk! Waar is Kamran?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1094",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Kamran is in de keuken. Hij kookt."
+    }
+   ]
+  },
+  {
+   "id": "n1095",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Lekker! En Marieke?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1096",
+   "lines": [
+    {
+     "voice": "nl-NL-FennaNeural",
+     "text": "Marieke is ook hier. Wil je een glas thee?"
+    }
+   ]
+  },
+  {
+   "id": "n1097",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ja, graag. Zonder suiker, alsjeblieft.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "n1028",
+   "lines": [
+    {
+     "voice": "nl-NL-MaartenNeural",
+     "text": "Ik ben elektricien en ik werk bij een bedrijf."
+    }
+   ]
+  },
+  {
+   "id": "n1029",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Mijn werk begint om half negen."
+    }
+   ]
+  },
+  {
+   "id": "n1030",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De trein vertrekt van spoor vijf."
+    }
+   ]
+  },
+  {
+   "id": "n1031",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Het geld ligt op de tafel."
+    }
+   ]
+  },
+  {
+   "id": "n1032",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "U moet dit formulier invullen."
+    }
+   ]
+  },
+  {
+   "id": "n1033",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik heet Sana Javed. Ik kom uit Pakistan.",
+     "say": "Ik heet Sana Djaveed. Ik kom uit Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "n1034",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik ben zevenentwintig jaar en ik woon in Den Haag."
+    }
+   ]
+  },
+  {
+   "id": "n1035",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik werk vandaag niet, want ik ben ziek."
+    }
+   ]
+  },
+  {
+   "id": "n1036",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Morgen ga ik naar de markt."
+    }
+   ]
+  },
+  {
+   "id": "n1037",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Ik sta om zeven uur op en om negen uur begint de les."
+    }
+   ]
+  },
+  {
+   "id": "n1038",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Hallo! Hoe heet jij, en waar kom je vandaan?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "n1039",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "De tram naar het station vertrekt om half negen."
+    }
+   ]
+  },
+  {
+   "id": "n1040",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Toen ik in Lahore woonde, werkte ik op een school."
+    }
+   ]
+  },
+  {
+   "id": "n1041",
+   "lines": [
+    {
+     "voice": "nl-NL-ColetteNeural",
+     "text": "Als ik meer tijd had, zou ik elke avond Nederlands leren."
+    }
+   ]
+  }
+ ]
+}

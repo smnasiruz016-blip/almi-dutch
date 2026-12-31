@@ -1,0 +1,95 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "n0025": {
+   "text": "Y",
+   "sha": "09443144b7c85684",
+   "heardBySoftware": "8.",
+   "evidence": "tried first; against E: clip -2.3, its own recording -1.3 TOO NEAR"
+  },
+  "n0027": {
+   "text": "IJ",
+   "sha": "09443144b7c85684",
+   "heardBySoftware": "8.",
+   "evidence": "tried first; against E: clip -2.3, its own recording -0.8 TOO NEAR"
+  },
+  "n0088": {
+   "text": "u",
+   "sha": "8ad76b423e1f1c14",
+   "heardBySoftware": "Doei.",
+   "evidence": "tried first; against N: clip -3.5, its own recording -5.4 TOO NEAR"
+  },
+  "n0092": {
+   "text": "jullie",
+   "sha": "810116ce09f2dc63",
+   "heardBySoftware": "Juli",
+   "evidence": "tried first; against Juli: clip +0.7, its own recording +1.1 TOO NEAR"
+  },
+  "n0111": {
+   "text": "Pakistaans",
+   "sha": "8aadfa47d7c138a3",
+   "heardBySoftware": "Pakistans",
+   "evidence": "tried first; against Pakistans: clip -0.1, its own recording -0.9 TOO NEAR"
+  },
+  "n0231": {
+   "text": "Ik heb een broer en een zus.",
+   "sha": "e24b10a9e3094e20",
+   "heardBySoftware": "Ik heb een boer en een zus.",
+   "evidence": ""
+  },
+  "n0234": {
+   "text": "Hallo! Heb jij broers en zussen?",
+   "sha": "6b04ec60cb3973ba",
+   "heardBySoftware": "Hallo. Heb jij boers en zussen?",
+   "evidence": ""
+  },
+  "n0353": {
+   "text": "En 's avonds?",
+   "sha": "d9b477bb089023ce",
+   "heardBySoftware": "Ens avonds.",
+   "evidence": "tried first; against Ens avonds: clip +0.5, its own recording +0.6 TOO NEAR"
+  },
+  "n0385": {
+   "text": "week",
+   "sha": "a1e998612ec3d4a6",
+   "heardBySoftware": "Weak.",
+   "evidence": "tried first; against Weak: clip -1.1, its own recording -1.9 TOO NEAR"
+  },
+  "n0547": {
+   "text": "willen",
+   "sha": "7ef9683825102416",
+   "heardBySoftware": "Wille",
+   "evidence": "tried first; against Wille: clip -1.7, its own recording -1.7 TOO NEAR"
+  },
+  "n0556": {
+   "text": "vis",
+   "sha": "717638f3fe136109",
+   "heardBySoftware": "Fis.",
+   "evidence": "tried first; against Fis: clip -0.9, its own recording -1.0 TOO NEAR"
+  },
+  "n0560": {
+   "text": "ui",
+   "sha": "d00264e076df1afa",
+   "heardBySoftware": "O.",
+   "evidence": "best of 98: O -2.3, Ja -3.3, U -3.5; against O: clip -2.8, its own recording -6.2; against Ja: clip -1.8, its own recording -7.9; against U: clip -1.6, its own recording -2.6 TOO NEAR; 0.29 s, rendered again 0.29 s"
+  },
+  "n0563": {
+   "text": "ei",
+   "sha": "09443144b7c85684",
+   "heardBySoftware": "8.",
+   "evidence": "tried first; against E: clip -2.1, its own recording -1.4 TOO NEAR"
+  },
+  "n0670": {
+   "text": "jurk",
+   "sha": "2e189d2512a91037",
+   "heardBySoftware": "Jörg",
+   "evidence": "tried first; against Jörg: clip -0.8, its own recording -0.5 TOO NEAR"
+  },
+  "n0680": {
+   "text": "te",
+   "sha": "e2b2eff8ca2c74d0",
+   "heardBySoftware": "Tot!",
+   "evidence": "tried first; against T: clip -6.4, its own recording -5.9 TOO NEAR"
+  }
+ }
+}

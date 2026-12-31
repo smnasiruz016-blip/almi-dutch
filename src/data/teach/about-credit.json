@@ -1,0 +1,25 @@
+{
+ "text": {
+  "en": "Word check: the Dutch words of this course were compared with two open sources, OpenTaal (CC BY 3.0) and the Dutch Wiktionary (CC BY-SA 4.0).",
+  "ur-Latn": "Alfaaz ki jaanch: is course ke Dutch alfaaz ka do open sources se muqabla kiya gaya, OpenTaal (CC BY 3.0) aur Dutch Wiktionary (CC BY-SA 4.0).",
+  "ar": "مراجعة الكلمات: قورنت الكلمات الهولندية في هذه الدورة بمصدرين مفتوحين هما «OpenTaal» («CC BY 3.0») و«Wiktionary» الهولندي («CC BY-SA 4.0»)."
+ },
+ "links": [
+  {
+   "name": "OpenTaal",
+   "url": "https://www.opentaal.org/"
+  },
+  {
+   "name": "Wiktionary",
+   "url": "https://nl.wiktionary.org/"
+  },
+  {
+   "name": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "name": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ ]
+}

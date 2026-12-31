@@ -1,0 +1,25 @@
+{
+ "what": "May two roles that are ONE Edge voice at two pitches speak in the same dialogue? And are Colette and Fenna two voices at all? Asked by the pack (RENDER_LIST firstStep).",
+ "measuredOn": "2026-12-31",
+ "with": "The same 8 sentences in every role, compared with Resemblyzer 0.1.4 (local): how often two clips of one role are more alike than a clip of each role. 0.5 is a guess, 1.0 is always. No person has listened.",
+ "yardstick": "two different real voices in the same measure: Colette and Fenna 0.93. A pair below 0.90 is refused (the limit of the Portuguese course).",
+ "aliasTest": {
+  "voices": "nl-NL-ColetteNeural, nl-NL-FennaNeural, nl-NL-MaartenNeural",
+  "sameFiles": "none of 24 pairs of files (SHA-256); the files of one voice also differ from run to run, so the hash alone proves nothing",
+  "colette_fenna": 0.779,
+  "colette_colette": 0.893,
+  "fenna_fenna": 0.834,
+  "toldApart": 0.93,
+  "decision": "TWO VOICES: Plan A"
+ },
+ "pairs": {
+  "◆B": {
+   "roles": "M1 + M2 (Kamran, Hamza)",
+   "toldApart": 0.73,
+   "decision": "REFUSED: the pack's written fallback dialogues are used"
+  }
+ },
+ "refused": [
+  "◆B"
+ ]
+}
