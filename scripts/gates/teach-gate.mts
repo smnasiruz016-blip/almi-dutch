@@ -175,7 +175,7 @@ async function check(w: World): Promise<string[]> {
     const RETAKES = (existsSync(join(ROOT, "scripts/audio/takes.json")) ? JSON.parse(readFileSync(join(ROOT, "scripts/audio/takes.json"), "utf8")) : {}) as Record<string, Mod>;
     const model = [...w.served.flatMap((l) => [...l.words, ...l.grammar.flatMap((g: Mod) => g.examples), ...l.speaking]), ...w.product!.LESSONS.placement.flatMap((i: Mod) => i.hear ?? [])] as Mod[];
     for (const l of w.served) for (const e of l.exercises) for (const t of e.hear ?? []) need("scene", of.get(t.audio)?.voice === V[t.voice] && (of.get(t.audio)?.pitch ?? "") === (PITCH[t.voice] ?? ""), `${e.id}: "${t.text}" is not spoken by ${t.voice}`);
-    for (const t of model) need("scene", of.get(t.audio)?.voice === ({ M1: "nl-NL-MaartenNeural", F2: "nl-NL-FennaNeural" }[RETAKES[t.audio]?.role ?? ""] ?? "nl-NL-ColetteNeural") && !of.get(t.audio)?.pitch, `model audio "${t.text}" is spoken by ${of.get(t.audio)?.voice} ${of.get(t.audio)?.pitch ?? ""}`);
+    for (const t of model) need("scene", of.get(t.audio)?.voice === (({ M1: "nl-NL-MaartenNeural", F2: "nl-NL-FennaNeural" } as Record<string, string>)[RETAKES[t.audio]?.role ?? ""] ?? "nl-NL-ColetteNeural") && !of.get(t.audio)?.pitch, `model audio "${t.text}" is spoken by ${of.get(t.audio)?.voice} ${of.get(t.audio)?.pitch ?? ""}`);
   });
 
   await part("words", [w.words, w.bundle], () => { for (const e of [...w.words!.checkWords(w.bundle, w.bundle.declared ?? []), ...w.words!.checkTested(w.bundle), ...w.words!.checkEnglish(w.bundle)] as string[]) need("words", false, e);
