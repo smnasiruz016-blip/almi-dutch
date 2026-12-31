@@ -91,6 +91,8 @@ const PACE: Record<string, string> = {};
 /** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
  *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
+/** Names the Dutch voices read the English way (Javed as one syllable, "djeevd"): only the voice gets this spelling, the page shows the name as it is. */
+const NAME_SAID: Record<string, string> = { Javed: "Djaveed" };
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.filter((c) => ![...replaced].some((r) => c.where.startsWith(r))).concat(newClips).map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
@@ -108,6 +110,7 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;
   }
+  for (const [name, said] of Object.entries(NAME_SAID)) if (new RegExp(`\\b${name}\\b`).test(t.text)) line.say = (line.say ?? t.text).replaceAll(name, said);
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

@@ -1,0 +1,176 @@
+{
+ "n0091": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "They 5.1; bij 3.8, W 4.6, V 5.7"
+ },
+ "n0319": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "Haan 3.6; Ja 6.0, liggen 3.8, G 6.3"
+ },
+ "n0426": {
+  "rate": "-25%",
+  "evidence": "Mei, juni, juni, augustus 2.3; Ja 19.1, J 18.9, I 17.8"
+ },
+ "n0323": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Voeg 3.9; vrouw 6.4, W 9.5, broek 5.0"
+ },
+ "n0449": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "bericht 8.3; R 6.7, Ja 9.1, Engels 9.6"
+ },
+ "n0491": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "Trim 2.3; T 5.6, Ja 10.1, been 6.9"
+ },
+ "n0450": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Richtdoor 3.9; over 8.7, Ja 13.9, Engels 14.5"
+ },
+ "n0735": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Bid 2.1; dit 2.7, D 4.8, B 3.9"
+ },
+ "n0738": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Ram 3.8; Ja 8.6, warm 5.5, arm 5.6"
+ },
+ "n0739": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Duur 2.9; duur 2.6, Ja 8.8, de 6.0"
+ },
+ "n0802": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "Moete 2.7; doen 6.8, eten 5.9, wonen 6.3"
+ },
+ "n0859": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Handzekening 6.4; brief 9.3, Ja 14.2, bank 11.7"
+ },
+ "n0976": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Goed 3.1; groot 2.8, goed 3.4, fruit 5.1"
+ },
+ "n0023": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "V 4.7; wie 3.6, U 4.9"
+ },
+ "n0021": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "N 9.1; W 5.5, Y 4.9, Ja 9.7"
+ },
+ "n0016": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "b 4.1; B 4.0, V 6.0, E 4.7"
+ },
+ "n0163": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Boer 4.3; broek 6.0, vrouw 6.4, Ja 11.4"
+ },
+ "n0097": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Oud 2.4; U 2.2, K 7.4, O 5.9"
+ },
+ "n0109": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Ordo 3.7; Sorry 10.3, Goedemorgen 12.1, Ja 11.5"
+ },
+ "n0565": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Kio 5.2; K 7.0, Y 5.5, warm 7.1"
+ },
+ "n0626": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Glos 5.5; les 6.9, alles 8.1, G 8.4"
+ },
+ "n0666": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Boek 4.2; B 6.4, boek 3.8, hoek 4.6"
+ },
+ "n0729": {
+  "role": "F2",
+  "rate": "-20%",
+  "evidence": "Flit 2.9; F 6.3, B 8.4, met 8.8"
+ },
+ "n0152": {
+  "rate": "-15%",
+  "evidence": "medium: Ik heet Hamza. Ik kom uit Marokko, uit Tanger."
+ },
+ "n0341": {
+  "rate": "-10%",
+  "evidence": "medium: Ik eet nu. En jij?"
+ },
+ "n0074": {
+  "rate": "-35%",
+  "say": "E. I. IJ.",
+  "evidence": "EEA 2.5; E 5.2, ei 5.5, A 10.3"
+ },
+ "n0076": {
+  "rate": "-10%",
+  "say": "W! X! Y! Z!",
+  "evidence": "W-X-I-Z 3.1; B 11.9, W 10.6, de 9.6"
+ },
+ "n0089": {
+  "role": "F2",
+  "rate": "-10%",
+  "evidence": "A 8.3, Acht, negen, tien 19.8; Ja 7.2, H 5.1, IJ 2.6"
+ },
+ "n0087": {
+  "role": "F2",
+  "rate": "-10%",
+  "say": "jij!",
+  "evidence": "J 2.4; Ja 6.2, U 6.4"
+ },
+ "n0617": {
+  "role": "F2",
+  "rate": "-20%",
+  "say": "pinnen?",
+  "evidence": "Binnen 2.2; Ja 12.1, N 9.2, kunnen 6.2"
+ },
+ "n0847": {
+  "role": "F2",
+  "rate": "-10%",
+  "evidence": "A 11.8, Acht, negen, tien 20.2; Sorry 9.9, bank 9.1, familie 8.2"
+ },
+ "n0465": {
+  "rate": "-10%",
+  "say": "De apotheek is niet ver! Ga hier rechtdoor.",
+  "evidence": "medium: De apotheek is niet ver. Ga hier rechtdoor."
+ },
+ "n0077": {
+  "rate": "-15%",
+  "say": "L! M! O! Q! R! U!",
+  "evidence": "large-v3: L. M. O. Q. R. U."
+ },
+ "n0792": {
+  "role": "F2",
+  "rate": "-10%",
+  "say": "keel!",
+  "evidence": "Kiel 2.2, Heel 6.4; heel 5.2, Ja 10.4, K 7.5"
+ },
+ "n0060": {
+  "rate": "-20%",
+  "evidence": "medium: Sana Javed."
+ }
+}

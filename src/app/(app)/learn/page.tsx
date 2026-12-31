@@ -9,6 +9,7 @@ import { TeachHome, type HomeProps } from "@/teach/ui/Home";
 import { Say } from "@/teach/ui/parts";
 import { TARGET_STYLE } from "@/lib/teach/product";
 import COURSE_INTRO from "@/data/teach/course-intro.json";
+import ABOUT_CREDIT from "@/data/teach/about-credit.json";
 
 export const metadata: Metadata = { title: "Learn Dutch", robots: { index: false } };
 
@@ -30,7 +31,9 @@ export default async function LearnPage() {
         lessons={[...all].sort(byPath).map((l) => { const d = done.find((x) => x.lessonId === l.id); return { id: l.id, level: l.level, levelName: TEACH.lessonLevelName(l.level), title: l.title, done: !!d?.done, open: !locked && isOpen(all, start, done, l, p.above), right: d?.right ?? 0, total: l.exercises.length }; })}
       />
       {/* What the course is and is not (the pack's own words, with its sources in declared.json). */}
-      <div className="rounded-2xl border border-almi-ink/10 bg-almi-paper px-4 py-4 text-sm leading-relaxed text-almi-text" data-testid="course-intro"><Say e={COURSE_INTRO.text} ui={p.ui} tc={TARGET_STYLE} /></div>
+      <div className="rounded-2xl border border-almi-ink/10 bg-almi-paper px-4 py-4 text-sm leading-relaxed text-almi-text" data-testid="course-intro"><Say e={COURSE_INTRO.text} ui={p.ui} tc={TARGET_STYLE} />
+        <p className="mt-3 text-xs" data-testid="about-credit"><Say e={ABOUT_CREDIT.text} ui={p.ui} tc={TARGET_STYLE} /> {ABOUT_CREDIT.links.map((l) => <a key={l.url} href={l.url} dir="ltr" className="me-3 inline-block underline">{l.name}</a>)}</p>
+      </div>
     </div>
   );
 }
