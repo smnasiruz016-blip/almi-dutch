@@ -18,8 +18,8 @@
   },
   "n0002": {
    "pass": true,
-   "sha": "f0e290f5b451fc27",
-   "seconds": 0.6,
+   "sha": "ba295e8305c6267d",
+   "seconds": 0.51,
    "lengthOk": true,
    "lines": [
     {
@@ -1022,13 +1022,13 @@
   },
   "n0073": {
    "pass": true,
-   "sha": "fc9212adeffca45f",
+   "sha": "4aef2bb37db43489",
    "seconds": 1.66,
    "lengthOk": true,
    "lines": [
     {
      "text": "B, C, D, P.",
-     "heard": "BCDP",
+     "heard": "BCDP.",
      "pass": true,
      "model": "small@6"
     }

@@ -9,6 +9,7 @@ import { requireUser } from "@/lib/auth";
 import { MOCK_FORMS } from "@/lib/nl/mock-a";
 import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { NT2_EXAMS, INBURGERING_EXAMS, type ExamMeta } from "@/lib/nl/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 function ExamCard({ exam }: { exam: ExamMeta }) {
   return (
@@ -49,6 +50,9 @@ export default async function PracticePage() {
           Inburgering reflection tasks are graded with honest AI-style feedback against the level&apos;s
           criteria. Every readout is a practice estimate — never an official CvTE or DUO result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
           <Link href="/mock" className="inline-flex min-h-[44px] items-center rounded-full border border-almi-coral px-5 text-almi-ink hover:bg-almi-bg-peach/30">{MOCK_FORMS.length} timed mocks →</Link>
           <Link href="/practice/woorden" className="inline-flex min-h-[44px] items-center rounded-full border border-almi-coral px-5 text-almi-ink hover:bg-almi-bg-peach/30">Word trainer (free) →</Link>

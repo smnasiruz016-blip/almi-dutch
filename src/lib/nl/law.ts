@@ -21,16 +21,18 @@ const MARKING = "https://www.staatsexamensnt2.nl/examen-doen-en-uitslag/beoordel
 const FEES = "https://duo.nl/particulier/staatsexamen-nt2/examengeld.jsp";
 const RESULT = "https://duo.nl/particulier/staatsexamen-nt2/uitslag.jsp";
 
-export const FACTS_CHECKED = "18 December 2026";
+const S2013 = "https://duo.nl/zakelijk/inburgering-ketenpartners/wet-inburgering-2013/examen-wi2013.jsp";
+
+export const FACTS_CHECKED = "2 January 2027";
 
 export const LAW = {
   which: { text: "Which parts you take depends on which law applies to you.", url: S1 },
   law2013: {
-    text: "If you came to the Netherlands before 1 January 2022, the Civic Integration Act 2013 (Wet inburgering 2013) applies: you take the A2 language exams, the KNM exam and the ONA (orientation on the Dutch labour market).",
-    url: S1,
+    text: "If your duty to integrate began before 1 January 2022, the Civic Integration Act 2013 (Wet inburgering 2013) applies: you take the language exams at A2 or higher and the KNM exam. If it began on or after 1 January 2015 you also do the ONA (orientation on the Dutch labour market), with some exceptions, and if it began on or after 1 October 2017 also the participation statement (PVT).",
+    url: S2013,
   },
   law2021: {
-    text: "If you came on or after 1 January 2022, the Civic Integration Act 2021 (Wet inburgering 2021) applies, and your municipality sets your route in a personal plan (PIP).",
+    text: "If your duty to integrate began on or after 1 January 2022, the Civic Integration Act 2021 (Wet inburgering 2021) applies, and your municipality sets your route in a personal plan (PIP).",
     url: S1,
   },
   map: {
@@ -38,7 +40,7 @@ export const LAW = {
     url: S2,
   },
   mapFree: { text: "The MAP is free, and it is a module with assignments and practical tasks, not a timed exam.", url: S4 },
-  mapA2: { text: "DUO allows people who take the A2 route to do the MAP instead of the ONA, because ONA courses are becoming scarce.", url: S2 },
+  mapA2: { text: "Because ONA courses are becoming scarce, your municipality can offer you the MAP instead of the ONA. Ask your municipality.", url: S2013 },
   b1IsNt2: {
     text: "Under the 2021 law, “doing the language exam at B1” means taking the Staatsexamen NT2: Programme I (B1), or Programme II (B2) if your personal plan says so.",
     url: S1,
@@ -53,8 +55,8 @@ export const LAW = {
 export const ROUTES: { name: string; fact: Fact }[] = [
   { name: "B1 route", fact: { text: "On the B1 route you take the language exams at level B1, together with the KNM exam, the MAP and the participation statement (PVT).", url: S2 } },
   { name: "Education route (onderwijsroute)", fact: { text: "On the education route you take the language exams at B1 (or B2), the KNM exam, the PVT and a language bridging programme (taalschakeltraject).", url: S2 } },
-  { name: "Z-route", fact: { text: "On the Z-route you take no exams: you sign the PVT, complete the MAP, follow at least 800 hours of language and KNM lessons, and finish with a final interview.", url: S2 } },
-  { name: "“B1 lukt niet”: from B1 to A2", fact: { text: "If B1 turns out to be too hard (“B1 lukt niet”), you can switch to A2 after at least 600 lesson hours at a school with the Blik op Werk quality mark; your municipality decides.", url: S2 } },
+  { name: "Z-route", fact: { text: "On the Z-route you do not have to take exams (you may, if it is in your PIP): you sign the PVT, complete the MAP, follow at least 800 hours of language and KNM lessons, and finish with a final interview. Asylum migrants also do at least 800 hours of participation.", url: S2 } },
+  { name: "“B1 lukt niet”: from B1 to A2", fact: { text: "If B1 turns out to be too hard (“B1 lukt niet”), you can switch to A2 after at least 600 lesson hours at a school with the Blik op Werk quality mark; your municipality checks this.", url: S2 } },
 ];
 
 export const KNM_FACTS: Fact[] = [
@@ -62,7 +64,7 @@ export const KNM_FACTS: Fact[] = [
   { text: "The questions test what you know, not how you behave.", url: S7 },
   { text: "The KNM exam is taken on a computer, with questions grouped by theme, and takes 45 minutes.", url: S3 },
 ];
-export const KNM_COUNT_NOTE = "Our KNM mocks have 40 questions (a typical exam length; DUO does not publish the number).";
+export const KNM_COUNT_NOTE = "Our KNM mocks have 40 questions (our own choice; DUO does not publish the number).";
 
 export const A2_FACTS: Fact[] = [
   { text: "A2 Reading: on a computer, 65 minutes. A2 Listening: on a computer, short films and listening texts, 45 minutes. A2 Speaking: on a computer, you watch short films and answer, 35 minutes. A2 Writing: on paper, 4 assignments, 40 minutes.", url: S5 },

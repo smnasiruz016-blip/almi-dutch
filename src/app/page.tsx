@@ -8,6 +8,7 @@ import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { siteCounts } from "@/lib/nl/counts";
 import { KNM_COUNT_NOTE, LAW, NATURALISATION } from "@/lib/nl/law";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { CourseLink } from "@/components/CourseLink";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
 // HOLDING 2026-08-09 — was `3600`. Recurring regeneration is off under holding; content that used to
@@ -15,6 +16,7 @@ import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "Dutch Exam Practice (NT2 & Inburgering) — Honest | AlmiDutch",
   },
@@ -157,6 +159,9 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-almi-bg text-almi-text">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-almi-bg via-almi-bg to-almi-bg-peach px-6 pt-16 pb-20 sm:pt-20">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 z-0 h-96 w-96 rounded-full bg-almi-accent/20 blur-3xl" />
@@ -280,7 +285,7 @@ export default function Home() {
               <ul className="mt-4 space-y-2 text-sm text-almi-text">
                 <li className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex h-6 min-w-[2.5rem] items-center justify-center rounded-md bg-almi-bg-peach px-1.5 text-xs font-bold text-almi-ink">A2</span>
-                  <span><strong className="text-almi-ink">Inburgering A2</strong> — for people who came before 1 January 2022, or who switch from B1 to A2. At B1 the language exam is the Staatsexamen NT2.</span>
+                  <span><strong className="text-almi-ink">Inburgering A2</strong> — for people whose duty to integrate began before 1 January 2022, or who switch from B1 to A2. At B1 the language exam is the Staatsexamen NT2.</span>
                 </li>
                 <li>• <strong className="text-almi-ink">KNM</strong> — Knowledge of Dutch Society (Kennis van de Nederlandse Maatschappij).</li>
                 <li>• <strong className="text-almi-ink">ONA</strong> — practice for people under the Civic Integration Act 2013 only. Under the 2021 law you do the MAP, a free module without an exam.</li>

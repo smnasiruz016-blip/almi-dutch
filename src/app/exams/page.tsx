@@ -3,6 +3,7 @@ import Link from "next/link";
 import { InburgeringRoutes } from "@/components/nl/InburgeringRoutes";
 import { ScoringExplainer } from "@/components/nl/ScoringExplainer";
 import { NT2_EXAMS, INBURGERING_EXAMS, type ExamMeta } from "@/lib/nl/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: { absolute: "Dutch exams — Staatsexamen NT2 & Inburgering guides & practice | AlmiDutch" },
@@ -39,11 +40,14 @@ export default function DutchExamsHub() {
       <div className="mx-auto max-w-4xl px-6 py-12">
         <h1 className="text-3xl font-semibold text-almi-ink sm:text-4xl">Dutch exams — NT2 &amp; Inburgering</h1>
         <p className="mt-3 max-w-2xl text-base text-almi-text">
-          The two routes to Dutch for work, study and integration: the Staatsexamen NT2 (set and marked by
-          the CvTE, run through DUO) and the Inburgering exam (DUO). Each tests Reading, Listening, Writing
+          The two routes to Dutch for work, study and integration: the Staatsexamen NT2 (under the CvTE,
+          made and marked by Cito and Bureau ICE, run through DUO) and the Inburgering exam (DUO). Each tests Reading, Listening, Writing
           and Speaking; inburgering adds KNM. Pick a level for an honest readiness estimate — never a
           fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">Staatsexamen NT2</h2>

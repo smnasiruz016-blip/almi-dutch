@@ -5,8 +5,10 @@ import type { Metadata } from "next";
 import { ScoringExplainer } from "@/components/nl/ScoringExplainer";
 import { A2_COUNT_NOTE } from "@/lib/nl/law";
 import { MOCK_FORMS, mockItemsOf } from "@/lib/nl/mock-a";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/mock" },
   title: "Staatsexamen NT2-style, inburgering A2-style and KNM-style mock tests",
   description:
     "Timed practice mocks in parts: NT2 Programma I (B1), NT2 Programma II (B2), inburgering A2 and KNM. Raw results with explanations, transcripts and model answers. Original AlmiDutch material, not an official exam.",
@@ -24,6 +26,9 @@ export default function MockListPage() {
           answers for each writing and speaking task. All material is original AlmiDutch content. The mocks
           are part of the $15/month plan; they are practice, not an official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <div className="mt-8 space-y-4">
           {MOCK_FORMS.map((f) => {
             const its = mockItemsOf(f);

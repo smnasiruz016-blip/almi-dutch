@@ -17,7 +17,8 @@
     {
      "voice": "nl-NL-ColetteNeural",
      "text": "B",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "bee."
     }
    ]
   },
@@ -723,7 +724,8 @@
    "lines": [
     {
      "voice": "nl-NL-ColetteNeural",
-     "text": "B, C, D, P."
+     "text": "B, C, D, P.",
+     "say": "bee, C, D, P."
     }
    ]
   },

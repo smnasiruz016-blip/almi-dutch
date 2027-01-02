@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-29.1",
- "importedAt": "2026-12-31",
+ "importedAt": "2027-01-02",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -31644,7 +31644,7 @@
   "n0002": {
    "file": "n0002.mp3",
    "text": "B",
-   "seconds": 0.6,
+   "seconds": 0.51,
    "earCheck": "PASS"
   },
   "n0003": {
