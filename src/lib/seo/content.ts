@@ -251,7 +251,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
   const nt2Line = ` It is part of the NT2 Staatsexamen, produced by the CvTE and administered by DUO (delivered by Cito and Bureau ICE), and taken in Dutch.`;
   const inbLine = exam.slug === "inburgering-b1" ? ` ${LAW.b1IsNt2.text} ${LAW.noSeparateB1.text}` : ` ${LAW.law2013.text} ${ROUTES[3].fact.text}`;
   return {
-    h1: isInburgering ? `${exam.name} — the Dutch civic-integration exam` : `${exam.name} (${exam.cefr}) — Dutch NT2 exam`,
+    h1: isInburgering ? (exam.slug === "inburgering-b1" ? "Inburgering at B1 — the language exam is the Staatsexamen NT2" : `${exam.name} — the Dutch civic-integration exam`) : `${exam.name} (${exam.cefr}) — Dutch NT2 exam`,
     subtitle: exam.blurb,
     metaTitle: isInburgering
       ? `${exam.name}: the Dutch inburgering exam — format, KNM & practice | AlmiDutch`

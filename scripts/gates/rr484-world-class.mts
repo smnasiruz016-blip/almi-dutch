@@ -50,7 +50,7 @@ const BANNED: [RegExp, string][] = [
 ];
 const MUST: [string, RegExp, string][] = [
   ["src/lib/nl/law.ts", /Under the 2021 law, the ONA is not used; instead you complete the MAP/, "MAP instead of ONA"],
-  ["src/lib/nl/law.ts", /three|Z-route you take no exams/, "the Z-route"],
+  ["src/lib/nl/law.ts", /three|Z-route you do not have to take exams/, "the Z-route"],
   ["src/lib/nl/law.ts", /at least 600 lesson hours/, "from B1 to A2 after 600 hours"],
   ["src/lib/nl/law.ts", /means taking the Staatsexamen NT2/, "B1 exam = Staatsexamen NT2"],
   ["src/lib/nl/law.ts", /Since 1 July 2025 the KNM exam uses new end terms/, "KNM end terms of 1 July 2025"],

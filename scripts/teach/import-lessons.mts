@@ -93,6 +93,9 @@ const PACE: Record<string, string> = {};
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
 /** Names the Dutch voices read the English way (Javed as one syllable, "djeevd"): only the voice gets this spelling, the page shows the name as it is. */
 const NAME_SAID: Record<string, string> = { Javed: "Djaveed" };
+/** One clip, one reading: these letters were heard as another letter (B as W, E as P, G as V, M as N, T as P), so the voice gets the letter
+ *  name, as the lesson teaches it. The page shows the letter. Measured against the letter names of the other Dutch voices, 2 Jan 2027. */
+const VOICE_CLIPS: Record<string, string> = { n0002: "bee.", n0073: "bee, C, D, P." };
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.filter((c) => ![...replaced].some((r) => c.where.startsWith(r))).concat(newClips).map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
@@ -111,6 +114,7 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.say) line.say = take.say;
   }
   for (const [name, said] of Object.entries(NAME_SAID)) if (new RegExp(`\\b${name}\\b`).test(t.text)) line.say = (line.say ?? t.text).replaceAll(name, said);
+  if (VOICE_CLIPS[c.id]) line.say = VOICE_CLIPS[c.id];
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

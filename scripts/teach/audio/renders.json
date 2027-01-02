@@ -4,14 +4,15 @@
    {
     "voice": "nl-NL-ColetteNeural",
     "text": "B",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "bee."
    }
   ],
   "file": "n0002.mp3",
   "voices": [
    "nl-NL-ColetteNeural"
   ],
-  "seconds": 0.6,
+  "seconds": 0.51,
   "pieces": [
    ".audio-pieces/n0002/00.wav"
   ]
@@ -1170,7 +1171,8 @@
   "asked": [
    {
     "voice": "nl-NL-ColetteNeural",
-    "text": "B, C, D, P."
+    "text": "B, C, D, P.",
+    "say": "bee, C, D, P."
    }
   ],
   "file": "n0073.mp3",

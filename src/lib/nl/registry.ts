@@ -67,7 +67,7 @@ export const NT2_EXAMS: ExamMeta[] = [
 export const INBURGERING_EXAMS: ExamMeta[] = [
   {
     exam: "INBURGERING_A2", track: "INBURGERING", slug: "inburgering-a2", name: "Inburgering (A2)", cefr: "A2", goalCefr: "A2",
-    blurb: "Civic integration at A2 — if you came before 1 January 2022, or if your municipality lets you switch from B1 to A2.",
+    blurb: "Civic integration at A2 — if your duty to integrate began before 1 January 2022, or if you may switch from B1 to A2.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING", "KNM", "ONA"], lead: true, mockMinutes: 210,
   },
   {
