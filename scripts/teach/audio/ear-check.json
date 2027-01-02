@@ -68,9 +68,7 @@
      "text": "E",
      "heard": "E.",
      "pass": true,
-     "model": "medium",
-     "evidence": "best of 97: A -2.1, E -2.3, E.A -3.3; against A: clip -0.2, its own recording -2.9; against E.A: clip +1.0, its own recording -2.2; against Ja: clip +1.7, its own recording -7.5; 0.67 s, rendered again 0.67 s",
-     "by": "chosen against its rivals"
+     "model": "medium"
     }
    ]
   },
@@ -89,7 +87,7 @@
    ]
   },
   "n0007": {
-   "pass": false,
+   "pass": true,
    "sha": "1429b58dda8cc1b9",
    "seconds": 0.64,
    "lengthOk": true,
@@ -97,9 +95,9 @@
     {
      "text": "G",
      "heard": "Geen.",
-     "pass": false,
+     "pass": true,
      "model": "large-v3",
-     "evidence": "tried first; against Jeetje: clip -6.7, its own recording -7.0 TOO NEAR",
+     "evidence": "best of 96: G -2.5, V -3.2, Geen -3.2; against V: clip +0.7, its own recording -5.3; against Geen: clip +0.7, its own recording -4.1; against Ja: clip +1.1, its own recording -6.3; 0.51 s, rendered again 0.51 s",
      "by": "chosen against its rivals"
     }
    ]
@@ -175,7 +173,7 @@
    ]
   },
   "n0013": {
-   "pass": false,
+   "pass": true,
    "sha": "22a8b59857aed393",
    "seconds": 0.46,
    "lengthOk": true,
@@ -183,9 +181,8 @@
     {
      "text": "M",
      "heard": "M",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "tried first; against Eemm: clip -0.7, its own recording +0.9 TOO NEAR"
+     "pass": true,
+     "model": "small@6"
     }
    ]
   },
@@ -276,7 +273,7 @@
    ]
   },
   "n0020": {
-   "pass": false,
+   "pass": true,
    "sha": "401e01a6c9aae6bb",
    "seconds": 0.54,
    "lengthOk": true,
@@ -284,9 +281,8 @@
     {
      "text": "T",
      "heard": "Tee",
-     "pass": false,
-     "model": "medium@6",
-     "evidence": "tried first; against de: clip -0.1, its own recording -2.0 TOO NEAR"
+     "pass": true,
+     "model": "medium@6"
     }
    ]
   },
@@ -1065,7 +1061,7 @@
      "heard": "C.H.J.K.",
      "pass": true,
      "model": "large-v3",
-     "evidence": "best of 81: Jeetje, ha, jeet, ka -3.6, J -3.7, Ja -4.7; against Jeetje, ha, jeet, ka: clip -1.4, its own recording -3.6; against J: clip -1.2, its own recording -9.4; against Ja: clip -0.3, its own recording -11.8; 1.72 s, rendered again 1.72 s",
+     "evidence": "best of 81: G, H, J, K -3.3, C.H.J.K -4.6, G -4.9; against C.H.J.K: clip +1.4, its own recording -3.0; against G: clip +1.6, its own recording -8.2; against graag: clip +2.1, its own recording -6.2; 1.50 s, rendered again 1.50 s",
      "by": "chosen against its rivals"
     }
    ]
